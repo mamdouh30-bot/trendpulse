@@ -1,0 +1,136 @@
+{
+  "topic": {
+    "title": "AI News: Agent-Ready Work, Free Premium Models, and the AI Tools Worth Watching",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Microsoft Wants Copilot to Become the Operating System for Work",
+        "hook": "Microsoft is putting AI agents inside the machinery of everyday work—and adding controls for who they are and what they cost.",
+        "angle": "Microsoft Ignite 2026 positioned Copilot as a work operating system, with agent identity, governance, and cost controls spanning Azure, Foundry, Entra, and Defender. That makes the story bigger than a chatbot update: businesses will need to manage agents like a new class of software and users.",
+        "money_angle": "Builders and consultants can explore agent governance, deployment, and cost-management services for organizations adopting Microsoft’s ecosystem.",
+        "visual_world": "Ignite stage graphics, Copilot and Azure interfaces, agent identity dashboards, security controls, and cloud infrastructure.",
+        "search_queries": [
+          "Microsoft Ignite 2026 Copilot work OS agent governance news",
+          "Microsoft Ignite 2026 Entra agent identity cost controls details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Is Setting Dedicated Routes for AI Agents in Gmail and Drive",
+        "hook": "Google’s AI agents are getting their own routes through Gmail and Drive—and that could change how workplace automation is managed.",
+        "angle": "A November 28 news roundup reports that Google will mandate dedicated routes for AI agents using Gmail and Drive starting in February 2027. The item points to a change in how agents access workplace data, but the provided details do not explain the technical requirements or affected users.",
+        "money_angle": "IT consultants and automation builders can prepare by checking how client workflows connect agents to Gmail and Drive, then verifying Google’s requirements before offering migration work.",
+        "visual_world": "Gmail and Drive screens, agent workflow diagrams, route maps, and an admin console illustrating controlled access.",
+        "search_queries": [
+          "Google dedicated routes AI agents Gmail Drive February 2027 news",
+          "Google Gmail Drive AI agent dedicated routes details November 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Lenovo Qira Aims to Connect PCs, Phones, and Glasses Through One AI",
+        "hook": "Lenovo’s pitch is one AI that follows you across your PC, smartphone, and glasses.",
+        "angle": "A November 26 item reports Lenovo announced Qira at its Tech World event in Las Vegas, describing it as AI connecting PCs, smartphones, and glasses. The provided item does not specify launch timing, supported devices, or capabilities, so those details need confirmation before treating it as a shipping product.",
+        "money_angle": "Creators and developers can track whether Qira opens opportunities for cross-device apps, services, or partnerships, but should verify availability before investing time or money.",
+        "visual_world": "Lenovo laptops and phones, smart glasses, a Las Vegas event stage, and a concept animation showing an assistant moving between devices.",
+        "search_queries": [
+          "Lenovo Qira announcement news November 26 2026",
+          "Lenovo Qira PC smartphone glasses details Tech World 2026"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Four Ways to Try Paid AI Models for Free",
+        "hook": "You may be able to test premium AI models without paying for a subscription—if you know where to look.",
+        "angle": "MakeUseOf’s guide describes four legitimate ways to access paid AI models for free, giving viewers a practical starting point for trying tools before committing to a subscription. The supplied snippet does not name the models or access routes, so the specific offers must be checked in the article and verified as current.",
+        "money_angle": "Freelancers and small businesses can test model options at no cost, compare results on real tasks, and spend only when a paid plan clearly improves their workflow.",
+        "visual_world": "Model-selection menus, side-by-side prompt tests, subscription screens, and a creator comparing outputs on a laptop.",
+        "search_queries": [
+          "MakeUseOf four legit ways use paid AI models for free news",
+          "paid AI models free access methods MakeUseOf details"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Microsoft Wants Copilot to Become the Operating System for Work",
+        "angle": "At Ignite 2026, Microsoft outlined an enterprise AI strategy spanning Copilot, Azure, and autonomous agents. The shift is bigger than adding features to a chatbot: organizations will need to handle agent identity, permissions, security, and governance as they bring agents into everyday work.",
+        "money_angle": "Builders and consultants can explore services that help organizations deploy and govern agents across Microsoft’s ecosystem, including managing access, security, and costs.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "tech.yahoo.com",
+            "url": "https://tech.yahoo.com/ai/copilot/articles/biggest-microsoft-build-2026-announcements-195201863.html"
+          },
+          {
+            "host": "tech.yahoo.com",
+            "url": "https://tech.yahoo.com/ai/copilot/articles/microsoft-build-2026-watch-live-163811051.html"
+          },
+          {
+            "host": "tech.yahoo.com",
+            "url": "https://tech.yahoo.com/computing/articles/microsoft-windows-boss-posts-lackluster-150500816.html"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Is Setting Dedicated Routes for AI Agents in Gmail and Drive",
+        "angle": "Google plans to require AI agents to access Gmail and Drive through approved routes starting in February 2027. One report says those routes will include Workspace MCP servers or a CLI, with human sign-off for key actions. This could affect how workplace automations connect to Google data, but teams should confirm the requirements before making changes.",
+        "money_angle": "Automation builders and IT consultants can audit how client agents connect to Gmail and Drive, then help adapt workflows once Google’s requirements are verified.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "venturebeat.com",
+            "url": "https://venturebeat.com/orchestration/google-cloud-unveils-persistent-gemini-agents-for-long-running-tasks-and-they-get-their-own-gmail-calendar-and-drive-storage"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Lenovo Qira Aims to Connect PCs, Phones, and Glasses Through One AI",
+        "angle": "Lenovo announced Qira at its Tech World event, describing it as an AI that connects PCs, smartphones, and glasses. The available details don’t confirm its launch timing, supported devices, or full capabilities, so treat it as an announcement—not a shipping product.",
+        "money_angle": "Creators and developers can watch for cross-device app or partnership opportunities, but should verify availability before investing.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "androidheadlines.com",
+            "url": "https://www.androidheadlines.com/2026/09/motorola-expands-qira-ai-assistant-android-17.html"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Four Ways to Try Paid AI Models for Free",
+        "angle": "A MakeUseOf guide outlines four legitimate ways to try paid AI models without paying upfront. The supplied information doesn’t name the models or access routes, so check the article and confirm that any offers are still active.",
+        "money_angle": "Freelancers and small businesses can test models on real tasks, compare the results, and pay only when a subscription demonstrably improves their workflow.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "tech.yahoo.com",
+            "url": "https://tech.yahoo.com/articles/ai-news-week-chatgpt-debuts-090000620.html"
+          },
+          {
+            "host": "tech.yahoo.com",
+            "url": "https://tech.yahoo.com/ai/articles/amazon-alexa-event-live-updates-174848612.html"
+          },
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/vox-media-roll-era-rewinds-230000721.html"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}
