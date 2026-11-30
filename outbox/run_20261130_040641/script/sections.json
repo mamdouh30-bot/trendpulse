@@ -1,0 +1,260 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "Four AI stories matter today: agents face new guardrails, a cross-device assistant is coming, model evaluation is getting attention, and AI stocks are swinging. Here’s the signal—and what you can do with it.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The biggest story hits the tools businesses already rely on: Gmail and Drive. Google is signaling that AI agents may need to follow approved routes, putting access and oversight squarely in the conversation.",
+      "visual_query": "office workers walking through modern workspace",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That could create real work for developers and consultants—but don’t rush to sell a compliance fix before the rules are confirmed. The opportunity is there; the details still matter. Let’s separate what’s known from the noise.",
+      "visual_query": "engineers reviewing dashboards together",
+      "mood": "practical",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 1: Google Will Require AI Agents to Use Approved Routes for Gmail and Drive\nStory hook to open with: Google Will Require AI Agents to Use Approved Routes for Gmail and Drive\nMoney angle to land at the end: Developers and consultants can start auditing Gmail and Drive automations for access, approval, and governance needs. Those skills could become a service opportunity as organizations prepare—but confirm Google’s final requirements before selling a compliance solution.|9": [
+    {
+      "narration": "Google will require AI agents to use approved routes for Gmail and Drive. That’s a big signal: agents won’t necessarily get free rein over the inbox and files you already use for work. The important question is how their access gets controlled.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s what this means in plain English: an AI agent is software that can take actions for you, rather than simply answer a question. Gmail and Drive are where those actions could touch messages and documents. Google’s plan points toward approved ways for agents to interact with those services.",
+      "visual_query": "office workers using laptops wide",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The research available here does not spell out the routes, rollout date, or exact requirements. So don’t treat this as a finished compliance checklist. The verified takeaway is narrower: Google is requiring approved routes for agents using Gmail and Drive, and organizations need to account for that.",
+      "visual_query": "closeup hands reviewing digital documents",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Why does that matter? An agent with access to company mail or files can affect real workflows, not just generate text. Organizations will need to understand what an automation can reach, who approved it, and how its access is governed. That’s the work to start mapping now.",
+      "visual_query": "employees collaborating office screens",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If you build automations, make a simple inventory today: list each Gmail and Drive workflow, what it can access, and where a person reviews or approves its actions. Flag unclear permissions and missing sign-offs. That gives a client a useful baseline without pretending you know rules Google hasn’t finalized.",
+      "visual_query": "person auditing spreadsheet laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "There’s a services opportunity here for developers and consultants: audit existing Gmail and Drive automations for access, approval, and governance needs. Start with a scoped review and a written list of gaps. Keep the offer grounded in preparation, not a promise of guaranteed compliance.",
+      "visual_query": "consultant meeting business team",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Before you sell a compliance solution, confirm Google’s final requirements. The announcement gives you a reason to assess agent access, but the research here doesn’t provide implementation details or a launch timeline. Make that distinction clear to clients, and your advice stays credible.",
+      "visual_query": "professional reviewing policy documents",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical play is straightforward: inventory the automations, document who or what can reach mail and files, and identify where approval is needed. Then revisit the audit against Google’s final requirements before pitching a compliance package. That’s a real preparation service, not headline-driven guesswork.",
+      "visual_query": "hands documenting workflow on laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So the agent race is becoming a question of access and control, not just clever prompts. Audit what you already have, and don’t overstate what’s confirmed. Next, we’re moving from software agents to a new kind of cross-device assistant.",
+      "visual_query": "technology devices on desk closeup",
+      "mood": "hype",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Lenovo Unveils Qira, an AI Assistant Across PCs, Phones, and Glasses\nStory hook to open with: Lenovo wants one AI assistant to follow you from your laptop to your phone—and even your glasses.\nMoney angle to land at the end: Creators and small businesses can watch for cross-device workflows that reduce friction in filming, note-taking, and follow-up, and build service packages around whichever features Lenovo actually ships.|9": [
+    {
+      "narration": "Lenovo wants one AI assistant to follow you from your laptop to your phone—and even your glasses. That’s the promise behind Qira, an assistant designed to work across those devices. The big idea is less switching between separate tools and more continuity as you move through your day.",
+      "visual_query": "person moving between laptop and phone",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Think of Qira as a cross-device assistant, not just another chatbot confined to one screen. Lenovo has unveiled the concept across PCs, phones, and glasses. That matters because the moments when you need help don’t always happen at your desk.",
+      "visual_query": "wide shot person walking with smart glasses",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a creator, work can jump from planning on a computer to filming on a phone, then capturing a note while moving around. An assistant spanning those devices could make that handoff smoother. But the research so far doesn’t establish exactly which Qira features will ship.",
+      "visual_query": "creator filming with phone outdoors",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So separate the product vision from the product you can actually use. Lenovo has announced Qira, but we don’t have verified launch details or a feature list here. Don’t build a workflow—or promise a client a capability—until Lenovo confirms what’s available.",
+      "visual_query": "hands examining glasses beside laptop",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The opportunity is still worth watching. If Qira can carry useful context across a PC, phone, and glasses, creators may be able to reduce the friction between capturing an idea and acting on it. The practical test will be whether it saves time in real workflows.",
+      "visual_query": "closeup hands typing on laptop",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Small businesses can prepare without betting on unannounced features. Map one repetitive handoff—like turning a filming note into a follow-up task—and measure how long it takes today. That gives you a baseline to compare against whichever cross-device features Lenovo actually ships.",
+      "visual_query": "small business team reviewing notes",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If you offer creator or operations services, there’s a potential package here: test cross-device workflows, document time saved, and train clients on the tools that work. Keep the offer grounded in confirmed features, not the promise of an assistant that follows you everywhere.",
+      "visual_query": "consultant showing workflow on laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For now, the move is to identify where filming, note-taking, and follow-up break apart in your own process. When Qira’s real capabilities are clear, you’ll know exactly what to test—and whether it earns a place in your workflow or your client services.",
+      "visual_query": "creator writing notes after filming",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the useful signal: cross-device AI could cut friction, but only shipped features can create value. Keep the plan flexible, and build around what Lenovo confirms. Next, we’re turning from devices to a very different AI question: how do you know which model actually performs best?",
+      "visual_query": "engineers walking through technology lab",
+      "mood": "bold",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 3: Railtown AI Announces an Upcoming Model-Evaluation Release\nStory hook to open with: As more companies ship AI models, a smaller player is betting that testing them is its own business.\nMoney angle to land at the end: Builders can use the launch as a prompt to offer model-comparison and evaluation services, measuring outputs against clients’ real tasks before recommending a model.|9": [
+    {
+      "narration": "As more companies ship AI models, a smaller player is betting that testing them is its own business. Railtown AI has announced an upcoming model-evaluation release. The core idea is simple: help people assess how models perform, rather than choosing one based on hype alone.",
+      "visual_query": "engineers walking through a technology lab",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Model evaluation means comparing AI outputs against the work people actually need done. That matters because a model that sounds impressive in a demo may not be the right fit for a company’s everyday tasks. Railtown AI’s announcement puts that comparison problem in the spotlight.",
+      "visual_query": "hands typing on laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the important limit: the research confirms an upcoming release, but doesn’t give a launch date, product name, pricing, or feature list. So don’t treat this as a tool you can buy today. The real signal is that model testing is becoming a business opportunity of its own.",
+      "visual_query": "software team reviewing screens together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If you build with AI, start with a client’s real workflow—not a leaderboard. Gather representative tasks, run the candidate models on the same inputs, and compare accuracy, usefulness, and failure cases. That gives a business evidence it can act on before it commits to a model.",
+      "visual_query": "person comparing results on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "You can turn that process into a focused service: model comparison for a specific job, such as drafting, research, or customer support. Define what a good answer looks like with the client, then document where each model succeeds and where human review is still needed.",
+      "visual_query": "consultant working with client at laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s a stronger pitch than promising an AI transformation. You’re selling a decision the client can defend: which model handles their work best, and what risks need managing? Railtown AI’s planned release is a useful reminder to build around measurable results, not model buzz.",
+      "visual_query": "business team discussing data on screen",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical play today is to offer a small paid evaluation, using tools you already have and tasks the client already understands. Keep the test narrow, record the outputs, and deliver a clear recommendation. When Railtown AI shares more about its release, check whether it adds value to that workflow.",
+      "visual_query": "hands recording notes beside laptop",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Builders can use this announcement as a prompt to launch model-comparison and evaluation services. Measure outputs against clients’ real tasks before recommending a model. That gives you a concrete service to sell now, without claiming Railtown AI’s unreleased product is available or promising results you haven’t tested.",
+      "visual_query": "small business team working in office",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So the takeaway: don’t just ask which AI model is newest—test which one does the job. And while builders figure out how to judge AI, the market is busy judging AI companies: next, stocks swing on a headline about Nvidia’s CEO.",
+      "visual_query": "stock market screens moving rapidly",
+      "mood": "urgent",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: AI Stocks Whipsaw as Nvidia’s Reported CEO Return Sparks a Rally\nStory hook to open with: After an AI-stock sell-off erased gains, one startling Nvidia headline reportedly sent markets soaring.\nMoney angle to land at the end: Investors and AI founders can use the volatility as a reminder to separate confirmed company announcements from headline-driven moves before making financial decisions.|9": [
+    {
+      "narration": "After an AI-stock sell-off erased gains, one startling Nvidia headline reportedly sent markets soaring. That’s the kind of whiplash that can make a dramatic headline feel like a business fact. But the research here confirms no details of the reported CEO return, so treat that claim as unverified—not as a confirmed Nvidia announcement.",
+      "visual_query": "stock market screens falling rapidly",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s what we can say: AI stocks swung sharply, and a reported headline about Nvidia’s CEO return was linked to a rally. The key word is reported. The research provides no date, market figures, or confirmation from Nvidia, so there’s no solid basis here for claiming how large the move was or what exactly triggered it.",
+      "visual_query": "traders watching market screens",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters because a stock move and a verified company announcement are not the same thing. A market can react to a headline before investors know whether it’s accurate. Without confirmation or specific figures, don’t turn this report into a prediction about Nvidia—or a reason to chase AI stocks.",
+      "visual_query": "hands typing beside financial charts",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For investors, the practical first step is simple: check whether a headline is confirmed by the company before acting on it. Then separate the announcement from the market reaction. This research doesn’t provide an official Nvidia statement or verified details of the reported CEO return, so don’t assume either one.",
+      "visual_query": "investor checking news on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For AI founders, the same volatility is a useful warning. A rally can change the mood around the sector, but it doesn’t confirm that a customer, supplier, or business plan has become more valuable. Keep your decisions grounded in confirmed company information and your own operating numbers—not a dramatic market move.",
+      "visual_query": "startup founder reviewing financial screens",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If you’re considering an investment today, write down what fact would actually change your decision, and verify that fact before placing a trade. If you’re building a company, focus on revenue, costs, and customer demand. The research offers no confirmed CEO-return details or market data to use as a trading signal.",
+      "visual_query": "close up hands reviewing spreadsheets",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The opportunity here isn’t to guess the next swing. It’s to avoid paying for a rumor as if it were a confirmed catalyst. Investors and AI founders can use this volatility as a reminder to separate company announcements from headline-driven moves before making financial decisions.",
+      "visual_query": "city financial district traffic timelapse",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "So keep the reported Nvidia headline in the unverified column until reliable confirmation appears. The research doesn’t establish who returned, when, or what the market move measured. That restraint may not sound exciting, but it can protect your capital—and keep your business decisions tied to facts rather than momentum.",
+      "visual_query": "analyst studying trading screens closely",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the takeaway from this final story: markets can swing on a headline, but your next move should rest on verified information. Check the announcement, check the numbers, and only then decide. And that brings us to the wrap-up: the common thread behind today’s AI news is execution, not hype.",
+      "visual_query": "wide city skyline at market close",
+      "mood": "bold",
+      "is_key_scene": false
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Google Will Require AI Agents to Use Approved Routes for Gmail and Drive; story 2: Lenovo Unveils Qira, an AI Assistant Across PCs, Phones, and Glasses; story 3: Railtown AI Announces an Upcoming Model-Evaluation Release; story 4: AI Stocks Whipsaw as Nvidia’s Reported CEO Return Sparks a Rally|2": [
+    {
+      "narration": "Google’s Gmail and Drive agents may need approved routes, so audit access and approvals before selling a compliance fix. Lenovo’s Qira aims to connect PCs, phones, and glasses; build around features that actually ship. Railtown AI has an evaluation release coming, making real-world model comparisons a timely service. And AI stocks swung on a reported Nvidia CEO return—check confirmed announcements, not just headlines.",
+      "visual_query": "traders watching market screens moving",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Subscribe for the next AI Money digest, arriving every 12 hours. Which story will matter most to your work or investments: Google’s agent rules, Lenovo’s cross-device assistant, Railtown’s evaluations, or the AI stock swings? Tell me in the comments.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ]
+}

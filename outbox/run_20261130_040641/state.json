@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Agents Take Over Work, New Devices Arrive, and the AI Trade Swings",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google Is Setting Dedicated Routes for AI Agents in Gmail and Drive",
+        "hook": "Google is preparing a separate path for AI agents to work inside the apps where your business runs.",
+        "angle": "A November 28 roundup says Google will require dedicated routes for AI agents using Gmail and Drive starting in February 2027. That could reshape how developers connect agents to everyday work tools, though the provided item offers few implementation details.",
+        "money_angle": "Developers and consultants can prepare by testing agent workflows for email and file management, then offering setup and governance services once the requirements are confirmed.",
+        "visual_world": "Gmail and Drive interfaces, an agent navigating inboxes and files, and a simple diagram contrasting ordinary access with dedicated routes.",
+        "search_queries": [
+          "Google Gmail Drive dedicated routes AI agents February 2027 news",
+          "Google AI agents Gmail Drive dedicated routes details November 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Lenovo Unveils Qira, an AI Assistant Across PCs, Phones, and Glasses",
+        "hook": "Lenovo wants one AI assistant to follow you from your laptop to your phone—and even your glasses.",
+        "angle": "Lenovo announced Qira at an event in Las Vegas on November 26, describing it as an AI spanning PCs, smartphones, and glasses. The cross-device pitch points toward assistants that carry context between screens, but the supplied report does not specify availability or capabilities in depth.",
+        "money_angle": "Creators and small businesses can watch for cross-device workflows that reduce friction in filming, note-taking, and follow-up, and build service packages around whichever features Lenovo actually ships.",
+        "visual_world": "A laptop, smartphone, and smart glasses linked by a shared assistant interface, with a Las Vegas product-event stage.",
+        "search_queries": [
+          "Lenovo Qira announcement news November 26 2026",
+          "Lenovo Qira cross device AI assistant details PCs smartphones glasses"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Railtown AI Announces an Upcoming Model-Evaluation Release",
+        "hook": "As more companies ship AI models, a smaller player is betting that testing them is its own business.",
+        "angle": "Railtown AI Technologies announced on November 27 that it plans to release an AI model-evaluation offering. The item provides no benchmarks, pricing, or launch date, so the claim is worth verifying before treating it as a usable product.",
+        "money_angle": "Builders can use the launch as a prompt to offer model-comparison and evaluation services, measuring outputs against clients’ real tasks before recommending a model.",
+        "visual_world": "A dashboard comparing model answers, evaluation scorecards, and a developer testing outputs side by side.",
+        "search_queries": [
+          "Railtown AI model evaluation release news November 27 2026",
+          "Railtown AI Technologies AI model evaluation details launch"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Stocks Whipsaw as Nvidia’s Reported CEO Return Sparks a Rally",
+        "hook": "After an AI-stock sell-off erased gains, one startling Nvidia headline reportedly sent markets soaring.",
+        "angle": "A Yahoo Finance headline dated November 23 says stocks surged after Nvidia jumped 31% on news that Jensen Huang was returning as CEO, following an AI-market meltdown. The supplied snippet does not verify the unusual leadership claim, making this a market-moving report to fact-check carefully rather than repeat as settled fact.",
+        "money_angle": "Investors and AI founders can use the volatility as a reminder to separate confirmed company announcements from headline-driven moves before making financial decisions.",
+        "visual_world": "Volatile stock charts, Nvidia branding, a market-news screen, and a timeline showing a sell-off followed by a sharp rally.",
+        "search_queries": [
+          "Nvidia Jensen Huang return as CEO 31% stock jump news November 23 2026",
+          "Nvidia Jensen Huang CEO return details market rally November 2026"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "9POb4iUR85k",
+    "url": "https://youtube.com/watch?v=9POb4iUR85k",
+    "privacy": "public"
+  }
+}
