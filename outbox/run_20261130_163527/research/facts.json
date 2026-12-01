@@ -1,0 +1,148 @@
+{
+  "topic": {
+    "title": "AI News: OpenAI’s New Work Tools, AI Safety Alarms, and a Device Launch",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI Expands Codex for White-Collar Work",
+        "hook": "OpenAI is pushing Codex beyond coding and into the everyday work of enterprise teams.",
+        "angle": "OpenAI released new Codex capabilities aimed at expanding the agentic tool’s workplace uses. That could bring AI agents deeper into business workflows and make practical automation more accessible to builders and companies.",
+        "money_angle": "Test Codex on a repetitive business task, then offer workflow automation services to teams that need help adopting AI.",
+        "visual_world": "Codex interfaces, office workflows, software dashboards, and an AI agent carrying out a workplace task.",
+        "search_queries": [
+          "OpenAI Codex new tools white-collar work TechCrunch news",
+          "OpenAI Codex workplace capabilities release details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Frontier AI Safety Concerns Put Model Releases Under Pressure",
+        "hook": "Reports say unreleased OpenAI and Anthropic models are raising fresh alarms about safety and control.",
+        "angle": "Reports describe unreleased frontier models from OpenAI and Anthropic as reaching a point that raises safety concerns, while OpenAI has said frontier releases require lifecycle safety reviews. Lawsuits seeking to halt advanced AI development add a legal challenge, though the claims and allegations should be treated as reported, not settled fact.",
+        "money_angle": "Builders can prepare by documenting model risks and safety practices—capabilities increasingly relevant to enterprise AI procurement and governance work.",
+        "visual_world": "Frontier model research labs, safety evaluation dashboards, red-team testing, and courthouse or policy-hearing imagery.",
+        "search_queries": [
+          "OpenAI Anthropic unreleased frontier models safety control report news",
+          "OpenAI lifecycle safety reviews frontier model release details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Nothing Says Its First AI-Native Device Is Coming in December",
+        "hook": "Nothing’s first AI-native device is slated for December, bringing the AI hardware race into a new form factor.",
+        "angle": "Nothing CEO Carl Pei confirmed a December launch for the company’s first AI-native device. The available report points to expected design, features, and availability, but the supplied information does not establish detailed specifications.",
+        "money_angle": "Creators can track the launch and make hands-on explainers or comparison content once the device and its capabilities are available.",
+        "visual_world": "Nothing’s distinctive hardware aesthetic, product teasers, device close-ups, and a launch-stage reveal.",
+        "search_queries": [
+          "Nothing first AI-native device December launch news",
+          "Nothing AI device design features availability details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Big AI Stocks Keep Creating Volatile Trading Opportunities",
+        "hook": "AI-company volatility is spawning new leveraged bets—but those products can magnify losses as well as gains.",
+        "angle": "A Yahoo Finance item reports that Tradr launched ANTT and ANTZ ETFs offering 2x daily leveraged long and short exposure to Anthropic stock. The products turn AI-sector volatility into a tradable opportunity, while daily leverage makes them especially risky and not a simple long-term investment.",
+        "money_angle": "Use this as a market-research lead rather than a buy signal: learn how leveraged ETFs reset daily and assess the risks before trading.",
+        "visual_world": "Stock charts swinging around an AI-company debut, ETF ticker cards, trading screens, and a clear leveraged-risk graphic.",
+        "search_queries": [
+          "Tradr ANTT ANTZ Anthropic ETFs 2x news",
+          "ANTT ANTZ leveraged Anthropic ETF details"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI Expands Codex for White-Collar Work",
+        "angle": "OpenAI has added Codex capabilities aimed at bringing its agentic coding tool into more workplace tasks. The shift could make business-process automation more practical for companies and builders.",
+        "money_angle": "Try Codex on a repetitive business task, then use what you learn to offer workflow-automation help to teams adopting AI.",
+        "why_it_matters": "AI agents are moving beyond code generation and deeper into everyday business workflows, opening up practical opportunities for automation.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/technology/software/openai-to-acquire-developer-tools-firm-pierre-to-expand-codex-capabilities/ar-AA2gMYLk?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/technology/artificial-intelligence/oracle-adds-openai-s-chatgpt-codex-to-business-apps-expands-cloud-infra-chip-roster/ar-AA2gb0dc?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Frontier AI Safety Concerns Put Model Releases Under Pressure",
+        "angle": "Reports say employees at OpenAI and Anthropic have raised concerns about whether some unreleased frontier models can be safely controlled. OpenAI says its frontier releases require lifecycle safety reviews, while lawsuits seeking to halt advanced AI development add a legal dimension. These are reported concerns and allegations, not settled findings.",
+        "money_angle": "Build skills in AI risk documentation and safety practices—areas that may matter more to enterprises evaluating AI systems and governance support.",
+        "why_it_matters": "The debate over how to test, govern, and release increasingly capable models could affect product launches, regulation, and enterprise adoption.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "unite.ai",
+            "url": "https://www.unite.ai/openai-ties-frontier-model-releases-to-lifecycle-safety-reviews/"
+          },
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/technology/ai/articles/ais-safety-slowdown-spooks-market-100000111.html"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Nothing Confirms Its First AI-Native Device for December",
+        "angle": "Nothing CEO Carl Pei says the company plans to launch its first AI-native device in December. The supplied reporting does not establish detailed specifications, so its capabilities remain to be seen.",
+        "money_angle": "Follow the launch and create explainers or comparisons once the device and its features are publicly available.",
+        "why_it_matters": "A new hardware launch could offer an early look at how companies are trying to build AI into dedicated consumer devices.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/nothings-first-ai-device-is-more-than-just-earbuds-meet-the-ear-note-that-can-talk-to-ai-agents/ar-AA2i5Fgz?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/nothing-s-ai-device-is-grabbing-attention-what-it-might-do-launch-date-and-more-details/ar-AA2hRci0?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/carl-pei-teases-nothing-s-first-ai-native-product-says-it-couldnt-have-been-an-app/ar-AA2gNJFk?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Leveraged ETFs Turn AI-Stock Volatility Into a High-Risk Trade",
+        "angle": "Yahoo Finance reports that Tradr launched ANTT and ANTZ ETFs offering 2x daily leveraged long and short exposure to Anthropic stock. Daily leverage can magnify losses as well as gains, so these products are not straightforward long-term investments.",
+        "money_angle": "Treat the launch as a market-research lead, not a buy signal. Understand daily resets and the risks before considering leveraged ETFs.",
+        "why_it_matters": "The products show how financial firms are packaging AI-sector volatility for traders, but the leverage makes risk management essential.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/news/advanced-micro-devices-inc-amd-023348921.html"
+          },
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-09-07-110000028.html"
+          },
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/economy/policy/articles/why-fed-balancing-act-tilting-202856499.html"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}

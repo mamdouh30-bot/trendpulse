@@ -1,0 +1,260 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "AI news is loud today, but four stories actually matter. We’ve got new work tools, fresh safety alarms, a device launch, and a high-risk market angle. Here’s what could affect your work—and your money.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The biggest shift may be happening inside the office, not on a screen at a keynote. OpenAI is expanding Codex beyond coding, putting repetitive business tasks in play. That could change how teams get work done.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "But more capable tools bring harder questions: how do you manage risk when AI takes on more work? Safety concerns are putting pressure on model releases. We’ll break down the opportunity, the warning signs, and where you might find a practical edge.",
+      "visual_query": "engineers walking through laboratory",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 1: OpenAI Expands Codex for White-Collar Work\nStory hook to open with: OpenAI Expands Codex for White-Collar Work\nMoney angle to land at the end: Try Codex on a repetitive business task, then use what you learn to offer workflow-automation help to teams adopting AI.|9": [
+    {
+      "narration": "OpenAI is expanding Codex beyond coding and into white-collar work. That could put AI automation closer to the everyday tasks that keep businesses running. The practical question is no longer just whether AI can write code. It’s what repetitive work you can hand it safely and effectively.",
+      "visual_query": "office workers typing laptops closeup",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Codex is OpenAI’s tool for working with code, and this story is about a broader role for it at work. The research provided doesn’t specify new features, pricing, or a launch date, so don’t mistake the headline for a complete product announcement. The important signal is the push toward business workflows.",
+      "visual_query": "wide office team working together",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a business, a workflow is often a chain of small, repeated steps: sorting information, preparing a draft, or moving details between tasks. Expanding an AI tool into white-collar work could make those processes easier to automate. But the exact capabilities and limits need to be checked before you rely on them.",
+      "visual_query": "hands sorting paperwork office desk",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters. A tool that helps with one task is not automatically a dependable system for an entire team. You still need to review its output, protect sensitive information, and decide where a human must stay involved. The research doesn’t establish Codex’s specific safeguards or business integrations.",
+      "visual_query": "employee reviewing laptop screen",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So start with a task that is repetitive, low-risk, and easy to measure. Write down how long it takes today, what a good result looks like, and where mistakes would cause trouble. Then test whether Codex can help with that process before you pitch a larger transformation.",
+      "visual_query": "closeup hands typing laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Keep the first test narrow. Compare the AI-assisted result with your normal process, check every output, and note what still needs human judgment. That gives you something more useful than a demo: evidence about where automation saves time and where it creates extra work.",
+      "visual_query": "worker comparing papers and laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the opportunity for you: learn one business workflow deeply, then explain how AI could improve it without promising magic. Teams adopting AI need people who can map a process, test a tool, and build sensible review steps. That practical know-how can become a workflow-automation service.",
+      "visual_query": "consultant walking through modern office",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Try Codex on a repetitive business task you already understand. Track the time, check the output, and capture the steps that worked; then use what you learn to offer workflow-automation help to teams adopting AI. Don’t sell an unverified capability—sell a tested process and clear results.",
+      "visual_query": "small business owner using laptop",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "OpenAI’s move points to a bigger workplace question: how do companies use powerful AI without losing control of risk? That’s where the next story turns—from productivity claims to safety concerns putting pressure on frontier model releases.",
+      "visual_query": "engineers walking through research lab",
+      "mood": "urgent",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Frontier AI Safety Concerns Put Model Releases Under Pressure\nStory hook to open with: Frontier AI Safety Concerns Put Model Releases Under Pressure\nMoney angle to land at the end: Build skills in AI risk documentation and safety practices—areas that may matter more to enterprises evaluating AI systems and governance support.|9": [
+    {
+      "narration": "Frontier AI safety concerns are putting model releases under pressure. That’s the headline—but the research available here doesn’t identify a company, a model, or a specific release. So let’s separate the real issue from details we can’t verify: increasingly capable AI systems are raising questions about how their risks should be assessed before deployment.",
+      "visual_query": "engineers walking through research laboratory",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "A frontier model is a highly capable AI system, and safety work means checking how it behaves and where it could cause harm. Those checks matter before a model reaches users, not just after something goes wrong. But no test results, release dates, or named systems are provided in this report.",
+      "visual_query": "closeup hands testing laptop software",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That missing detail matters. We can’t responsibly say a launch was delayed, identify which company is under pressure, or claim that a particular safety finding triggered a decision. What we can say is that model releases face scrutiny when organizations need evidence that risks have been considered and documented.",
+      "visual_query": "wide technology company office workers walking",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For an enterprise, AI safety isn’t an abstract debate. It’s part of deciding whether a system is appropriate for a real workflow, what risks need attention, and what documentation decision-makers should review. The research doesn’t name a standard or tool, so don’t mistake this for a checklist supplied by the story.",
+      "visual_query": "closeup team reviewing documents at desk",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the business pressure: organizations adopting AI need to explain how they evaluated it, what concerns they found, and how they plan to manage them. A model’s capabilities may attract attention, but credible risk documentation can help teams make a more informed deployment decision.",
+      "visual_query": "wide office team meeting around table",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That creates a practical opening for you. Build skills in AI risk documentation and safety practices: learn to describe a system’s intended use, record potential concerns, and communicate what still needs review. Those are useful foundations—not proof of a certification or a guaranteed job.",
+      "visual_query": "closeup professional writing risk report",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Start with a workflow you already understand. Draft a simple evaluation note: what the AI is being asked to do, who relies on the result, and what could go wrong if it’s inaccurate. Keep it clearly labeled as an initial review, not a formal safety assessment.",
+      "visual_query": "hands typing laptop beside notebook",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then use that sample to practice explaining risks in plain language. Teams evaluating AI systems may need help organizing evidence and governance discussions; that’s the opportunity identified here. Don’t sell certainty you don’t have—sell careful documentation, clear questions, and honest limits.",
+      "visual_query": "wide consultants collaborating in office",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The takeaway: build practical experience in AI risk documentation and safety, because enterprises evaluating AI systems may need governance support. This report gives no named launch, date, or test result, so stay grounded—and now let’s move to a very different AI story: a device launch.",
+      "visual_query": "city skyline timelapse at dusk",
+      "mood": "hype",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 3: Nothing Confirms Its First AI-Native Device for December\nStory hook to open with: Nothing Confirms Its First AI-Native Device for December\nMoney angle to land at the end: Follow the launch and create explainers or comparisons once the device and its features are publicly available.|9": [
+    {
+      "narration": "Nothing confirms its first AI-native device for December. That’s the headline: a new kind of device, built around AI, is on the way. But the details that would tell us what it actually does—and whether it’s useful—aren’t in the announcement we can verify yet.",
+      "visual_query": "consumer electronics device rotating closeup",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s the distinction to watch: an AI-native device puts AI at the center of the product experience, rather than treating it as one more feature. That could change how people interact with their technology. For now, though, the confirmed detail is the December launch—not a list of capabilities.",
+      "visual_query": "hands using smartphone closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That means we shouldn’t pretend we know what this device can do. No verified feature list, model name, or price is available in the research for this story. The smart question is what becomes possible when the device arrives—and whether those possibilities solve a real problem.",
+      "visual_query": "engineers assembling electronics bench",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For buyers, a December date gives you a reason to wait for the product to be shown before making a call. A launch announcement is not the same as proof that a new device is more useful than the technology you already own. Look for demonstrated features, not just the AI label.",
+      "visual_query": "person comparing phones in store",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For creators, the gap between the announcement and the launch is an opportunity. People will want clear explanations of what the device does once its features are publicly available. You can prepare now by deciding what questions a useful review should answer: what it does, who it helps, and what it replaces.",
+      "visual_query": "creator filming technology review",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Don’t publish guesses as facts. When the device and its features are public, build an explainer or comparison grounded in what’s actually been shown. Keep the December launch date at the center, and separate confirmed capabilities from promises or speculation.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the practical play: follow the launch, then turn verified details into a fast, useful comparison for viewers deciding whether to care. You don’t need to predict the product today. You need to be ready to explain it clearly when there’s enough information to judge.",
+      "visual_query": "video editor working at computer",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The payoff is trust. If the features become public, explain what they mean in everyday use and compare them without filling in missing details. That gives your audience something actionable—and gives you a timely piece of content built on facts, not hype.",
+      "visual_query": "person watching product presentation",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So keep an eye on December, and make your explainer when the product can be assessed. That’s how you turn a launch into useful coverage. Next, we’re looking at a very different AI story: why safety concerns can put pressure on frontier model releases.",
+      "visual_query": "crowd watching technology keynote",
+      "mood": "urgent",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: Leveraged ETFs Turn AI-Stock Volatility Into a High-Risk Trade\nStory hook to open with: Leveraged ETFs Turn AI-Stock Volatility Into a High-Risk Trade\nMoney angle to land at the end: Treat the launch as a market-research lead, not a buy signal. Understand daily resets and the risks before considering leveraged ETFs.|9": [
+    {
+      "narration": "Leveraged ETFs can turn AI-stock volatility into a high-risk trade. That’s the headline, and it’s a warning—not a promise of easy returns. These funds use leverage to magnify daily moves in an underlying investment. When the market swings, your gains and losses can both grow fast.",
+      "visual_query": "stock market screens flashing charts",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s what matters: a leveraged ETF generally targets a multiple of an asset’s daily performance. It resets that exposure each trading day. So holding it longer than a day can produce results that differ sharply from simply multiplying the stock’s overall move.",
+      "visual_query": "hands tracking charts on trading screen",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That daily reset makes volatility especially important. If an AI stock jumps and then falls, or falls and then rebounds, the sequence can eat into a leveraged fund’s value—even if the stock ends near where it started. The path matters, not just the final price.",
+      "visual_query": "trader watching volatile market screens",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s why a new leveraged ETF tied to AI-stock action is a market signal, not an endorsement. The launch points to demand for amplified exposure, but it does not tell you whether the underlying stocks are headed up or down. More leverage means more risk, not more certainty.",
+      "visual_query": "financial district traffic timelapse",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Before considering one, check what it tracks, how much leverage it targets, and how often it resets. Read the fund’s official documents and understand the fees and risks. If you can’t explain how a one-day move affects your position, don’t treat the product as a simple long-term holding.",
+      "visual_query": "investor reading financial documents",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "You can use this launch as a research lead without putting money at risk. Compare the fund’s stated daily objective with the AI stocks it follows, then watch how daily moves compound over time. That gives you a useful lesson in volatility before you make any trade.",
+      "visual_query": "person analyzing charts on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical takeaway: treat the launch as a market-research lead, not a buy signal. Understand daily resets and the risks before considering leveraged ETFs. If you’re building content or analysis around AI investing, explain that distinction clearly—because viewers need the mechanics, not hype.",
+      "visual_query": "closeup hands typing laptop finance",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "For a real-world exercise, track a leveraged fund alongside its underlying AI-stock exposure and record the daily percentage moves. Don’t assume a multi-day result will equal the advertised daily multiple. That simple comparison can help you spot how volatility changes the outcome.",
+      "visual_query": "analyst comparing charts on monitors",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "AI headlines can move markets, but leverage can magnify the cost of getting the timing wrong. Keep this one on your research list, verify the fund’s terms, and don’t confuse a product launch with an investment thesis. That’s our final story—and now, let’s bring the episode home.",
+      "visual_query": "city skyline market district at dusk",
+      "mood": "bold",
+      "is_key_scene": false
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: OpenAI Expands Codex for White-Collar Work; story 2: Frontier AI Safety Concerns Put Model Releases Under Pressure; story 3: Nothing Confirms Its First AI-Native Device for December; story 4: Leveraged ETFs Turn AI-Stock Volatility Into a High-Risk Trade|2": [
+    {
+      "narration": "OpenAI is expanding Codex into white-collar work, so test it on a repetitive task before pitching workflow help. Frontier AI safety concerns could put more pressure on model releases, making risk documentation a valuable skill. Nothing says its first AI-native device is coming in December; wait for real features before making comparisons. And leveraged AI-stock ETFs amplify volatility—daily resets make this a research lead, not a buy signal.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Subscribe for the next AI digest, arriving every 12 hours. Which story would you act on first: trying Codex at work, building AI safety skills, following Nothing’s device launch, or steering clear of leveraged ETFs?",
+      "visual_query": "city traffic timelapse night",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ]
+}
