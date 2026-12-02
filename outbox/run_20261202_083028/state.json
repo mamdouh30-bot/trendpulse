@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia’s Open Models, OpenAI’s Work Tools, and the Fight Over AI Search",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia Expands Its Open-Model Push Into Agents and Robotics",
+        "hook": "Nvidia is moving beyond chips—and putting open models for enterprise agents and robots on the table.",
+        "angle": "At GTC Washington, D.C., Nvidia announced Nemotron models for enterprise agents and specialized open models spanning industries, alongside robotics model GR00T 2. A reported risk benchmark adds a safety angle, while the broader lineup could give builders more options for adapting AI to specific products.",
+        "money_angle": "Builders can investigate whether Nvidia’s open models fit a specialized agent or robotics product, then validate licensing, deployment costs, and performance before building.",
+        "visual_world": "Nvidia GTC stage and logo, model cards and benchmark screens, enterprise-agent interfaces, and GR00T 2 robotics demos.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 GR00T 2 news GTC Washington December 1 2026",
+          "Nvidia Nemotron 4 Super specialized open AI models risk benchmark details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "OpenAI Adds Codex Capabilities for White-Collar Work",
+        "hook": "OpenAI is pushing Codex beyond coding and toward a bigger prize: everyday enterprise work.",
+        "angle": "OpenAI released new Codex capabilities intended to broaden the agentic tool’s uses in the workplace and court enterprise users. The available report does not specify the feature list, so the key question to verify is which tasks the new capabilities can actually perform and how they fit into work processes.",
+        "money_angle": "Viewers can test Codex on a repetitive work task they already handle, measuring time saved before considering it for client or business workflows.",
+        "visual_world": "Codex interface, an agent working through office tasks, code and document windows, and workplace automation diagrams.",
+        "search_queries": [
+          "OpenAI Codex new capabilities white-collar work news December 2026",
+          "OpenAI Codex workplace agent launch details December 1 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Search Turns Into a Fight Over Consent and Compensation",
+        "hook": "AI search is raising a practical question for publishers: who gets paid when their content is used?",
+        "angle": "A December 1 roundup reports that Cloudflare began billing for AI search and that Google decoupled an opt-out choice, framing the shift as a move from reading content toward deciding consent and compensation. The snippets provide limited detail on the billing mechanics and Google change, making the original announcements essential to verify.",
+        "money_angle": "Publishers and site owners can review their crawler and AI-search settings, then assess whether access controls or paid access make sense for their content.",
+        "visual_world": "Search results and AI answer interfaces, a publisher website settings panel, Cloudflare billing screens, and a diagram of crawler access and compensation.",
+        "search_queries": [
+          "Cloudflare begins billing for AI search news December 1 2026 details",
+          "Google decouples AI search opt out news December 1 2026 details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "OpenAI, Anthropic, and Google Face a Lawsuit to Halt Frontier AI Work",
+        "hook": "A lawsuit is asking a court to stop work on some of the world’s best-known AI products.",
+        "angle": "Reuters reports that a lawsuit seeks to halt frontier AI development by OpenAI, Google, and Anthropic, naming products including ChatGPT, Gemini, and Claude. The complaint alleges public nuisance and unfair business practices under California law; the filing is an allegation, not a court ruling.",
+        "money_angle": "AI founders and investors can track the case for potential implications to product roadmaps and risk planning, without treating the complaint as a confirmed change in the law.",
+        "visual_world": "Court filing pages, courthouse exterior, ChatGPT, Gemini, and Claude interfaces, and a timeline contrasting allegations with legal proceedings.",
+        "search_queries": [
+          "OpenAI Google Anthropic lawsuit halt frontier AI development Reuters details",
+          "OpenAI Google Anthropic California public nuisance lawsuit news complaint"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "ZTZONr4XsEE",
+    "url": "https://youtube.com/watch?v=ZTZONr4XsEE",
+    "privacy": "public"
+  }
+}
