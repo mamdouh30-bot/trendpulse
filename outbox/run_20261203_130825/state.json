@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Amazon’s Free Fast Model, Google’s Coding Agents, and the AI Moves to Watch",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Amazon’s Ergo Brings Open-Weight AI at Up to 2,200 Tokens per Second",
+        "hook": "Amazon says its new open-weight model can generate at up to 2,200 tokens per second—and it costs nothing to access.",
+        "angle": "Amazon has debuted Ergo under its custom open-weights license, positioning it as a fast, free-to-access model. If its speed and licensing terms hold up in practice, it could give builders another option for powering AI products and agents.",
+        "money_angle": "Builders can test Ergo as a potential low-cost model for prototypes or AI services, while checking the license carefully before commercial use.",
+        "visual_world": "Amazon announcement graphics, model outputs racing across a terminal, inference-speed comparisons, and a developer wiring Ergo into an AI app.",
+        "search_queries": [
+          "Amazon Ergo open weights model news 2200 tokens per second",
+          "Amazon Ergo Open-Weights License details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Antigravity 2.0 Adds a Desktop App, CLI, and SDK",
+        "hook": "Google is pushing its agentic coding tool beyond the desktop—with a command line and an SDK for custom workflows.",
+        "angle": "Google unveiled Antigravity 2.0 at IO 2026, adding an updated desktop app, a CLI tool, and an SDK. Those additions could make it easier for developers to bring coding agents into their own workflows rather than use them only through a standalone interface.",
+        "money_angle": "Developers can explore the CLI and SDK to automate repetitive coding tasks or build workflow integrations, then package useful solutions for clients.",
+        "visual_world": "Antigravity’s desktop interface, a terminal running its CLI, code changes appearing in an editor, and a developer assembling an agent workflow with the SDK.",
+        "search_queries": [
+          "Google Antigravity 2.0 news desktop app CLI SDK",
+          "Google Antigravity 2.0 details IO 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "NVIDIA Expands Its Open-Model Push with Nemotron 4 and GR00T 2",
+        "hook": "NVIDIA is extending its AI ambitions from enterprise models to robots, with two new open-model announcements.",
+        "angle": "At GTC Washington, D.C., NVIDIA previewed Nemotron 4 and GR00T 2 as part of an expansion of its open-model lineup. The pairing points to a broader strategy: offering models for enterprise AI while also advancing the software behind embodied and robotic systems.",
+        "money_angle": "AI developers and robotics teams can investigate whether these models fit their products, and service providers can build implementation or customization work around relevant use cases.",
+        "visual_world": "NVIDIA GTC stage footage, model demos and dashboards, robotic hardware, and graphics connecting enterprise AI to embodied systems.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 GR00T 2 news GTC Washington 2026",
+          "NVIDIA Nemotron 4 GR00T 2 details open models"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Training Opt-Out Gets a Cross-Company Path",
+        "hook": "A single robots.txt opt-out could let websites tell several major AI companies not to train on their content.",
+        "angle": "Google, Microsoft, OpenAI, and Anthropic are reported to be backing one AI training opt-out using robots.txt, with Google and Microsoft starting in 2027. For publishers and site owners, the effort could make it simpler to communicate training preferences across major AI services, though the practical scope and enforcement still matter.",
+        "money_angle": "Publishers can review their robots.txt strategy and track which crawlers honor the shared opt-out before deciding how to protect or license valuable content.",
+        "visual_world": "A website’s robots.txt file, crawler requests moving across a network map, publisher analytics, and logos for the participating AI companies.",
+        "search_queries": [
+          "Google Microsoft OpenAI Anthropic AI training opt-out news robots.txt",
+          "AI training opt-out robots.txt details Google Microsoft 2027"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "jfzILqo32y0",
+    "url": "https://youtube.com/watch?v=jfzILqo32y0",
+    "privacy": "public"
+  }
+}
