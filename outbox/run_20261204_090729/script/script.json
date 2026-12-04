@@ -1,0 +1,493 @@
+{
+  "title": "AI News: Nvidia’s Open Models, Google’s Gemini 4, and the Safety Fight Reshaping AI",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Four AI stories are moving fast today, and the real signal is bigger than the hype. Nvidia is opening new doors for agents and robots, Google is making a coding claim worth testing, and the safety fight could reshape the whole market. Here’s what matters—and where the money might be.",
+      "visual_query": "engineers walking through technology lab",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Nvidia says its Nemotron 4 Super can generate tokens up to five times faster for agentic tasks. That sounds huge—but the reports don’t tell us the conditions behind the number. And Nvidia has another bet aimed at teaching robots physical skills from human video.",
+      "visual_query": "robot arms working on assembly line",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "That robot story points to a bigger shift: AI models moving out of chat windows and into the physical world. If these tools work reliably, builders could sell tailored robotics deployments and integrations. But there’s a catch: speed claims and demos aren’t proof. Let’s separate what’s verified from what still needs testing.",
+      "visual_query": "close up robotic hand grasping objects",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "Nvidia is expanding its open-model push with Nemotron 4 and GR00T 2. At GTC Washington, it announced models aimed at two very different jobs: enterprise agents and robotics. That puts Nvidia’s latest bet in the hands of builders looking to create and customize AI systems.",
+      "visual_query": "engineers walking through technology conference",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "First up is Nemotron 4, Nvidia’s model family for enterprise agents. Agents are AI systems designed to carry out tasks, not just answer a prompt. Nvidia says Nemotron 4 Super can generate tokens up to five times faster for agentic tasks—but the supplied reports don’t say under what conditions.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "That speed claim is worth testing, not taking on faith. The reports don’t provide the setup behind the five-times figure, so it doesn’t tell you what happens across every model, workload, or deployment. If you build agents, measure latency on your own tasks before promising customers a faster service.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "The second announcement moves from software to the physical world. GR00T 2 is Nvidia’s robotics model, and reports describe it teaching robots physical skills from human video and a small number of demonstrations. The pitch: show a robot what a task looks like, then help it learn how to perform it.",
+      "visual_query": "robot arm working on assembly line",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "That approach could matter when collecting robot training examples is difficult. Human video may offer one source of demonstrations, while a small number of examples could reduce how much task-specific training is needed. But the reports don’t quantify the reduction or show which skills GR00T 2 handles reliably.",
+      "visual_query": "robot hand picking objects closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "So keep the distinction clear: Nvidia announced open models for enterprise agents and robotics, but the supplied coverage doesn’t establish that either model is best for your use case. Treat the announcements as options to evaluate. Your real workload—and the cost and reliability of running it—should make the call.",
+      "visual_query": "engineers testing robot in laboratory",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "Here’s the business play: pick one workflow in your agent project, or one repeatable robot task, and test whether Nvidia’s models fit. Track speed, quality, and the work needed to deploy them. If a customer needs help integrating the models, that implementation work can become the product.",
+      "visual_query": "technician adjusting industrial robot",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "Builders can compete by packaging a tailored deployment, connecting the model to a customer’s systems, and supporting it in production. Don’t sell a headline number; sell a working result you’ve measured. Nvidia’s open-model push creates a reason to investigate—but the advantage comes from solving a specific customer problem.",
+      "visual_query": "software engineers collaborating at monitors",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "That’s the practical takeaway: test Nemotron 4 or GR00T 2 against a real project, then build the integration around what works. And while Nvidia pushes open models into agents and robots, Google is reportedly making a very different move: a new Gemini aimed at coding and security.",
+      "visual_query": "robot arms moving factory floor",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "Google’s Gemini 4 Carbon reportedly beat Claude Opus 5.5 in tests. That’s a headline worth checking—but the reports don’t name the benchmarks or publish scores. So this is a reported result, not proof that Google has a broad performance lead.",
+      "visual_query": "engineers walking through a computing lab",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "Gemini 4 Carbon is described as a model focused on coding and finding security flaws. That puts the claim in a specific lane: software development and security testing, not every kind of AI task. The distinction matters if you’re choosing a model for work you actually sell.",
+      "visual_query": "hands typing code on laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "The comparison named Claude Opus 5.5, but the supplied coverage gives no benchmark names, scores, or testing conditions. Without those details, you can’t tell whether the result reflects coding speed, accuracy, security findings, or a narrow test. Don’t turn one reported win into a universal ranking.",
+      "visual_query": "software developers working at monitors",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "There’s another important limit: one report says access is restricted to top-tier subscribers. That could make testing harder or more expensive, and the coverage doesn’t give a price. Before you plan around the model, confirm what access you can actually get and what it costs you.",
+      "visual_query": "person comparing plans on laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "Here’s the useful move: take a real coding task from your workflow and run it through the models you can access. Use the same prompt, inputs, and success criteria. Track whether the code works, how much fixing it needs, and the time spent—not just which answer sounds smarter.",
+      "visual_query": "developer testing code on laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "Then test the security claim with a code sample you’re authorized to review. Check whether the model finds genuine flaws, whether its findings are actionable, and how many are false alarms. That’s how you turn a reported benchmark edge into evidence for your own product or team.",
+      "visual_query": "cybersecurity analyst reviewing code",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "Build a simple scorecard: successful tasks, correction time, useful security findings, and total cost. Compare Gemini 4 Carbon with Claude Opus 5.5 only where you can run a fair test. A model that wins your actual workload can improve margins; a headline alone can’t.",
+      "visual_query": "hands reviewing charts on computer",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "If Carbon isn’t available to you, don’t invent a result or build a paid promise around the reports. Test the best model you can access now, keep your evaluation repeatable, and rerun it when access changes. Your customers pay for reliable outcomes, not model names.",
+      "visual_query": "small business owner working laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+      "chapter_label": "STORY 2",
+      "narration": "So the play is simple: verify performance on your own workload, then choose the most cost-effective model for the paid product you’re building. That’s where the money is—not in a leaderboard claim without scores. And next, the AI safety fight moves from model tests to courtrooms.",
+      "visual_query": "courthouse steps people walking",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "AI giants face lawsuits seeking to halt frontier-model development. Nonprofits are taking major AI companies to court, alleging advanced systems could enable bioweapons or cyberattacks. They’re asking courts to stop development—not just add another safety warning.",
+      "visual_query": "courthouse steps people walking",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "These cases target frontier models: the most advanced AI systems companies are building. The allegations focus on potential misuse, including biological weapons and cyberattacks. That’s a serious claim, but it is an allegation—not a finding that any company caused harm.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "There’s a crucial caveat: reports differ on which companies are named. So don’t treat a headline’s list of defendants as settled. The actual filings are what establish who is being sued, what the plaintiffs allege, and what they’re asking a judge to do.",
+      "visual_query": "lawyers walking courthouse corridor",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "And right now, the supplied reporting does not establish a court ruling. A lawsuit seeking to halt development is not the same as a shutdown order. The legal fight could still matter to AI companies, but the immediate facts are allegations, filings, and uncertainty.",
+      "visual_query": "courthouse exterior flags moving",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "For businesses, that uncertainty is already useful as a planning signal. If your product depends on one AI provider, review exactly where that model sits in your customer workflow. Write down what breaks if access changes, and which tasks could move to another provider.",
+      "visual_query": "engineers reviewing laptops in office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "Then audit your model dependencies. List each provider, the product features that rely on it, and the data those features handle. Document your safeguards, too. That gives your team a clearer answer when customers, partners, or regulators ask how your AI system is controlled.",
+      "visual_query": "team examining server dashboard",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "Build a fallback before you need one. Test another provider against your real workflows, check whether outputs meet your quality bar, and estimate the cost of switching. You’re not betting that a court will halt development; you’re making sure one decision won’t strand your product.",
+      "visual_query": "developer switching between laptops",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "The practical play today: map dependencies, document safeguards, and test a backup provider. That won’t predict what courts decide, but it can help protect delivery if rules or court orders change. Keep the audit tied to your actual product—not a generic AI policy document.",
+      "visual_query": "business team planning around table",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "AI giants face lawsuits seeking to halt frontier-model development",
+      "chapter_label": "STORY 3",
+      "narration": "That’s the risk-control side of AI. Now let’s turn to the investor side: customer-support startup Decagon is reportedly testing interest at a $6 billion valuation. That number raises a practical question for service businesses—can AI support cut costs, or become an offering you can sell?",
+      "visual_query": "customer support agents working office",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "AI customer-support startup Decagon is testing investor interest at a $6 billion valuation. That’s the reported valuation—not a confirmed funding round, and not proof the company has closed a deal. Still, it tells you investors are looking closely at AI-powered customer service.",
+      "visual_query": "investors walking through modern office",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "Decagon is a startup in the customer-support AI space. The available report doesn’t provide its financials, so we can’t judge from this figure alone how much revenue it makes, how fast it’s growing, or whether that valuation is justified. Treat the number as investor interest, not a settled price.",
+      "visual_query": "hands typing on laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "That distinction matters if you run a service business. A headline valuation doesn’t show how much an AI support system saves in the real world, or whether customers are happy with the answers. The business case comes down to measurable results: fewer costly interactions, faster responses, and service that still works.",
+      "visual_query": "customer support team working together",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "So don’t start by trying to copy a startup’s valuation. Start with one repetitive support task your team handles today, and test whether AI can help with it. Keep a human in the loop while you check answer quality, escalation rates, and the time your staff actually gets back.",
+      "visual_query": "support worker typing headset closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "Before the test, record your current baseline: how long customers wait, how many issues need a human, and how often an answer has to be corrected. Then compare those same measures during the pilot. If quality slips, or the workload simply moves elsewhere, the automation hasn’t proved its value.",
+      "visual_query": "customer service team reviewing laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "If the numbers improve, there may be an offer to build around: tailored customer-service automation for businesses with similar support needs. But don’t promise savings before you can show them. Track the outcome, document where human review is needed, and price the service around results you can actually deliver.",
+      "visual_query": "business owner demonstrating software laptop",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "The $6 billion figure is a signal to investigate the market, not a guarantee of returns for customers, founders, or investors. Decagon’s finances aren’t included in the supplied report, and no funding round is confirmed. For your business, the useful question is narrower: can AI handle a real support task safely and better?",
+      "visual_query": "business owners discussing plans office",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "That gives you a concrete move today: choose one high-volume, repetitive support workflow, run a limited test, and compare cost, speed, and answer quality with your existing process. Use the evidence to decide whether to expand, improve the system, or stop. No valuation headline can replace that measurement.",
+      "visual_query": "hands comparing data on laptop",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "chapter_title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+      "chapter_label": "STORY 4",
+      "narration": "For service businesses, Decagon’s investor interest is a cue to test whether AI support can lower response costs or become a sellable automation offering—while measuring results before promising savings. That’s the practical takeaway from today’s AI news. Now let’s bring it all together in the wrap-up.",
+      "visual_query": "city traffic timelapse at dusk",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 41,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Nvidia is opening up models for agents and robots, with a claimed five-times token-speed boost that still needs real-world testing. Google’s Gemini 4 Carbon reportedly beat Claude Opus 5.5, but missing benchmark details mean you should test it on your own work. Lawsuits are seeking to halt frontier-model development; no ruling is established, so audit your model dependencies.",
+      "visual_query": "engineers walking through technology conference",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 42,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Subscribe for the next AI news digest, delivered every 12 hours. Which story could change your business most: Nvidia’s open models, Google’s coding model, the lawsuits, or Decagon’s customer-support bet? Tell me why in the comments.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2"
+    },
+    {
+      "num": 2,
+      "title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5"
+    },
+    {
+      "num": 3,
+      "title": "AI giants face lawsuits seeking to halt frontier-model development"
+    },
+    {
+      "num": 4,
+      "title": "AI customer-support startup Decagon tests investor interest at $6 billion"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}

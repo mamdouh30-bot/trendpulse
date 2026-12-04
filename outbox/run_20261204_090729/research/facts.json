@@ -1,0 +1,144 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia’s Open Models, Google’s Gemini 4, and the Safety Fight Reshaping AI",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+        "hook": "Nvidia is taking its AI ambitions beyond chips—and putting open models for agents and robots on the table.",
+        "angle": "Nvidia announced Nemotron 4 and GR00T 2 at GTC Washington, D.C., pitching open models for enterprise agents, robotics, and other industries. The company also projected up to five times higher throughput, though the provided reports do not specify the conditions behind that figure.",
+        "money_angle": "Builders can investigate whether Nvidia’s open models fit their agent or robotics projects, then compete by offering tailored deployments and integrations.",
+        "visual_world": "GTC stage and Nvidia branding, open-model diagrams, enterprise agent workflows, and a robot demonstration.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 news GTC Washington December 2026",
+          "NVIDIA GR00T 2 details open models throughput"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+        "hook": "A new frontier-model face-off puts Google narrowly ahead—but benchmark wins are only part of the story.",
+        "angle": "Tom’s Hardware reports that Google released Gemini 4 Carbon and that tests show it narrowly beating Claude Opus 5.5. The available item does not give the benchmark names or scores, so the comparison needs verification before making claims about broad model superiority.",
+        "money_angle": "Creators and developers can test Gemini 4 Carbon on their own real workloads and use verified performance differences to choose the most cost-effective model for paid products.",
+        "visual_world": "Gemini and Claude interfaces, side-by-side benchmark charts, prompt tests, and model-selection screens.",
+        "search_queries": [
+          "Google Gemini 4 Carbon news benchmark Claude Opus 5.5",
+          "Gemini 4 Carbon details release benchmark results"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI giants face lawsuits seeking to halt frontier-model development",
+        "hook": "Nonprofits are asking a court to stop some of the world’s biggest AI companies from building their most advanced models.",
+        "angle": "Multiple supplied reports describe nonprofits suing OpenAI, Google, Anthropic, Meta, and SpaceX’s AI unit, citing risks including bioweapons and cyberattacks and seeking to halt advanced AI development. The items establish that lawsuits were reported, but their overlapping coverage and differing company lists mean the filings and named defendants should be checked directly.",
+        "money_angle": "AI businesses can use the uncertainty as a reason to audit model dependencies, document safeguards, and prepare fallback providers before rules or court orders change.",
+        "visual_world": "Federal courthouse exterior, lawsuit filings, company logos, and a visual contrast between AI labs and safety-risk scenarios.",
+        "search_queries": [
+          "nonprofits lawsuit halt frontier AI development news OpenAI Google Anthropic",
+          "frontier AI lawsuit details December 2026 defendants court filing"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+        "hook": "Investors are weighing a reported $6 billion valuation for a startup focused on AI customer support.",
+        "angle": "The Information reports that Decagon is testing investor interest at a $6 billion valuation, against a backdrop of continued fundraising for AI startups. The supplied snippet says some startups are not seeing explosive revenue, but does not provide Decagon’s financials or confirm a completed funding round.",
+        "money_angle": "For service businesses, Decagon’s investor interest is a cue to test whether AI support can lower response costs or create a sellable customer-service automation offering—while measuring results before promising savings.",
+        "visual_world": "Customer-support chat interfaces, a service team dashboard, an AI-agent workflow, and a startup fundraising valuation graphic.",
+        "search_queries": [
+          "Decagon AI customer support news $6 billion valuation",
+          "Decagon investor interest fundraising details The Information"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia expands its open-model push with Nemotron 4 and GR00T 2",
+        "summary": "At GTC Washington, Nvidia announced open models aimed at enterprise agents and robotics. The company says Nemotron 4 Super can generate tokens up to five times faster for agentic tasks, though the supplied reports don’t specify the conditions behind that figure. Separately, reports describe GR00T 2 teaching robots physical skills from human video and a small number of demonstrations.",
+        "why_it_matters": "Builders can explore Nvidia’s models for agent or robotics projects and offer specialized deployment and integration services. Treat performance claims as something to verify on your own workloads.",
+        "key_facts": [],
+        "money_angle": "Builders can investigate whether Nvidia’s open models fit their agent or robotics projects, then compete by offering tailored deployments and integrations.",
+        "sources": [
+          {
+            "host": "martincid.com",
+            "url": "https://www.martincid.com/technology-sv/nvidia-nemotron-4-super-open-model-agents-5x-faster/"
+          },
+          {
+            "host": "thenextweb.com",
+            "url": "https://thenextweb.com/news/nvidia-vera-rtx-pro-server-openshell-ai-agents"
+          },
+          {
+            "host": "blockchain.news",
+            "url": "https://blockchain.news/news/nvidia-nemotron-4-open-models"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini 4 Carbon reportedly edges Claude Opus 5.5",
+        "summary": "Reports say Google released Gemini 4 Carbon, a model focused on coding and finding security flaws, and that it beat Claude Opus 5.5 in tests. The supplied coverage lacks benchmark names and scores, so it doesn’t establish a broad performance lead. One report says access is limited to top-tier subscribers.",
+        "why_it_matters": "Developers and creators can test the model on their actual tasks and compare quality, cost, and access before choosing it for a paid product.",
+        "key_facts": [],
+        "money_angle": "Creators and developers can test Gemini 4 Carbon on their own real workloads and use verified performance differences to choose the most cost-effective model for paid products.",
+        "sources": [
+          {
+            "host": "geeky-gadgets.com",
+            "url": "https://www.geeky-gadgets.com/google-gemini-4-carbon-announced/"
+          },
+          {
+            "host": "androidheadlines.com",
+            "url": "https://www.androidheadlines.com/2026/11/gemini-4-carbon-ai-benchmark-cost-claude.html"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/google-introduces-gemini-4-neon-ai-model-claims-it-outperforms-claude-opus-55-and-gpt-62-sol/ar-AA2hM1Z7?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI giants face lawsuits seeking to halt frontier-model development",
+        "summary": "Multiple reports describe lawsuits by nonprofits against major AI companies, alleging risks such as bioweapons and cyberattacks and seeking to halt advanced AI development. Coverage differs on which companies are named, so the filings and defendants should be checked directly. The supplied items don’t establish any court ruling.",
+        "why_it_matters": "AI businesses can reduce exposure by documenting safeguards, reviewing model dependencies, and preparing alternative providers in case legal or regulatory changes affect their tools.",
+        "key_facts": [],
+        "money_angle": "AI businesses can use the uncertainty as a reason to audit model dependencies, document safeguards, and prepare fallback providers before rules or court orders change.",
+        "sources": [
+          {
+            "host": "thestate.com",
+            "url": "https://www.thestate.com/news/business/article318050017.html"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI customer-support startup Decagon tests investor interest at $6 billion",
+        "summary": "The Information reports that Decagon is testing investor interest at a $6 billion valuation. The supplied snippet doesn’t provide the company’s financials or confirm that a funding round has closed.",
+        "why_it_matters": "Service businesses can test whether AI support reduces response costs or can be packaged as an automation service. Measure results before promising savings.",
+        "key_facts": [],
+        "money_angle": "For service businesses, Decagon’s investor interest is a cue to test whether AI support can lower response costs or create a sellable customer-service automation offering—while measuring results before promising savings.",
+        "sources": [
+          {
+            "host": "theinformation.com",
+            "url": "https://www.theinformation.com/newsletters/ai-agenda/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest"
+          },
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/decagon-6-billion-valuation-investors-buyers/"
+          },
+          {
+            "host": "pymnts.com",
+            "url": "https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/"
+          }
+        ]
+      }
+    ],
+    "summary": "At GTC Washington, Nvidia announced open models aimed at enterprise agents and r; Reports say Google released Gemini 4 Carbon, a model focused on coding and findi; Multiple reports describe lawsuits by nonprofits against major AI companies, all; The Information reports that Decagon is testing investor interest at a $6 billio"
+  }
+}
