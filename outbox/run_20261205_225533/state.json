@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia’s Open Models, Google’s Real-Time AI, and the New Agent Workplace",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia’s Nemotron 4 Pushes Open-Weight AI Further",
+        "hook": "Nvidia is expanding its open-model playbook—and giving builders another model family to inspect and adapt.",
+        "angle": "Nvidia announced Nemotron 4, an open-weight model family, with the announcement reinforcing the company’s role as a major backer of open-weight AI. The provided reports identify it as a December 1 release, but do not specify benchmark results or licensing terms, so those details need verification before making performance claims.",
+        "money_angle": "Builders can evaluate the models for suitable products and prototypes, then monetize implementation or customization work if the verified license permits their use.",
+        "visual_world": "Nvidia announcement graphics, model-family diagrams, open-model repositories, and developers testing models in local or cloud environments.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 news December 1 2026 open weights",
+          "NVIDIA Nemotron 4 details model family license use cases"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Brings Gemini 4 Live Into Real-Time Voice and Translation",
+        "hook": "Google says its new live AI can start responding in just 0.39 seconds.",
+        "angle": "Google unveiled Gemini 4 Live and Live Translate, with VentureBeat reporting 0.39-second initial audio latency and positioning the launch against voice-AI competitors. The reports point to a more immediate conversational experience, though product availability, language coverage, and exact feature limits should be confirmed from Google’s own details.",
+        "money_angle": "Creators and businesses can test live voice and translation workflows for multilingual content or customer interactions, and offer setup services once access and supported languages are confirmed.",
+        "visual_world": "A phone conversation demo, animated audio waveforms, translated subtitles switching languages, and a latency comparison graphic.",
+        "search_queries": [
+          "Google Gemini 4 Live news 0.39 seconds latency",
+          "Google Gemini 4 Live Translate details availability languages"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Amazon AWS Launches AI-Agent-Powered Quick Docs",
+        "hook": "AWS is taking aim at office software with AI agents built into its new document tools.",
+        "angle": "A report says Amazon AWS launched Quick Docs as a rival to Microsoft Office, describing Word- and Excel-like tools powered by AI agents. The source snippet does not spell out pricing, supported features, or rollout scope, making those key facts to verify before comparing it directly with established office suites.",
+        "money_angle": "Small businesses can trial the tools for routine document and spreadsheet workflows, while consultants can earn by helping teams assess fit and migrate only if the feature set works for them.",
+        "visual_world": "A document editor beside a spreadsheet, an AI agent drafting and organizing content, and a small-business workflow switching between files.",
+        "search_queries": [
+          "Amazon AWS Quick Docs news AI agents launch",
+          "AWS Quick Docs details features pricing availability"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "ZORO Social Offers an AI Autopilot for Social Posts and Replies",
+        "hook": "A new social tool says it can draft a week of branded posts—and inbox replies—for approval.",
+        "angle": "ZORO Marketing and Technology announced ZORO Social, whose AI Autopilot drafts a full week of on-brand posts and inbox replies for approval, with a free trial mentioned in the report. That makes it a practical lead for creators and small businesses, but the supplied item does not establish platform integrations, plan limits, or how well its drafts perform.",
+        "money_angle": "Freelancers and small agencies can test the free offer, then package human-reviewed weekly content and inbox-management services for clients if the tool proves reliable.",
+        "visual_world": "A social media calendar filling with draft posts, an inbox reply queue awaiting approval, and a creator reviewing branded content on a dashboard.",
+        "search_queries": [
+          "ZORO Social news AI Autopilot launch",
+          "ZORO Social details free trial features integrations"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "YvSP9zABs2o",
+    "url": "https://youtube.com/watch?v=YvSP9zABs2o",
+    "privacy": "public"
+  }
+}
