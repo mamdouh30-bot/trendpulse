@@ -1,0 +1,136 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Real-Time AI, NVIDIA’s Open Models, and the Next AI Business",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s Gemini 4 Live Makes Voice AI Nearly Instant",
+        "hook": "Google says its AI can start answering in less than half a second—and translate more than 70 languages.",
+        "angle": "Google announced Gemini 4 Live, which reportedly responds to speech in 0.39 seconds and begins translation in under two seconds across more than 70 languages. If those figures hold up in real use, voice AI could feel less like a chatbot and more like a live interpreter or assistant.",
+        "money_angle": "Creators and small businesses can test real-time voice workflows for multilingual customer support, interviews, and content localization.",
+        "visual_world": "A phone-based voice assistant waveform, multilingual subtitles appearing in real time, and a fast-paced demonstration of a conversation switching languages.",
+        "search_queries": [
+          "Google Gemini 4 Live news 0.39 seconds 70 languages",
+          "Gemini 4 Live details real-time translation December 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "NVIDIA Opens Up Its AI Push With Nemotron 4 and GR00T 2",
+        "hook": "NVIDIA’s latest open-model bet reaches beyond chatbots—into enterprise agents and robots.",
+        "angle": "NVIDIA announced Nemotron 4 and GR00T 2 at GTC Washington, D.C., presenting them as part of an expansion into open models for enterprise agents, robotics, and other industries. The company also projected up to five times higher throughput, a claim worth checking against independent benchmarks and deployment details.",
+        "money_angle": "Builders can investigate whether the models and their licensing suit lower-cost enterprise-agent or robotics prototypes before committing to a paid proprietary stack.",
+        "visual_world": "NVIDIA GTC stage footage, model and throughput graphics, robotic hands and humanoid robots, plus an enterprise agent dashboard.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 news GTC December 2026",
+          "NVIDIA GR00T 2 details open models throughput"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Anthropic Pauses Advanced Model Releases Over Safety",
+        "hook": "As the race for stronger AI accelerates, Anthropic says it is slowing down its public releases.",
+        "angle": "Anthropic CEO Dario Amodei said the company has paused the general release of new advanced AI models while it works to keep safety and security measures apace with development. A separate report describes a six-week delay, but the available items do not establish that as the full scope of the pause.",
+        "money_angle": "AI teams can use the pause as a prompt to build safety evaluations and fallback plans into products rather than relying on a model release schedule.",
+        "visual_world": "A model-release calendar stopping at a safety checkpoint, red-team testing screens, security review rooms, and a comparison of deployment gates.",
+        "search_queries": [
+          "Anthropic news pause general release advanced AI models safety Amodei",
+          "Anthropic model release delay six weeks news December 2026"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Meta Turns AI Popularity Into a Subscription Business",
+        "hook": "Meta is trying to turn its AI spending—and surging app interest—into recurring revenue.",
+        "angle": "A report says Meta has launched a subscription business built around AI, while another says its Muse AI app downloads are soaring and that the app surpassed ChatGPT as a top free app. Together, these reports point to a consumer-AI monetization opportunity, though the supplied items do not provide subscription pricing or detailed product terms.",
+        "money_angle": "Creators can study which AI features users will pay for and test a focused subscription service of their own, while verifying Meta’s pricing and availability before making comparisons.",
+        "visual_world": "A mobile app-store ranking, a Meta AI subscription screen, product feature cards, and a simple diagram showing free users converting to subscribers.",
+        "search_queries": [
+          "Meta AI subscription business news details December 2026",
+          "Meta Muse AI downloads surpassed ChatGPT top free app news"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s Gemini 4 Live Makes Voice AI Nearly Instant",
+        "angle": "Google says Gemini 4 Live can respond to speech in 0.39 seconds, while its Live Translate feature supports more than 70 languages. If that speed holds up in everyday use, voice AI could feel more like a live interpreter than a chatbot.",
+        "money_angle": "Creators and small businesses can test real-time voice workflows for multilingual customer support, interviews, and content localization.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/google-gemini-4-live-public-release/"
+          },
+          {
+            "host": "thetechhacker.com",
+            "url": "https://thetechhacker.com/news/google-gemini-4-live-launch/"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/google-launches-gemini-4-live-and-live-translate-faster-voice-responses-real-time-translation-in-70-languages/ar-AA2iKH0o?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "NVIDIA Opens Up Its AI Push With Nemotron 4 and GR00T 2",
+        "angle": "At GTC Washington, D.C., NVIDIA announced Nemotron 4 and GR00T 2 as part of a broader push into open models for enterprise agents, robotics, and other industries. The company also projected up to five times higher throughput, a claim builders should check against independent benchmarks and deployment details.",
+        "money_angle": "Builders can investigate whether the models and their licensing fit lower-cost enterprise-agent or robotics prototypes before committing to a paid proprietary stack.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/technology/tech-companies/nvidia-launches-nemotron-4-open-ai-models-with-5x-faster-agents-days-after-jensen-huang-s-dramatic-return/ar-AA2iDoLu?ocid=BingNewsVerp"
+          },
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-claims-up-to-5x-throughput-for-enterprise-agents-with-nemotron-4-super/ar-AA2iEe1l?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Anthropic Pauses Advanced Model Releases Over Safety",
+        "angle": "Anthropic CEO Dario Amodei said the company has paused general releases of new advanced models while it works to keep safety and security measures apace with development. A separate report describes a six-week delay, but the available information does not establish that as the full scope of the pause.",
+        "money_angle": "AI teams can use the pause as a prompt to build safety evaluations and fallback plans into products rather than relying on a model release schedule.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "ntd.com",
+            "url": "https://www.ntd.com/anthropic-paused-release-of-advanced-ai-models-to-improve-safety-ceo-says_1188261.html"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Meta Turns AI Popularity Into a Subscription Business",
+        "angle": "Reports say Meta has launched an AI subscription business as downloads of its Muse AI app surge; one report says the app surpassed ChatGPT as a top free app. The supplied information does not include subscription pricing or detailed product terms, so the business model is still worth verifying.",
+        "money_angle": "Creators can study which AI features users will pay for and test focused subscription services of their own, while checking Meta’s pricing and availability before making comparisons.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/media-advertising/articles/meta-one-turns-instagram-whatsapp-150217780.html"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}
