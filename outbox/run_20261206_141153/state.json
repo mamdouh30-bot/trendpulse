@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI Tools: Free Multimodal Search, Agent-Powered Office Apps, and More",
+    "digest_label": "AI TOOLS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Mistral’s Free AI Can Search Images and Videos",
+        "hook": "Mistral is bringing AI search beyond text—and the tool is free.",
+        "angle": "A December 1 item reports that Mistral released a free multimodal AI that can search images and videos. That could make visual content easier to explore, though the supplied report gives no further product specifications.",
+        "money_angle": "Creators and researchers can investigate whether the free tool speeds up finding useful visual references before paying for a specialized search service.",
+        "visual_world": "A visual search interface, image and video grids, and a query moving from text into visual results.",
+        "search_queries": [
+          "Mistral free AI image video search news",
+          "Mistral multimodal search tool details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "AWS Launches AI-Agent Office Rivals",
+        "hook": "Amazon says its AI agents can power new alternatives to Word and Excel.",
+        "angle": "A report says AWS launched Quick Docs to rival Microsoft Office, with AI agents powering the products. The announcement could matter to businesses looking for new ways to create and work with documents and spreadsheets, but the supplied item does not specify capabilities or pricing.",
+        "money_angle": "Small businesses can compare Quick Docs with their current office tools and test whether it reduces document or spreadsheet work before switching.",
+        "visual_world": "Document and spreadsheet interfaces, an AI agent assisting with edits, and a small-business workflow.",
+        "search_queries": [
+          "AWS Quick Docs launch news",
+          "Amazon Quick Docs AI agents details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "DeepMind’s Open CellGemma Targets Drug Research",
+        "hook": "Google DeepMind says its open model can predict how cells respond to drugs.",
+        "angle": "Google DeepMind announced CellGemma on December 1 as an open foundation model for predicting cellular responses to drugs. The research-focused release could give drug-discovery teams a new model to evaluate, although the supplied item does not provide performance results or deployment terms.",
+        "money_angle": "Biotech builders can assess whether the open model fits their research workflow, while checking its actual access terms and validating results before relying on it.",
+        "visual_world": "A biomedical lab, cell-response visualizations, drug candidate comparisons, and a model interface.",
+        "search_queries": [
+          "Google DeepMind CellGemma news",
+          "CellGemma open model drug response details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "ZORO Social Offers AI-Drafted Posts and Inbox Replies",
+        "hook": "A new social tool says it can draft a week of branded posts—and reply to messages.",
+        "angle": "ZORO Marketing and Technology launched ZORO Social with an AI Autopilot that drafts a full week of on-brand posts and inbox replies for approval. The item says it is free to try, positioning it as a possible time-saver for businesses managing social accounts.",
+        "money_angle": "Freelancers and small agencies can try it to produce social drafts faster, then sell human-reviewed content and inbox-management services to local businesses.",
+        "visual_world": "A weekly social calendar, draft posts awaiting approval, and an inbox with suggested replies.",
+        "search_queries": [
+          "ZORO Social AI Autopilot launch news",
+          "ZORO Social weekly posts inbox replies details"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "PmevLtVjGew",
+    "url": "https://youtube.com/watch?v=PmevLtVjGew",
+    "privacy": "public"
+  }
+}
