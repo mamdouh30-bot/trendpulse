@@ -1,0 +1,390 @@
+{
+  "title": "AI News: NVIDIA’s Open Models, Fujitsu’s 10x Claim, and Meta’s AI Subscription Bet",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Three AI stories worth your time today: open models, a bold productivity claim, and a subscription bet that could reshape how creators make money. Here’s what matters—and where the opportunity might be.",
+      "visual_query": "data center server aisle lights",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "NVIDIA is expanding its open-model push with Nemotron 4 and GR00T 2. One targets model builders; the other points toward robotics. That could give businesses new prototypes to test—but the license, access, and costs still matter.",
+      "visual_query": "robot arms working on assembly line",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "The bigger question: can open AI turn into practical products, not just impressive demos? We’ll look at what these releases could mean for enterprise and robotics—and what you should verify before investing a dollar.",
+      "visual_query": "engineers walking through robotics lab",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "NVIDIA is pushing open AI beyond chatbots—and into the machines that move through the real world. That’s the big idea behind its open-model push, which includes Nemotron 4 and GR00T 2. The opportunity is not just another conversation with a bot. It’s exploring what AI models could do in enterprise systems and robotics.",
+      "visual_query": "robot arms working on assembly line",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "Here’s the distinction: Nemotron 4 and GR00T 2 are model releases, not a single finished product you install and start earning from. The research available for this story doesn’t provide technical specifications, release dates, benchmark results, or licensing terms. So don’t treat the names alone as proof that a model fits your project.",
+      "visual_query": "engineers walking through robotics lab",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "The broader shift is worth watching. Open-model releases can give builders another route to test AI for business workflows or physical machines, rather than relying only on a packaged chatbot. But whether these particular releases suit your needs depends on details we can’t confirm here, including access, licensing, and the costs of running them.",
+      "visual_query": "hands typing on laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "For robotics teams, the question is practical: can a model help with a prototype that has a clear job to do? Start by writing down the task, the hardware and software it must work with, and what success looks like. Then check whether GR00T 2 actually supports that use case before you commit engineering time.",
+      "visual_query": "robot testing movements in lab",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "For enterprise builders, apply the same discipline to Nemotron 4. Pick one workflow you already understand, and assess the model against your current process. You’ll need to verify the available model access, terms of use, and operating costs directly; the research for this story does not establish those details.",
+      "visual_query": "business team reviewing laptop together",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "That’s where the money angle sits: not in buying into a headline, but in seeing whether these releases make a useful prototype possible. A focused test can tell you whether the model fits your workload, or whether setup, integration, and running costs erase the upside. Check the official release information before you build.",
+      "visual_query": "developer testing software on laptop",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "Your move today: choose one enterprise or robotics problem, define a measurable result, and investigate whether Nemotron 4 or GR00T 2 can help. Before investing, validate licensing, access, and costs. If those checks work out, you have a grounded reason to prototype; if not, you’ve avoided spending on an unverified promise.",
+      "visual_query": "engineer inspecting robotic equipment",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "NVIDIA’s open-model push is a reminder that AI opportunities can reach beyond the screen—but the useful business case is the one you can test. Keep the experiment small, compare it with your existing approach, and verify the details before scaling. Next, we’re looking at a different AI bet: subscriptions and the climb in Muse downloads.",
+      "visual_query": "robot moving through warehouse aisle",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+      "chapter_label": "STORY 1",
+      "narration": "So don’t confuse a model announcement with a ready-made business. Nemotron 4 and GR00T 2 may be worth investigating for enterprise or robotics prototypes, but the practical decision comes down to fit, terms, access, and cost. Check those first, then let a real test—not the excitement around open AI—decide whether to invest.",
+      "visual_query": "technician working beside industrial robot",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "Google’s latest Flash upgrade is pitched as faster—and better at handling complex tasks. That’s the promise behind Gemini 3.8 Flash. If it holds up in the work you actually do, this could be more than a speed bump: it could change how much useful AI your team gets for the time and money.",
+      "visual_query": "engineers walking through technology lab",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "First, what is it? Gemini 3.8 Flash is Google’s Flash model, presented as an upgrade aimed at faster responses and more complex work. That matters because a model isn’t useful just because it sounds capable. It has to finish real tasks quickly, and produce results you can trust enough to use.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "Here’s the important limit: the research details available for this story don’t include benchmark scores, launch dates, pricing, or specific feature comparisons. So we shouldn’t pretend there’s a verified number proving how much faster it is, or claim it beats another model. The practical question is simpler: does it perform better on your workload?",
+      "visual_query": "computer screens in busy office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "Test that with a task you already repeat: drafting, summarizing, research, or another job your team routinely pays to complete. Give Gemini 3.8 Flash the same inputs and instructions you use elsewhere. Then review the output, not just the first impression. A quick answer only helps if it saves time without adding cleanup.",
+      "visual_query": "worker reviewing laptop documents",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "Keep the comparison fair. Run the same task more than once, and track three things: quality, speed, and subscription cost. Note how often a person has to correct the result, too. If the model is fast but creates extra editing, that isn’t a productivity win. Your real benchmark is the finished work per dollar.",
+      "visual_query": "closeup hands comparing laptop screens",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "This is especially useful for creators and small teams, where one paid tool can quietly become a meaningful monthly expense. Don’t switch based on a headline or a flashy demo. Try Gemini 3.8 Flash on a repeatable job you already pay to get done, and compare the result with your current process.",
+      "visual_query": "small team working around laptop",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "Make the test concrete: choose one recurring task, record how long it takes, and save the output for a side-by-side quality check. Then compare the subscription cost against the time actually saved. The research doesn’t establish a price or a specific benchmark, so let your own workflow supply the evidence before you commit.",
+      "visual_query": "person timing work beside laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "The takeaway: Gemini 3.8 Flash is being pitched for speed and more complex tasks, but the money angle is personal. Test it where you already spend time or money, then switch only if quality, speed, and subscription cost make sense together. That’s how you turn an AI upgrade into a business decision.",
+      "visual_query": "creator editing video at desk",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+      "chapter_label": "STORY 2",
+      "narration": "So, try the model against work you already do—not a task designed to make any AI look impressive. Keep the comparison grounded in measurable results, and don’t assume the claims settle the question. Next, we’re looking at Meta’s AI subscription bet and what rising Muse downloads could mean for creators.",
+      "visual_query": "city traffic timelapse at dusk",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "Meta may be turning AI attention into a new subscription business—and its Muse app is drawing users. That’s the signal to watch: not just whether people download an AI app, but whether Meta can turn that interest into a paid product. For creators, this could offer a useful case study in how to package AI for a specific audience.",
+      "visual_query": "people using phones in busy cafe",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "Here’s what we can say from the information available: Muse is Meta’s app, and downloads are climbing. The research doesn’t give a download total, launch date, subscription price, or a list of paid features. So don’t mistake rising attention for proof that the business model is already working.",
+      "visual_query": "closeup hands scrolling smartphone screen",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "The bigger bet is subscriptions: getting users to pay repeatedly for AI, rather than treating every interaction as a one-off. That could make revenue more predictable, but only if the product solves a problem people come back to. Downloads measure reach; they don’t tell you how many users will pay or stay.",
+      "visual_query": "wide shot people walking through office",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "That gap matters if you’re building a creator business. A burst of installs can look impressive, but the practical questions are what users get, how often they need it, and whether the paid version earns its price. We don’t have those answers for Muse here, so treat the subscription bet as a model to examine—not a proven formula.",
+      "visual_query": "creator working at laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "For now, don’t copy the headline. Map one narrow job your audience already wants done, then ask whether AI can deliver it consistently enough to justify a recurring fee. Think a focused service, not a vague promise to offer more AI. The value has to be clear before you ask people to subscribe.",
+      "visual_query": "small business owner typing laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "Then test the offer with your audience before you build around it. Track how many people show interest, how many actually pay, and whether they keep using it. Those are the conversion and retention numbers you need. Meta’s rising Muse downloads don’t supply that evidence for your business; your own test does.",
+      "visual_query": "hands reviewing charts on laptop",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "Check Meta’s actual subscription features and terms before treating Muse as a blueprint. The research here doesn’t specify what’s included or what it costs, so don’t invent a comparison—or promise customers features you haven’t verified. If you’re evaluating the app, use official product information and confirm what’s available to you.",
+      "visual_query": "person researching on laptop at desk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "The money play today is simple: choose one paid task your audience already struggles with, sketch an AI service around that task, and test whether people will pay before you invest heavily. Use Muse as a prompt to study packaging, not as proof of conversion. Verify the features and numbers first; the official details are worth checking before you act.",
+      "visual_query": "creator planning ideas in notebook",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+      "chapter_label": "STORY 3",
+      "narration": "Meta’s subscription bet is a reminder that attention is only the opening move; a useful product has to earn the repeat payment. For creators, that means start focused, validate demand, and measure retention—not just downloads. That’s our final story; now let’s bring the episode together with the practical takeaways.",
+      "visual_query": "wide shot team walking modern office",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "NVIDIA is pushing further into open models, with Nemotron 4 and GR00T 2 giving builders new options to evaluate for enterprise and robotics prototypes. Google’s Gemini 3.8 Flash is aimed at faster, more complex tasks, but test it against work you already pay to do. Meta’s Muse downloads are climbing as the company bets on AI subscriptions; creators should watch whether users actually convert.",
+      "visual_query": "engineers walking through robotics lab",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Subscribe for the next AI news digest in 12 hours. Which bet looks most useful to you: NVIDIA’s open models, Google’s faster AI, or Meta’s subscription strategy? Tell me what you’d test first—and what result would make it worth paying for.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2"
+    },
+    {
+      "num": 2,
+      "title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks"
+    },
+    {
+      "num": 3,
+      "title": "Meta Bets on AI Subscriptions as Muse Downloads Climb"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}

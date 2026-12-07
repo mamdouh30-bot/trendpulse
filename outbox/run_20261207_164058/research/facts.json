@@ -1,0 +1,140 @@
+{
+  "topic": {
+    "title": "AI News: NVIDIA’s Open Models, Fujitsu’s 10x Claim, and Meta’s AI Subscription Bet",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+        "hook": "NVIDIA is pushing open AI beyond chatbots—and into the machines that move through the real world.",
+        "angle": "NVIDIA previewed Nemotron 4 and GR00T 2 at its December 1 event, according to the supplied report. The announcement points to an open-model strategy spanning enterprise AI and robotics, though the item does not provide model benchmarks or availability details.",
+        "money_angle": "Builders can investigate whether NVIDIA’s model releases support new enterprise or robotics prototypes, then validate licensing, access, and costs before investing.",
+        "visual_world": "NVIDIA event footage, model names on screen, enterprise data centers, robot simulations, and physical robots navigating a test environment.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 news December 2026",
+          "NVIDIA GR00T 2 details open models"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Fujitsu Says Its PHOTON AI Foundation Speeds Up LLM Processing 10x",
+        "hook": "Fujitsu says one new AI system can make large-language-model processing ten times faster.",
+        "angle": "A supplied report says Fujitsu announced PHOTON on December 4 and claims it accelerates LLM processing by 10x. The item gives little technical detail, so the headline number needs independent verification and context about the hardware, workload, and comparison baseline.",
+        "money_angle": "AI teams can track the underlying benchmarks and, if verified, compare PHOTON’s potential inference savings against their current serving costs.",
+        "visual_world": "Fujitsu-branded servers, animated token streams, latency comparisons, data-center aisles, and benchmark charts clearly labeled as claims pending verification.",
+        "search_queries": [
+          "Fujitsu PHOTON news December 2026 LLM processing",
+          "Fujitsu Kozuchi PHOTON details 10x"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+        "hook": "Google’s latest Flash upgrade is pitched as faster—and better at handling complex tasks.",
+        "angle": "A supplied review says Gemini 3.8 Flash improves speed and complex-task performance, while access currently requires payment. The item does not include benchmarks or pricing, making those key details to verify before treating it as a better-value option.",
+        "money_angle": "Creators and small teams can test it on a repeatable task they already pay to complete, then compare quality, speed, and subscription cost before switching.",
+        "visual_world": "Gemini interface demonstrations, side-by-side task runs, a stopwatch, and clear on-screen comparisons of output quality and cost.",
+        "search_queries": [
+          "Google Gemini 3.8 Flash news",
+          "Gemini 3.8 Flash details pricing performance"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+        "hook": "Meta may be turning AI attention into a new subscription business—and its Muse app is drawing users.",
+        "angle": "The supplied items report that Meta launched a subscription business built around AI and that Muse AI downloads are soaring, with one headline saying the app surpassed ChatGPT as a top free app. They do not establish how the subscription works or connect Muse’s download figures directly to paid conversions.",
+        "money_angle": "Creators can study whether Meta’s AI subscription offers a useful model for packaging a focused AI service, while checking actual features and conversion data before copying it.",
+        "visual_world": "Meta and Muse app screens, app-store ranking graphics, subscription paywalls, and a simple funnel showing downloads versus paid sign-ups.",
+        "search_queries": [
+          "Meta AI subscription business news details",
+          "Meta Muse AI downloads news app ranking"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "NVIDIA Expands Its Open-Model Push With Nemotron 4 and GR00T 2",
+        "hook": "NVIDIA is pushing open AI beyond chatbots—and into the machines that move through the real world.",
+        "angle": "NVIDIA previewed Nemotron 4 and GR00T 2 at its December 1 event, according to the supplied report. The announcement points to an open-model strategy spanning enterprise AI and robotics, though the item does not provide model benchmarks or availability details.",
+        "money_angle": "Builders can investigate whether NVIDIA’s model releases support new enterprise or robotics prototypes, then validate licensing, access, and costs before investing.",
+        "visual_world": "NVIDIA event footage, model names on screen, enterprise data centers, robot simulations, and physical robots navigating a test environment.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 news December 2026",
+          "NVIDIA GR00T 2 details open models"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "tomshardware.com",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"
+          },
+          {
+            "host": "decrypt.co",
+            "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models"
+          },
+          {
+            "host": "thenextweb.com",
+            "url": "https://thenextweb.com/news/nvidia-vera-rtx-pro-server-openshell-ai-agents"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini 3.8 Flash Targets Faster, More Complex Tasks",
+        "hook": "Google’s latest Flash upgrade is pitched as faster—and better at handling complex tasks.",
+        "angle": "A supplied review says Gemini 3.8 Flash improves speed and complex-task performance, while access currently requires payment. The item does not include benchmarks or pricing, making those key details to verify before treating it as a better-value option.",
+        "money_angle": "Creators and small teams can test it on a repeatable task they already pay to complete, then compare quality, speed, and subscription cost before switching.",
+        "visual_world": "Gemini interface demonstrations, side-by-side task runs, a stopwatch, and clear on-screen comparisons of output quality and cost.",
+        "search_queries": [
+          "Google Gemini 3.8 Flash news",
+          "Gemini 3.8 Flash details pricing performance"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/money/other/google-launches-gemini-4-hydrogen-with-faster-ai-execution-brings-new-model-to-search-and-app/ar-AA2hmtHC?ocid=BingNewsVerp"
+          },
+          {
+            "host": "geeky-gadgets.com",
+            "url": "https://www.geeky-gadgets.com/google-gemini-4-ai-models/"
+          },
+          {
+            "host": "arstechnica.com",
+            "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Meta Bets on AI Subscriptions as Muse Downloads Climb",
+        "hook": "Meta may be turning AI attention into a new subscription business—and its Muse app is drawing users.",
+        "angle": "The supplied items report that Meta launched a subscription business built around AI and that Muse AI downloads are soaring, with one headline saying the app surpassed ChatGPT as a top free app. They do not establish how the subscription works or connect Muse’s download figures directly to paid conversions.",
+        "money_angle": "Creators can study whether Meta’s AI subscription offers a useful model for packaging a focused AI service, while checking actual features and conversion data before copying it.",
+        "visual_world": "Meta and Muse app screens, app-store ranking graphics, subscription paywalls, and a simple funnel showing downloads versus paid sign-ups.",
+        "search_queries": [
+          "Meta AI subscription business news details",
+          "Meta Muse AI downloads news app ranking"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "reuters.com",
+            "url": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; "
+  }
+}
