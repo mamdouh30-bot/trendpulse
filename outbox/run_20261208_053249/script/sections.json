@@ -1,0 +1,260 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "Four AI stories actually matter today: real-time voice, NVIDIA’s push into robotics, an encryption scare, and adaptive welding. I’m cutting through the noise to show you what’s real, what’s still uncertain, and where the money could be.",
+      "visual_query": "engineers walking through technology lab",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The biggest question: could AI make encrypted data vulnerable? That fear has prompted coordinated reassurances, but the research here does not identify a working exploit. The distinction matters—especially if your business depends on secure software.",
+      "visual_query": "cybersecurity analyst typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "There’s a practical move hiding in this story: map your cryptographic dependencies and understand your post-quantum migration plan. No panic, no claims of a proven attack—just a chance for security teams and consultants to get ahead.",
+      "visual_query": "server racks blinking in data center",
+      "mood": "practical",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 1: Gemini 4 Live Promises Near-Instant Voice and Translation\nStory hook to open with: Gemini 4 Live Promises Near-Instant Voice and Translation\nMoney angle to land at the end: Creators and small businesses can test multilingual voice workflows to reach overseas audiences and serve customers without separate language teams.|9": [
+    {
+      "narration": "Gemini 4 Live promises near-instant voice and translation. That could make a language barrier feel less like a wall and more like a delay you can skip. For creators, the big question is whether a live conversation can stay natural while it crosses languages. That would change how quickly you can reach people beyond your home market.",
+      "visual_query": "video call speakers talking across screens",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s what the name points to: Gemini 4 Live is presented as a voice experience built around rapid responses and translation. The research available for this story does not provide technical benchmarks, supported languages, a release date, or pricing. So treat “near-instant” as the promise—not a measured result you can bank on yet.",
+      "visual_query": "person speaking into laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical test is simple: can you speak naturally, get a translation quickly, and keep the conversation moving? If a tool handles those steps well, it could help a small business serve customers who would otherwise need a separate language team. But accuracy and availability matter as much as speed.",
+      "visual_query": "shop owner helping customer at counter",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For creators, live voice translation could also make overseas audiences easier to serve. Imagine recording or hosting in your own language, then using translated speech to make the content more accessible. That’s a compelling workflow to test, but don’t assume every language, format, or audience is supported until the details are confirmed.",
+      "visual_query": "creator recording video in home studio",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the business case: fewer handoffs can mean less friction between you and a potential customer. A small team could explore multilingual support without immediately hiring language specialists. Still, translation quality needs a human check, especially when a mistake could confuse a buyer or damage trust.",
+      "visual_query": "small business team working together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So what can you do today? Pick one real use case: a product demo, a customer question, or a short video for an overseas audience. Compare the original and translated conversation, note where meaning slips, and check which languages and features are actually available before you build around them.",
+      "visual_query": "hands testing translation app on phone",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If Gemini 4 Live is accessible to you, run that test with low-stakes material first. Track response speed, translation accuracy, and whether people can follow the exchange without extra explanation. Don’t promise customers seamless service until you’ve tried the workflow yourself and verified the current product details.",
+      "visual_query": "person reviewing notes beside laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The opportunity is not “AI replaces your language team” on day one. It’s that creators and small businesses can test multilingual voice workflows to reach overseas audiences and serve customers without separate language teams. Start with one audience, one conversation, and a human review; scale only if the results hold up.",
+      "visual_query": "online seller packing international orders",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That’s the play: test the workflow before you spend on a bigger localization operation. And while Gemini puts voice and translation in the spotlight, the next story takes AI into a very different workplace—enterprise systems and robots on the move.",
+      "visual_query": "robot arm moving through factory",
+      "mood": "hype",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: NVIDIA Pushes Open Models Into Enterprise AI and Robotics\nStory hook to open with: NVIDIA Pushes Open Models Into Enterprise AI and Robotics\nMoney angle to land at the end: Builders can assess whether the models fit their products and, once availability and licensing are confirmed, offer integration, customization, or robotics prototyping.|9": [
+    {
+      "narration": "NVIDIA is pushing open models into enterprise AI and robotics. That matters because companies want AI they can adapt to their own products and machines, not just a chatbot they rent. But the key word here is “pushing”: the details we have don’t confirm specific model names, release dates, or licensing terms.",
+      "visual_query": "engineers walking through robotics lab",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "So what does an open model mean in practice? It’s an AI model that can be made available for builders to use and adapt, subject to its actual license. For businesses, that can open a path to tailor AI for a workflow, instead of relying entirely on a one-size-fits-all service.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "NVIDIA’s push connects enterprise AI with robotics, where software has to meet the physical world. A model may help interpret information or guide a task, but a robot still needs reliable hardware, testing, and safety controls. The research confirms the direction, not a particular deployment or performance result.",
+      "visual_query": "robot arms working on factory line",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters if you’re evaluating this for a business. Don’t build a pitch around a promised capability until you’ve checked what’s actually available, what the license allows, and whether the model fits your use case. The research doesn’t provide those specifics yet, so treat them as questions to verify.",
+      "visual_query": "engineer testing robot control panel",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For builders, the opportunity is still concrete: identify a customer problem where an adaptable model could help, then map the integration work before promising results. In robotics, that could mean scoping a prototype around an existing workflow. First confirm model access and licensing; the research doesn’t name either.",
+      "visual_query": "technicians examining robotic equipment",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "You can make a useful move today without betting on unconfirmed details. Write down one enterprise or robotics workflow you could improve, list the data and hardware it depends on, and identify what you would need to test. That gives you a grounded brief for a future model evaluation.",
+      "visual_query": "team planning around workshop table",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If the models fit and the terms check out, builders may be able to earn through integration, customization, or robotics prototyping. Those are the money angles here—not assuming a model is ready for production. Start by validating the customer need, then confirm availability and licensing before you quote the work.",
+      "visual_query": "robotics team assembling prototype",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical takeaway: assess fit, scope a small test, and make access and licensing part of your checklist. NVIDIA’s direction could create openings for people who can connect AI models to real business systems and machines. But a credible offer starts with verified capabilities, not a headline.",
+      "visual_query": "robot arm welding metal closeup",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That’s the opportunity—and the caution—in NVIDIA’s enterprise and robotics push. Next, we’re looking at a very different AI concern: encryption fears, and why security teams are offering coordinated reassurances. The important question is what’s a real risk today, and what’s still theoretical.",
+      "visual_query": "cybersecurity analysts watching monitors",
+      "mood": "urgent",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 3: AI Encryption Fears Trigger Coordinated Reassurances\nStory hook to open with: AI Encryption Fears Trigger Coordinated Reassurances\nMoney angle to land at the end: Security consultants and software teams can review cryptographic dependencies and explain post-quantum migration plans—without presenting a theoretical claim as a working exploit.|9": [
+    {
+      "narration": "AI encryption fears are triggering coordinated reassurances. The concern is that powerful AI could threaten the cryptography protecting digital information. But a warning about future risk is not proof that anyone has broken encryption today.",
+      "visual_query": "engineers walking through security operations center",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Encryption is the mathematical lock behind private messages, financial transactions, and protected business data. The research here does not identify a working exploit, a compromised system, or a specific product at risk. So separate the serious long-term question from claims of an attack happening now.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The reassurance matters because dramatic claims can push companies into rushed decisions. A real security response starts with evidence: which systems depend on which cryptographic methods, and what credible threat applies to them. Without those specifics, treat the scare as a prompt to review—not a reason to panic.",
+      "visual_query": "security analysts reviewing computer screens",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "There is a useful distinction here: theoretical capability is not the same as a demonstrated break. The research gives no named company, model, date, or technical proof behind a successful attack. That means we should not attach a countdown—or claim your encrypted data is already exposed.",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Still, waiting until a threat is proven in the wild can leave organizations scrambling. Cryptographic dependencies can be buried in software, vendors, and older systems. Mapping them now gives security teams a clearer view of what would need attention if migration becomes necessary.",
+      "visual_query": "technician inspecting server racks",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That is where post-quantum migration planning comes in: assessing how an organization could move toward cryptography designed to withstand future quantum-computing threats. This is planning for resilience, not evidence that today’s encryption has been defeated. Keep those two statements separate.",
+      "visual_query": "engineers working in computer lab",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For security consultants, the immediate opportunity is concrete: offer a cryptographic dependency review, identify where encryption is used, and help clients document migration questions. Software teams can inventory dependencies and ask vendors about their plans. Don’t sell fear; sell a clear, evidence-based assessment.",
+      "visual_query": "consultant pointing at laptop screen",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "If you build or buy software, start with an inventory of the systems and vendors that handle sensitive data, then ask how they plan for post-quantum migration. The research provides no specific tool or official link to recommend, so focus on your own dependency map and documented vendor answers.",
+      "visual_query": "hands reviewing software code laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The takeaway: review cryptographic dependencies and explain post-quantum plans without presenting a theoretical claim as a working exploit. That is a practical service opportunity—and a better way to protect trust than panic. Now, let’s move from digital locks to robots welding real steel.",
+      "visual_query": "robot arms welding steel sparks flying",
+      "mood": "bold",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: Adaptive Welding AI Heads for Shipbuilding Robots\nStory hook to open with: Adaptive Welding AI Heads for Shipbuilding Robots\nMoney angle to land at the end: Automation integrators and welding businesses can assess whether adaptive robotic welding could ease bottlenecks and pursue implementation or training work if the partnership advances.|9": [
+    {
+      "narration": "Adaptive Welding AI Heads for Shipbuilding Robots. The idea is to give robotic welding systems AI that can adapt as work changes, rather than simply repeat a fixed motion. That could matter in shipyards, where welding is demanding, skilled work. The research here confirms a partnership is advancing, but gives no company names, dates, or deployment details.",
+      "visual_query": "robot arm welding shipyard structure",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "First, what does adaptive welding mean? A robot uses AI to adjust its welding behavior to the task in front of it. That is different from a machine following only a preprogrammed path. The goal is more flexibility in a real production environment, where each job can bring its own challenges.",
+      "visual_query": "closeup robotic welding sparks moving",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Shipbuilding is a tough test for that approach. A vessel is large, and welding work is spread across complex structures. If a robot can adapt reliably, it could take on more of that repetitive work. But this is a direction to watch, not proof that shipyard robots are already delivering those results.",
+      "visual_query": "wide shipyard workers assembling vessel",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The important caveat: the research does not identify the partners, name a robot model, provide performance numbers, or give a launch date. So there is no verified claim here about productivity gains or when the technology will reach a shipyard. Treat the partnership as a signal of intent, not a finished commercial product.",
+      "visual_query": "engineers walking through industrial workshop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Still, the business problem is easy to understand. Welding expertise can be a bottleneck, and industrial automation only helps when it works with the realities of the job. Adaptive systems could open a path to more flexible robotic welding. The next question is whether the partnership turns that possibility into a deployable system.",
+      "visual_query": "welder inspecting metal seams closeup",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the practical move for welding businesses and automation integrators: map the jobs where welding time, staffing, or consistency creates a bottleneck. Identify the parts of those workflows that are repetitive enough to automate, while noting where human judgment is still essential. That gives you a grounded starting point, not a bet on unverified specs.",
+      "visual_query": "industrial workers measuring steel plates",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then build a readiness checklist: workpiece variation, access for a robot, safety requirements, and the skills your team would need to operate and maintain the equipment. Those are sensible questions to put to any vendor if this partnership advances. The research does not confirm a product or purchasing opportunity today, so keep plans conditional.",
+      "visual_query": "technician adjusting robotic welding equipment",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For integrators, that preparation could become paid implementation or training work if adaptive welding reaches shipbuilding customers. For welding companies, it can clarify whether automation might ease a real bottleneck instead of becoming an expensive demo. Assess the workflow now; pursue a project only when availability, capabilities, and terms are confirmed.",
+      "visual_query": "technicians training beside industrial robot",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the takeaway: adaptive robotic welding is a potential opportunity, not a verified rollout. Keep your plans tied to confirmed details, and focus today on the workflows you could improve. Across AI, the money is often in turning a new capability into a practical deployment—and that’s the lens we’ll take into the wrap-up.",
+      "visual_query": "shipyard welding sparks wide shot",
+      "mood": "bold",
+      "is_key_scene": true
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Gemini 4 Live Promises Near-Instant Voice and Translation; story 2: NVIDIA Pushes Open Models Into Enterprise AI and Robotics; story 3: AI Encryption Fears Trigger Coordinated Reassurances; story 4: Adaptive Welding AI Heads for Shipbuilding Robots|2": [
+    {
+      "narration": "Quick recap: Gemini 4 Live aims to make voice conversations and translation feel near-instant, opening a multilingual route to customers. NVIDIA is pushing open models toward enterprise AI and robotics, but check availability and licensing before building on them. Encryption fears sparked coordinated reassurances; review your cryptographic dependencies, but don’t mistake a theoretical risk for an active exploit. And adaptive welding AI could bring robotic welding into shipbuilding, if the partnership moves ahead.",
+      "visual_query": "robot arms working shipyard welding line",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Subscribe for the next AI news digest, delivered every 12 hours. Which opportunity would you explore first: multilingual customer service, NVIDIA-powered robotics, post-quantum security planning, or adaptive shipyard welding? Tell me why in the comments.",
+      "visual_query": "engineers walking through industrial robotics lab",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ]
+}

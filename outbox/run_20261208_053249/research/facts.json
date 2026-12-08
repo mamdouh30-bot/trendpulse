@@ -1,0 +1,144 @@
+{
+  "topic": {
+    "title": "AI News: Real-Time Gemini, NVIDIA’s Robot Models, and AI’s Encryption Scare",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Gemini 4 Live Promises Near-Instant Voice and Translation",
+        "hook": "Google says its new voice AI can answer in less than half a second—and translate across 70 languages.",
+        "angle": "A report says Gemini 4 Live responds in 0.39 seconds and begins translation in under two seconds across more than 70 languages. If those figures hold up in use, real-time conversation could become a practical interface for creators, travelers, and global customer support.",
+        "money_angle": "Creators and small businesses can test live multilingual voice workflows to reach overseas audiences and serve customers without building separate language teams.",
+        "visual_world": "A phone conversation with Gemini, animated speech-to-speech translation, and a globe lighting up as languages switch in real time.",
+        "search_queries": [
+          "Google Gemini 4 Live news 0.39 seconds voice response 70 languages",
+          "Gemini 4 Live translation under 2 seconds details December 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "NVIDIA Pushes Open Models Into Enterprise AI and Robotics",
+        "hook": "NVIDIA’s latest open-model move spans both workplace AI and robots built to operate in the physical world.",
+        "angle": "NVIDIA previewed Nemotron 4 and GR00T 2 at GTC Washington, D.C., according to the report. The pairing points toward a broader strategy: open models for enterprise use alongside models aimed at embodied robotics.",
+        "money_angle": "Builders can investigate whether the models fit their products, then offer integration, customization, or robotics prototyping services—after confirming availability and licensing.",
+        "visual_world": "GTC stage footage, model diagrams, an industrial robot responding to instructions, and enterprise dashboards.",
+        "search_queries": [
+          "NVIDIA Nemotron 4 GR00T 2 news GTC Washington December 1 2026",
+          "NVIDIA Nemotron 4 GR00T 2 details open models availability licensing"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Encryption Fears Trigger Coordinated Reassurances",
+        "hook": "A claim that AI could threaten encryption sparked a response from major AI companies and the U.S. government.",
+        "angle": "Anthropic said its models had identified a theoretical way to crack encryption, while a separate report says OpenAI, Anthropic, and the Trump administration issued coordinated statements to calm fears. The available items do not establish a practical attack, but the episode highlights how quickly AI capability claims can affect security confidence and markets.",
+        "money_angle": "Security consultants and software teams can use the attention to review cryptographic dependencies and communicate clearly about post-quantum migration plans, without presenting the reported claim as a working exploit.",
+        "visual_world": "Encrypted message graphics, a security operations center, research screens, and press statements appearing side by side.",
+        "search_queries": [
+          "Anthropic theoretical way to crack encryption news details December 2026",
+          "OpenAI Anthropic Trump administration encryption fears coordinated statements news"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Adaptive Welding AI Heads for Shipbuilding Robots",
+        "hook": "A new shipbuilding deal aims to give welding robots AI that adapts to the job.",
+        "angle": "Novarc Technologies announced a memorandum of understanding with Valstad to add adaptive welding AI to Valstad’s shipbuilding robots. It is a concrete industrial-AI deployment prospect, though the item does not provide rollout dates, performance figures, or commercial terms.",
+        "money_angle": "Automation integrators and welding businesses can assess whether adaptive robotic welding could reduce bottlenecks in their own work, and pursue implementation or training opportunities if the partnership progresses.",
+        "visual_world": "Robotic welding arms, sparks inside a shipyard, steel hull sections, and a robot adjusting its path along a seam.",
+        "search_queries": [
+          "Novarc Valstad adaptive welding AI news December 2 2026",
+          "Novarc Valstad shipbuilding robots memorandum of understanding details"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Gemini 4 Live Promises Near-Instant Voice and Translation",
+        "angle": "Google says Gemini 4 Live can respond in 0.39 seconds, with live translation across 70+ languages beginning in under two seconds. If real-world performance matches those claims, voice AI could become a more practical interface for creators, travelers, and global customer support.",
+        "money_angle": "Creators and small businesses can test multilingual voice workflows to reach overseas audiences and serve customers without separate language teams.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "venturebeat.com",
+            "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "NVIDIA Pushes Open Models Into Enterprise AI and Robotics",
+        "angle": "NVIDIA previewed Nemotron 4 models for enterprise AI and GR00T 2 for robotics at GTC Washington, D.C. The pairing signals a push into both enterprise-ready open models and embodied AI; availability and licensing details matter before builders commit.",
+        "money_angle": "Builders can assess whether the models fit their products and, once availability and licensing are confirmed, offer integration, customization, or robotics prototyping.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fallout-puts-wpp-stock-061455897.html"
+          },
+          {
+            "host": "nvidianews.nvidia.com",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          },
+          {
+            "host": "unite.ai",
+            "url": "https://www.unite.ai/nvidia-previews-nemotron-4-and-gr00t-2-in-open-model-expansion/"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Encryption Fears Trigger Coordinated Reassurances",
+        "angle": "Anthropic said its models identified a theoretical way to crack encryption, while reporting says OpenAI, Anthropic, and the Trump administration issued coordinated statements to calm concerns. The available information does not establish a practical attack, but the episode shows how capability claims can rattle security confidence and markets.",
+        "money_angle": "Security consultants and software teams can review cryptographic dependencies and explain post-quantum migration plans—without presenting a theoretical claim as a working exploit.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "theguardian.com",
+            "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+          },
+          {
+            "host": "forbes.com",
+            "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/fears-are-growing-ai-could-break-widely-used-encryption-heres-what-to-know/"
+          },
+          {
+            "host": "forbes.com",
+            "url": "https://www.forbes.com/sites/larsdaniel/2026/12/04/did-ai-break-encryption-what-the-nsa-encryption-warning-says/"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Adaptive Welding AI Heads for Shipbuilding Robots",
+        "angle": "Novarc Technologies announced a memorandum of understanding with Valstad to bring adaptive welding AI to Valstad’s shipbuilding robots. It is a concrete industrial-AI prospect, but the announcement provides no rollout timeline, performance figures, or commercial terms.",
+        "money_angle": "Automation integrators and welding businesses can assess whether adaptive robotic welding could ease bottlenecks and pursue implementation or training work if the partnership advances.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "tmcnet.com",
+            "url": "https://www.tmcnet.com/usubmit/2026/12/02/10489859.htm"
+          },
+          {
+            "host": "thedefensepost.com",
+            "url": "https://thedefensepost.com/2026/12/03/novarc-valstad-ai-welding-shipbuilding/"
+          },
+          {
+            "host": "thenextweb.com",
+            "url": "https://thenextweb.com/news/novarc-valstad-welding-ai-shipbuilding-robots-mou"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}
