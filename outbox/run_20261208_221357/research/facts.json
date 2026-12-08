@@ -1,0 +1,144 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia’s New Open Model, AI That Forecasts in Plain English, and the Week’s Biggest Shifts",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia Unveils Nemotron 4, Its Latest Open-Weight Model",
+        "hook": "Nvidia is doubling down on open AI models—and its newest release puts the chip giant deeper into the model race.",
+        "angle": "Nvidia announced Nemotron 4, with the report describing the move as a reinforcement of the company's backing for open-weight models. The supplied item does not provide benchmarks or model specifications, so the key verified takeaway is Nvidia's continued push into open models.",
+        "money_angle": "Builders can investigate whether Nemotron 4 fits their products or workflows, but verify its license, capabilities, and availability before planning a commercial deployment.",
+        "visual_world": "Nvidia announcement graphics, open-model weights and code, GPUs in a data center, and a developer comparing model options.",
+        "search_queries": [
+          "Nvidia Nemotron 4 news",
+          "Nvidia Nemotron 4 open-weight model details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Chronos-3 Forecasts Demand With Language-Described Context",
+        "hook": "What if a forecasting model could account for the circumstances behind the numbers—not just the numbers themselves?",
+        "angle": "A supplied roundup describes Chronos-3 as a demand-forecasting model that can be guided by language about circumstances numeric data alone may not convey. That could make contextual forecasting more accessible to businesses, although the item gives no benchmark results or deployment details.",
+        "money_angle": "Retailers and small businesses can look into testing language-guided forecasting on their own demand data to improve planning, while checking the model's actual performance first.",
+        "visual_world": "A demand forecast chart beside plain-language business notes, inventory dashboards, and a shop owner comparing predicted demand with stock levels.",
+        "search_queries": [
+          "Chronos-3 demand forecasting news",
+          "Chronos-3 language controlled forecasting details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Fujitsu Claims Its PHOTON System Speeds Up LLM Processing 10x",
+        "hook": "Fujitsu says its new AI foundation can make LLM processing ten times faster—but the claim needs a closer look.",
+        "angle": "A supplied report says Fujitsu announced PHOTON and claims it speeds up LLM processing by 10x. The item also mentions a calculation involving one server, but does not give enough detail to assess the comparison, so the performance claim requires verification.",
+        "money_angle": "AI teams running costly LLM workloads can track PHOTON's verified performance and pricing details to assess whether it could reduce serving costs.",
+        "visual_world": "Fujitsu's computing infrastructure, a server rack, an LLM request moving through a processing pipeline, and a side-by-side speed comparison.",
+        "search_queries": [
+          "Fujitsu PHOTON 10x LLM processing news",
+          "Fujitsu Kozuchi PHOTON processing speed details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Agents and Assistants Are Shifting Toward Proactive Work",
+        "hook": "The next AI assistant may not wait for your question—it may spot what needs attention first.",
+        "angle": "A supplied roundup says OpenAI expanded access to a proactive assistant feature called dots, which identifies needs, while another weekly summary describes AI as beginning to act without waiting. The items offer only brief descriptions, so the feature's capabilities, access, and limits need confirmation.",
+        "money_angle": "Creators and solo operators can test proactive assistants for reminders and recurring tasks, then build services around workflows they can verify are reliable.",
+        "visual_world": "An assistant interface surfacing a suggestion, a calendar and task list updating, and a creator reviewing a proactive notification.",
+        "search_queries": [
+          "OpenAI dots proactive AI assistant news",
+          "ChatGPT dots assistant feature access details"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia’s Nemotron 4 Signals a Bigger Open-Weight Push",
+        "angle": "Nvidia is continuing its push into open-weight AI with Nemotron 4. The supplied coverage offers few verified details on benchmarks or specifications, so the main takeaway is the company’s commitment to competing in the open-model space—not a confirmed performance lead.",
+        "money_angle": "Builders can keep Nemotron 4 on their shortlist, but check its capabilities, availability, and commercial license before building it into a product.",
+        "why_it_matters": "Nvidia’s hardware business already puts it at the center of AI infrastructure; a stronger model portfolio could make its ecosystem more appealing to developers, too.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "decrypt.co",
+            "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models"
+          },
+          {
+            "host": "blockchain.news",
+            "url": "https://blockchain.news/news/nvidia-nemotron-4-open-models"
+          },
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/nvidia-open-models-nemotron-4-enterprises/"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Chronos-3 Lets Businesses Add Real-World Context to Forecasts",
+        "angle": "Amazon’s Chronos-3 is described as a time-series model that can take written context alongside numerical data—such as circumstances that might affect demand. One search result claims about a 30% forecast-error reduction, but the supplied material doesn’t establish how broadly that result applies.",
+        "money_angle": "Retailers and small businesses can test text-guided forecasting against their own sales or inventory data, then compare results with their current planning process before relying on it.",
+        "why_it_matters": "If forecasts can account for context that’s awkward to encode in spreadsheets, smaller teams may find it easier to incorporate real-world events into planning.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "marktechpost.com",
+            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Fujitsu Claims PHOTON Can Make LLM Processing 10x Faster",
+        "angle": "Fujitsu says its PHOTON system speeds up LLM processing by 10x. The supplied report lacks enough detail about the comparison or setup to assess the claim, so treat it as a performance claim to verify—not a proven result.",
+        "money_angle": "Teams with expensive LLM workloads should watch for independent performance tests, deployment requirements, and pricing to see whether PHOTON could reduce serving costs.",
+        "why_it_matters": "Faster processing could matter for both user experience and operating costs, but the real-world value depends on how the system performs under comparable workloads.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/fujitsu-photon-architecture-llm-speedup/"
+          },
+          {
+            "host": "note.com",
+            "url": "https://note.com/right_crane6288/n/ndb63512ec820?hl=en"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Assistants Are Starting to Work More Proactively",
+        "angle": "The supplied roundup describes OpenAI expanding access to a proactive assistant feature called dots, while another summary points to a broader shift toward AI acting without waiting for a prompt. The available descriptions don’t confirm the feature’s capabilities, access, or limitations.",
+        "money_angle": "Creators and solo operators can experiment with proactive assistants for reminders and recurring tasks, but should verify reliability before offering services built around them.",
+        "why_it_matters": "A useful assistant that spots needs and starts routine work could save time—but only if users can control what it does and trust it to get things right.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "openai.com",
+            "url": "https://openai.com/index/how-agents-are-transforming-work/"
+          },
+          {
+            "host": "pcworld.com",
+            "url": "https://www.pcworld.com/article/3131926/personal-ai-assistants-were-big-proactive-ai-could-be-bigger.html"
+          },
+          {
+            "host": "linkedin.com",
+            "url": "https://www.linkedin.com/pulse/ai-moving-from-assistants-agents-what-recent-mean-businesses-jain-cdf8f"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}

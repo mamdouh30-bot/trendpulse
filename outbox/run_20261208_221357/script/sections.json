@@ -1,0 +1,260 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "Four AI shifts matter this week, and I’m cutting through the noise. Nvidia is pushing another open-weight model, forecasting is getting a plain-English upgrade, and the rest could change how much AI costs to run.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The biggest story starts with Nvidia. Its new Nemotron 4 signals a bigger push into open-weight AI, giving builders another model to evaluate instead of automatically reaching for a closed provider.",
+      "visual_query": "engineers walking through computer lab",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "But open weights don’t automatically mean easy deployment or commercial freedom. Before you build around it, check what the model can do, whether it’s available, and what its license allows. That’s where the real business opportunity—and the catch—lives.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 1: Nvidia’s Nemotron 4 Signals a Bigger Open-Weight Push\nStory hook to open with: Nvidia’s Nemotron 4 Signals a Bigger Open-Weight Push\nMoney angle to land at the end: Builders can keep Nemotron 4 on their shortlist, but check its capabilities, availability, and commercial license before building it into a product.|9": [
+    {
+      "narration": "Nvidia’s Nemotron 4 Signals a Bigger Open-Weight Push. That’s the headline, but the useful question for builders is what this model can actually do—and whether you can use it in a product. The research available here doesn’t specify its capabilities, release details, or license, so don’t mistake the headline for a green light.",
+      "visual_query": "engineers walking through data center",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s the distinction to keep in mind: open-weight models make model weights available, which can give developers more control over how they run and adapt a model. But open weights do not automatically mean unrestricted commercial use. The exact terms matter, especially once you’re building something customers will pay for.",
+      "visual_query": "hands typing code on laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Nemotron 4 is Nvidia’s model, and its announcement signals a bigger push into open-weight AI. That could make it relevant to teams comparing ways to build AI products. But the research doesn’t provide a parameter count, benchmark results, or confirmed availability. There’s no responsible way to claim it beats another model.",
+      "visual_query": "wide shot engineers working in lab",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That gap between a big announcement and usable evidence is where product teams need discipline. Before testing Nemotron 4, look for the model’s actual capabilities and access details. Then evaluate it against the job you need done, rather than assuming the Nvidia name alone tells you how it will perform.",
+      "visual_query": "developer comparing charts on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a business, the license can be just as important as model quality. Check whether commercial use is permitted and what conditions apply before you put Nemotron 4 behind a paid service. If the terms don’t fit your plan, a promising model can still become a costly detour.",
+      "visual_query": "closeup hands reviewing contract pages",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So what can you do today? Keep Nemotron 4 on your shortlist, then verify three things before committing: capabilities, availability, and commercial license. The research here doesn’t establish those details, so treat each as an open question—not a feature you can safely promise to customers.",
+      "visual_query": "business team reviewing laptop together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Once those details are confirmed, run a small test against the tasks your product actually handles. Compare its output with your current approach, and check that the licensing terms cover your intended use. That gives you evidence for a build decision without betting your roadmap on a headline.",
+      "visual_query": "developer testing software on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The opportunity is real, but so is the homework. Builders should watch for concrete capabilities, access, and commercial terms before making Nemotron 4 part of a product plan. Don’t confuse open-weight momentum with a confirmed business case; validate the model and the license first.",
+      "visual_query": "wide shot startup team discussing plans",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the practical move: keep it on your shortlist, and check what it can do, when you can access it, and whether the commercial license works for you. Next, we’re looking at a very different kind of AI: forecasting that can use plain-English context.",
+      "visual_query": "city traffic timelapse from above",
+      "mood": "hype",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 2: Chronos-3 Lets Businesses Add Real-World Context to Forecasts\nStory hook to open with: Chronos-3 Lets Businesses Add Real-World Context to Forecasts\nMoney angle to land at the end: Retailers and small businesses can test text-guided forecasting against their own sales or inventory data, then compare results with their current planning process before relying on it.|9": [
+    {
+      "narration": "Chronos-3 lets businesses add real-world context to forecasts. That’s the core idea: instead of asking a forecasting system to rely only on past numbers, you can guide its predictions with plain-language information about what’s happening. For a retailer, that could mean giving a forecast context that matters to its sales or inventory decisions.",
+      "visual_query": "retail store shelves stocking wide shot",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "What makes this worth a closer look is the combination of forecasting and text guidance. Chronos-3 is presented as a way to bring real-world context into the process, not just produce a prediction and leave you guessing what might change it. That could make forecasts more relevant to the people who actually plan orders and stock.",
+      "visual_query": "hands reviewing sales charts laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Think about the everyday planning problem: a business has sales or inventory data, but its decisions also depend on what people know about the situation. Text-guided forecasting offers a way to test whether that context helps. The important point is that this is a forecasting approach to evaluate—not a promise that every prediction will be right.",
+      "visual_query": "warehouse worker moving inventory boxes",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For retailers, a better forecast could help shape what to reorder and when. For small businesses, the question is just as practical: can context-aware predictions improve on the process you already use? Chronos-3 gives teams something specific to investigate, while the quality of the results still needs to be checked against their own data.",
+      "visual_query": "retail worker checking store shelves",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the grounded way to approach it: take sales or inventory data you can use for a test, and compare text-guided forecasting with your current planning process. Look at whether the added context makes the predictions more useful for decisions. Don’t replace a working system just because a new forecasting method sounds promising.",
+      "visual_query": "business owner typing laptop in shop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Run the comparison on a real planning task, not just an appealing demo. Ask whether the forecast helps you make a better call about sales or stock, and whether that improvement holds up when you check the results. Keep your existing process as the benchmark, so you can judge the benefit instead of assuming it.",
+      "visual_query": "analyst comparing charts on computer screen",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the opportunity for a small business: test the idea on its own sales or inventory data before relying on it. If text guidance adds useful context, you’ll have evidence for a better planning workflow. If it doesn’t, you’ve learned that without handing a critical decision over to an unproven forecast.",
+      "visual_query": "small business owner counting store inventory",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "So the move is simple: compare Chronos-3’s text-guided forecasting with the way you plan today, using your own data and decisions as the test. Retailers and small businesses should validate the results before depending on them. And from forecasts to faster AI processing, the next story turns to a bold performance claim.",
+      "visual_query": "warehouse conveyor belts moving wide shot",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Chronos-3 points to a useful shift: forecasts can be guided by real-world context expressed in plain language. But the value isn’t in the pitch—it’s in whether your own sales or inventory data shows a measurable planning advantage. Next, we’re looking at Fujitsu’s claim that PHOTON can make LLM processing 10x faster.",
+      "visual_query": "data center technician walking server aisle",
+      "mood": "hype",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 3: Fujitsu Claims PHOTON Can Make LLM Processing 10x Faster\nStory hook to open with: Fujitsu Claims PHOTON Can Make LLM Processing 10x Faster\nMoney angle to land at the end: Teams with expensive LLM workloads should watch for independent performance tests, deployment requirements, and pricing to see whether PHOTON could reduce serving costs.|9": [
+    {
+      "narration": "Fujitsu claims PHOTON can make LLM processing 10x faster. That’s a striking number, especially for companies paying to run AI at scale. But for now, treat it as a claim to verify—not a guaranteed speedup you can plug into your budget.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "PHOTON is Fujitsu’s approach to speeding up large language model processing. In practical terms, the promise is faster work from an LLM, which could matter when a business is serving lots of requests or running costly AI workloads.",
+      "visual_query": "engineers walking through computing lab",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The headline figure is 10x, but the research available here doesn’t spell out the test conditions, deployment requirements, or pricing. Those details matter: performance can depend on the workload, and a benchmark result doesn’t automatically translate into lower costs in your own operation.",
+      "visual_query": "technician working on server rack closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So don’t rebuild your AI stack around the headline alone. First ask what was measured, what setup PHOTON needs, and whether the comparison matches the models and workloads your team actually runs. Without those answers, 10x is a signal to investigate, not a business case.",
+      "visual_query": "hands typing laptop beside server room",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the practical move today: if your team already has expensive LLM workloads, write down your current serving costs and performance. Then use those numbers as a baseline when independent tests and deployment details become available. That gives you a real comparison instead of chasing a headline.",
+      "visual_query": "analyst reviewing live computer charts",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Watch for independent performance tests, deployment requirements, and pricing. Those are the missing pieces that tell you whether PHOTON could reduce serving costs—or whether the speed claim comes with trade-offs that don’t fit your operation. Until then, keep it on your evaluation list, not in your forecast.",
+      "visual_query": "engineers testing hardware in laboratory",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "If the evidence holds up, faster processing could make high-volume AI workloads more economical. But don’t count savings until you know what it takes to deploy and what you’ll pay. The opportunity is worth tracking; the decision should wait for numbers you can compare.",
+      "visual_query": "server racks running in data center",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the play: measure your current costs, then compare them with credible PHOTON results when those details are public. No speculative switch, no budget built on a 10x claim alone. And while Fujitsu is chasing faster processing, the next story looks at assistants moving from answering to acting.",
+      "visual_query": "business owner working on laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The takeaway is simple: teams with expensive LLM workloads should watch for independent tests, deployment requirements, and pricing to see whether PHOTON could cut serving costs. Keep the claim in view, but make the numbers prove the case. Next, AI assistants are starting to work more proactively.",
+      "visual_query": "city traffic timelapse at night",
+      "mood": "bold",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: AI Assistants Are Starting to Work More Proactively\nStory hook to open with: AI Assistants Are Starting to Work More Proactively\nMoney angle to land at the end: Creators and solo operators can experiment with proactive assistants for reminders and recurring tasks, but should verify reliability before offering services built around them.|9": [
+    {
+      "narration": "AI assistants are starting to work more proactively. Instead of waiting for you to ask, an assistant can help surface reminders and handle recurring tasks. That shift could make AI feel less like a chatbot and more like a helper that stays in your workflow.",
+      "visual_query": "person checking phone reminders walking",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s the important distinction: proactive assistance means helping with tasks before you issue a fresh prompt each time. That could be useful for routine follow-ups, but the research here does not name a specific assistant, feature, launch date, or performance result. So treat this as a shift to test, not a promise of hands-free reliability.",
+      "visual_query": "hands organizing notes beside laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For creators and solo operators, the first test is simple: pick one recurring task that already costs you time. It might be a reminder to follow up, or a nudge to prepare for a regular deadline. Keep the task narrow, and check whether the assistant actually helps without creating extra cleanup.",
+      "visual_query": "creator working at laptop home desk",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then run it alongside your current process. Don’t let an untested assistant become the only place a deadline or client commitment lives. Compare what it catches with what you would have remembered, and note every missed reminder, confusing suggestion, or task that still needs your attention.",
+      "visual_query": "closeup hands typing laptop calendar",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That reliability check matters because a reminder is only valuable if it arrives when you need it. Before you build a paid service around an assistant, verify it repeatedly on real recurring tasks. One impressive demo is not enough to show that it will handle a client’s workflow day after day.",
+      "visual_query": "small business owner reviewing schedule",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "A practical starting point is to experiment with proactive assistants for reminders and recurring tasks in your own workflow. Choose something low stakes, check each result, and keep a backup. The goal is to learn where the assistant saves time—and where you still need a human check.",
+      "visual_query": "person reviewing reminders on smartphone",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If you’re a creator or solo operator, that can reveal a useful service opportunity: helping people set up repeatable workflows, then showing them how to verify the assistant’s output. But don’t promise that it will never miss a beat. Your value is the workflow and the quality control.",
+      "visual_query": "freelancer working in bright studio",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money angle is straightforward: test the tool on your own reminders first, measure whether it reduces effort, and only then consider offering a service built around it. Reliability has to be proven in practice. Until it is, keep important tasks visible in a system you already trust.",
+      "visual_query": "business owner checking laptop and notebook",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That’s the week’s shift in one line: assistants are moving toward more proactive help, but your opportunity depends on making that help dependable. Try it on recurring tasks, verify the results, and protect the commitments that matter. That brings us to the wrap-up—and the practical moves worth taking from today’s news.",
+      "visual_query": "person closing laptop at sunset",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Nvidia’s Nemotron 4 Signals a Bigger Open-Weight Push; story 2: Chronos-3 Lets Businesses Add Real-World Context to Forecasts; story 3: Fujitsu Claims PHOTON Can Make LLM Processing 10x Faster; story 4: AI Assistants Are Starting to Work More Proactively|2": [
+    {
+      "narration": "Nvidia’s Nemotron 4 puts open-weight models on builders’ shortlists, but check the license before you ship. Chronos-3 adds plain-language context to forecasts, giving businesses a way to test planning against real sales and inventory data. Fujitsu claims PHOTON can make LLM processing 10 times faster, but independent tests and pricing will decide whether it cuts costs. And AI assistants are getting more proactive—useful for recurring tasks, if they prove reliable.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Subscribe for the next AI Money digest, delivered every 12 hours. Which story would you test first: text-guided forecasting, proactive assistants, open-weight models, or Fujitsu’s claimed 10-times speedup? Tell me what you’d use it for in the comments.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ]
+}
