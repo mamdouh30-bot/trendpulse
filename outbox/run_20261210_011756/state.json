@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Workspace Agent, Perplexity’s Team AI, and the New Business Battleground",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google Brings a Gemini Agent Into Workspace",
+        "hook": "Google is turning Workspace from a set of apps into a place where an AI agent can take action.",
+        "angle": "Google introduced a Gemini agent and smaller \"minis\" for Workspace, while reporting describes dynamic routing for routine subtasks. If the rollout delivers on that promise, it could change how teams handle repetitive work across familiar productivity tools.",
+        "money_angle": "Creators and small businesses can test agent-assisted workflows on repetitive document and coordination tasks, then sell setup or training services if the tools fit their clients’ needs.",
+        "visual_world": "A Workspace interface with a Gemini agent routing tasks between email, documents, and calendars; close-ups of the minis and a workflow diagram.",
+        "search_queries": [
+          "Google Gemini agent minis Workspace December 10 2026 news",
+          "Google Workspace Gemini agent dynamic routing details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Perplexity Makes AI Teammates Collaborative",
+        "hook": "Perplexity’s AI teammates are no longer just for one person: colleagues can work with them together.",
+        "angle": "Perplexity launched multiplayer collaboration for Teammates on December 9, allowing colleagues and multiple AI teammates to work together. Shared AI collaboration could make research and team workflows more useful, while raising practical questions about coordination and oversight.",
+        "money_angle": "Teams can try collaborative AI research for client briefs, market scans, and internal knowledge work, and freelancers can offer workflow setup and review services.",
+        "visual_world": "A shared Perplexity workspace with several teammates collaborating, AI teammates handling parallel research, and results gathered into a common view.",
+        "search_queries": [
+          "Perplexity multiplayer Teammates December 9 2026 news",
+          "Perplexity Teammates multiplayer collaboration details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+        "hook": "Claude is moving into business finances, with QuickBooks and accounting tools now available through Intuit plugins.",
+        "angle": "Intuit and Anthropic announced QuickBooks and Intuit Accountant Suite plugins for Claude, available to U.S. users according to the supplied report. The move brings a conversational AI interface closer to business finance workflows, though users should verify outputs before acting on accounting or tax matters.",
+        "money_angle": "Small-business operators can explore using the plugins to speed up routine finance questions and bookkeeping workflows, while consultants can help clients adopt them with appropriate human checks.",
+        "visual_world": "Claude’s chat interface connected to QuickBooks dashboards, invoices, expense categories, and an accountant reviewing AI-generated summaries.",
+        "search_queries": [
+          "Intuit Anthropic QuickBooks Claude plugins news",
+          "QuickBooks in Claude Intuit Accountant Suite plugin details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+        "hook": "Fujitsu says its new PHOTON technology can make LLM processing up to ten times faster.",
+        "angle": "A supplied report says Fujitsu announced PHOTON on December 4 and claims it speeds up LLM processing by 10x. If independently confirmed under relevant workloads, faster processing could reduce latency and improve the economics of serving AI applications; the claim needs validation before treating it as a general benchmark.",
+        "money_angle": "Builders can watch for validated benchmarks and test whether faster inference lowers costs for their own applications before changing infrastructure or pricing.",
+        "visual_world": "Fujitsu data-center servers, animated token streams speeding up, and a benchmark comparison showing the claimed performance alongside a real-world inference demo.",
+        "search_queries": [
+          "Fujitsu Kozuchi PHOTON 10x LLM processing news",
+          "Fujitsu PHOTON LLM acceleration announcement details"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "qKGFFxX8MLg",
+    "url": "https://youtube.com/watch?v=qKGFFxX8MLg",
+    "privacy": "public"
+  }
+}

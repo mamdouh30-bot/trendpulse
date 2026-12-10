@@ -1,0 +1,493 @@
+{
+  "title": "AI News: Google’s Workspace Agent, Perplexity’s Team AI, and the New Business Battleground",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Four AI stories today are worth your attention, and the bigger question is simple: who gets a real business advantage from these tools? We’re cutting through the noise to find out.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "The biggest story puts an AI agent inside the tools many teams already use for work. That could move AI beyond answering questions and into handling repetitive documents and coordination.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "But the useful question isn’t whether an agent sounds impressive. It’s whether it saves enough time to justify changing how your business works—and creates a service you can sell. Here’s what to watch.",
+      "visual_query": "office team working laptops wide",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Google is turning Workspace from a set of apps into a place where an AI agent can take action. That’s the big shift: instead of asking AI for a draft and doing the rest yourself, you can start exploring workflows where an agent helps move routine work forward. The opportunity is real, but the details matter.",
+      "visual_query": "office workers moving through workspace",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Here’s what we can verify: Google is bringing a Gemini agent into Workspace. Workspace is Google’s suite of work apps, and Gemini is its AI. The research available here doesn’t specify which tasks the agent can complete, when it launches, or who gets access, so don’t mistake the headline for a full feature list.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "That distinction matters because an AI that can take action is different from a chatbot that only gives you suggestions. But until Google spells out the agent’s capabilities, treat any specific claims about automated email, documents, or scheduling as unconfirmed. The practical question is what repetitive work it can actually handle.",
+      "visual_query": "professional reviewing documents at desk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "For a small business, the best first test is narrow: pick one recurring document or coordination task and see whether the agent can help with it. Keep a person in the loop, especially before anything is sent to a client or changes a business record. Measure time saved against the time spent checking its work.",
+      "visual_query": "small business owner working laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Creators can take the same approach with repeatable admin around their work. Test a workflow on low-risk tasks, note where the agent helps, and watch for mistakes or steps that still need manual handling. You’re not buying a promise of full automation; you’re checking whether this fits your actual process.",
+      "visual_query": "creator editing video at desk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "If it proves useful, there’s a service opportunity: help clients set up agent-assisted workflows or train their teams to use them. Start with a clear task, document the steps, and show what still needs human review. The sell isn’t magic AI; it’s a workflow that reliably saves time.",
+      "visual_query": "consultant meeting small business team",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "So don’t pitch clients on capabilities Google hasn’t confirmed. Pitch a measured pilot: choose a repetitive document or coordination task, test the agent when available, and compare the result with the current process. That gives you a grounded case study—and a safer way to build an AI services offer.",
+      "visual_query": "team discussing laptop around table",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "The takeaway: Google’s Workspace agent points toward AI that can do more than answer questions, but the specific actions, access, and timing aren’t provided in this research. Test what’s available before you promise results. For now, the money play is workflow setup and training grounded in real client needs.",
+      "visual_query": "business owner planning schedule laptop",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Google Brings a Gemini Agent Into Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "That’s Google bringing an agent into the workplace; next, we’re looking at a different team question: how AI research can become collaborative work. Perplexity’s Team AI is the next battleground, where the value isn’t just getting an answer—it’s helping people work on the research together.",
+      "visual_query": "colleagues collaborating over laptop",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "Perplexity’s AI teammates are no longer just for one person: colleagues can work with them together. That shifts AI research from a solo chat into a shared team workflow. The important question now is how your team can use that collaboration without letting unchecked answers reach clients.",
+      "visual_query": "colleagues collaborating around laptop",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "The product is Perplexity’s collaborative AI teammates. In practical terms, teammates can work with AI together on research rather than keeping every exchange inside one person’s conversation. The research provided doesn’t specify launch dates, pricing, or feature limits, so don’t assume those details before checking the official product information.",
+      "visual_query": "team reviewing research on laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "That shared setup could be useful when a group is building a client brief, scanning a market, or pulling together internal knowledge. Instead of one person doing all the prompting and forwarding the result, colleagues can take part in the work. But the source gives no performance numbers, so treat the benefit as a workflow to test—not a proven time saving.",
+      "visual_query": "coworkers discussing documents in office",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "Start with one contained research task your team already repeats, such as assembling a client brief. Agree on the question, the sources you need, and who checks the final answer. Then compare the AI-assisted process with your usual approach: did it make the work easier to share, and did the facts hold up?",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "For a market scan, give the team a clear scope and ask everyone to review the same research together. Check important claims against their underlying sources before using them in a recommendation. Collaborative access makes the work shareable; it does not, by itself, make AI-generated research accurate or client-ready.",
+      "visual_query": "team analyzing charts on computer",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "You can turn that review process into a simple service: help a small team choose a repeatable research workflow, set up how colleagues will use it, and create a human-check step before anything leaves the business. Keep the promise focused on workflow setup and review—not guaranteed savings or flawless answers.",
+      "visual_query": "consultant guiding team at laptop",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "The same approach fits internal knowledge work. Pick a recurring question employees need answered, test whether a shared AI research process helps, and record where people still need to verify or add context. Start small, document the checks, and expand only if the workflow earns its place.",
+      "visual_query": "employees working together office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "So the play today is straightforward: teams can try collaborative AI research on client briefs, market scans, and internal knowledge work. Freelancers can offer workflow setup and review services, with clear human checks built in. Check Perplexity’s official information for access details; the official link is in the description below.",
+      "visual_query": "freelancer working laptop cafe",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Perplexity Makes AI Teammates Collaborative",
+      "chapter_label": "STORY 2",
+      "narration": "That’s the opportunity: make shared AI research useful, then help teams use it responsibly. And the next story moves from research teammates to business operations—QuickBooks coming to Claude through Intuit’s AI plugins.",
+      "visual_query": "business owner reviewing computer screen",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "Claude is moving into business finances, with QuickBooks and accounting tools now available through Intuit plugins. That puts routine finance questions closer to the AI conversation itself. The important detail: these are plugins connecting Claude with business tools, not a reason to hand over financial decisions without review.",
+      "visual_query": "business owner typing laptop closeup",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "For a small-business operator, the appeal is straightforward: ask a finance question and potentially get help working through the information in tools you already use. QuickBooks is the familiar name here, but the research does not spell out exactly which tasks the plugins support. So treat this as a workflow to investigate, not a promise of automatic bookkeeping.",
+      "visual_query": "small business owner reviewing paperwork",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "That distinction matters because accounting is full of details where a confident-sounding answer still needs checking. A plugin can make information easier to access, but you remain responsible for confirming what it says before acting. Think of Claude as a possible assistant for routine work—not the person signing off on your books.",
+      "visual_query": "hands checking financial documents",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "The practical test is to pick one recurring finance question or bookkeeping step that already takes time. See whether the Intuit plugins can help with that specific task, then compare the output with your normal process. Keep a person in the loop, especially before making a payment, changing a record, or relying on a financial conclusion.",
+      "visual_query": "accountant working calculator desk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "If you advise small businesses, there may be a service opportunity here too. Help a client assess where AI assistance fits, set up a cautious workflow, and make the human review step explicit. The value is not just connecting a tool; it is helping the business use it without treating unchecked output as accounting fact.",
+      "visual_query": "consultant talking small business owner",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "Start small: choose a routine question, try the plugins against a task you understand, and check every answer against the underlying records. Keep track of whether the workflow actually saves time. If it does, expand carefully; if it does not, you have learned that before rebuilding your finance process around it.",
+      "visual_query": "hands typing laptop in office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "And if you are a consultant, package that evaluation as a clear, review-first setup—not a guarantee that AI will do the books for your client. The opportunity is in reducing friction on repetitive questions while preserving human checks. Look for the official plugin information before adopting it; a link is waiting in the description below.",
+      "visual_query": "business consultant reviewing laptop screen",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "The bigger takeaway is that AI tools are moving closer to everyday business work, including finance. That creates room to test useful workflows, but it also raises the bar for careful review. Now let’s turn to another company betting on AI for business—and a claim about making large language models run faster.",
+      "visual_query": "office team walking through workspace",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins",
+      "chapter_label": "STORY 3",
+      "narration": "Fujitsu says its PHOTON technology can speed up LLM processing tenfold. That is a striking claim, but a headline number is not yet a business case: builders need validated benchmarks and tests on their own workloads. If faster inference holds up, lower costs could follow. Here is what to watch before you change infrastructure or pricing.",
+      "visual_query": "data center server aisle lights",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "Fujitsu says its new PHOTON technology can make LLM processing up to ten times faster. That’s a striking claim in a field where the cost and speed of generating answers shape what AI products can afford to do. But a company claim is not yet proof that your workload gets that improvement.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "PHOTON is Fujitsu’s technology for speeding up large language model processing. The research available here doesn’t specify how it achieves that result, which models it was tested on, or the conditions behind the tenfold figure. So treat the headline as a claim to investigate, not a guaranteed performance boost.",
+      "visual_query": "engineers walking through computer laboratory",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "That distinction matters because LLM performance depends on the task and setup. A result on one test may not translate to the model, hardware, or traffic pattern your business actually uses. Before making a buying decision, you need benchmarks that show what was measured and how the comparison was made.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "If PHOTON can deliver faster processing in real applications, builders could potentially serve more requests or reduce the time users wait for a response. But the research doesn’t provide verified benchmark details or a measured cost reduction. Faster processing alone doesn’t tell you whether your total bill will fall.",
+      "visual_query": "server racks moving camera aisle",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "For AI businesses, inference speed is more than a technical score: it can affect operating costs, product quality, and how many customers a service can handle. The opportunity is real, but the business case depends on testing your own workload. Don’t rewrite your pricing around a headline number.",
+      "visual_query": "developer working laptop in office",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "Here’s the practical move: write down your current response times and inference costs, then compare them against any validated PHOTON results when they become available. Match the test conditions as closely as possible. If the benchmark uses a different workload, it may not predict your savings.",
+      "visual_query": "analyst reviewing charts on laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "Then run a controlled test on a representative slice of your own application. Track speed, quality, and cost together, rather than celebrating a faster answer that makes your service more expensive or less useful. Keep your current setup in place until the numbers show a clear win.",
+      "visual_query": "engineer monitoring server performance screens",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "For now, Fujitsu’s tenfold figure is a reason to investigate, not a reason to switch infrastructure or change prices. Builders should wait for validated benchmarks, then test whether faster inference actually lowers costs for their applications. That’s the difference between a promising claim and a profitable decision.",
+      "visual_query": "business owner comparing laptop data charts",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "chapter_title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold",
+      "chapter_label": "STORY 4",
+      "narration": "So keep PHOTON on your evaluation list, but let your own measurements make the call. If the speed translates into lower costs without sacrificing quality, you may have a genuine edge; if not, you’ve avoided a costly detour. And that’s our final story—now let’s wrap up what matters today.",
+      "visual_query": "city skyline timelapse at dusk",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 41,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Google is bringing a Gemini agent into Workspace, putting AI assistance closer to everyday documents and coordination. Perplexity is making AI teammates collaborative, opening up new ways to handle research together. Intuit is connecting QuickBooks to Claude through AI plugins, with human checks still essential for finance work. And Fujitsu says its PHOTON system can speed up LLM processing tenfold—but builders should wait for validated benchmarks.",
+      "visual_query": "engineers walking through data center aisle",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 42,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Subscribe for the next AI news digest, arriving every 12 hours. Which would make the biggest difference to your work: a Workspace agent, collaborative research, QuickBooks in Claude, or faster LLM processing?",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Google Brings a Gemini Agent Into Workspace"
+    },
+    {
+      "num": 2,
+      "title": "Perplexity Makes AI Teammates Collaborative"
+    },
+    {
+      "num": 3,
+      "title": "QuickBooks Comes to Claude Through Intuit’s AI Plugins"
+    },
+    {
+      "num": 4,
+      "title": "Fujitsu Claims PHOTON Can Speed Up LLM Processing Tenfold"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}
