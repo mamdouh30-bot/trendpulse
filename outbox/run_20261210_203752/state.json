@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Workspace Agent, Perplexity’s Team AI, and the New Model Race",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+        "hook": "Google is turning Workspace into an AI-agent hub—and its new agent can route work beyond Google’s own models.",
+        "angle": "Google launched a Gemini agent for Workspace, with dynamic routing that sends routine, high-volume subtasks to suitable models, including Anthropic support. That could make AI agents more practical for business workflows while intensifying the competition among Google, OpenAI, and Anthropic.",
+        "money_angle": "Businesses and consultants can test the agent on repetitive Workspace tasks and build paid workflow-automation services around the time saved.",
+        "visual_world": "Workspace screens, an agent dividing a task into subtasks, model-routing diagrams, and office workflows moving between tools.",
+        "search_queries": [
+          "Google Gemini Agent for Workspace Anthropic support news",
+          "Google Workspace Gemini agent dynamic routing details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+        "hook": "Perplexity’s AI teammates are no longer just for one person—colleagues can collaborate with them together.",
+        "angle": "Perplexity launched multiplayer Teammates on December 9, enabling colleagues to work with AI teammates collaboratively. Shared agent work could shift AI from an individual research assistant toward a team tool, though the supplied report does not specify its detailed feature set.",
+        "money_angle": "Creators and small teams can evaluate shared AI research workflows for client work, then package useful repeatable processes as research or strategy services.",
+        "visual_world": "A shared team workspace, multiple collaborators discussing an AI teammate’s output, and research moving from questions to a joint deliverable.",
+        "search_queries": [
+          "Perplexity multiplayer Teammates December 9 2026 news",
+          "Perplexity AI Teammates collaboration launch details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+        "hook": "Meta says its new model costs less while scoring higher on agent tests—a combination builders will want to examine.",
+        "angle": "Meta AI Research released Muse Ember 1.1 on December 8, with reports highlighting lower token prices and higher agent scores. If those claims hold up under independent testing, cheaper capable model calls could make AI-agent products more economical to run.",
+        "money_angle": "Developers can compare its pricing and agent performance with their current model choice, then use it where it lowers the cost of delivering an AI-powered product.",
+        "visual_world": "Model-release graphics, agent benchmark visualizations, token-cost comparisons, and a developer testing an AI workflow.",
+        "search_queries": [
+          "Meta Muse Ember 1.1 news lower token prices agent scores",
+          "Muse Ember 1.1 Meta AI Research release details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+        "hook": "Google’s new Gemini models are gaining business traction as the company mounts a serious challenge to its AI rivals.",
+        "angle": "The Information reports that businesses are beginning to embrace Google’s newer Gemini models, helping strengthen its position against Anthropic and OpenAI. Separate coverage says Gemini 4 Carbon narrowly beat Claude Opus 5.5 in tests, but the provided items offer limited benchmark detail, so that comparison needs verification before treating it as decisive.",
+        "money_angle": "Builders can test Gemini against their existing model stack on real customer tasks and choose the option that meets quality needs at a viable cost.",
+        "visual_world": "Google AI infrastructure, Gemini product screens, business users testing models, and side-by-side evaluation dashboards.",
+        "search_queries": [
+          "Google Gemini models business adoption Anthropic OpenAI news",
+          "Gemini 4 Carbon Claude Opus 5.5 benchmark details"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "9bJjh2VXnPI",
+    "url": "https://youtube.com/watch?v=9bJjh2VXnPI",
+    "privacy": "public"
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "title": "AI News: Google’s Workspace Agent, Perplexity’s Team AI, and the New Model Race",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Four AI stories matter today, and the real signal isn’t another flashy chatbot. It’s AI moving into team workflows, competing on cost, and fighting to become the model you actually build with. Here’s what deserves your attention—and your money.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Google is pushing Gemini deeper into Workspace, where agents can take on repetitive business tasks. But there’s a twist: the company is also adding Anthropic models. That could give teams more choice—and put new pressure on how they automate everyday work.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "And this is bigger than a new feature. Google is making a serious play to get back into the frontier model race, while Meta is targeting cheaper AI with better agent performance. The practical question: which model delivers the job you need, at a price your business can sustain?",
+      "visual_query": "data center server aisle lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models. That’s a notable shift: Google is bringing AI agents into the tools businesses already use, while also adding models from Anthropic. The pitch is bigger than another chatbot. It’s AI that can help move work forward inside a familiar workplace environment.",
+      "visual_query": "office workers walking past laptop desks",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "Here’s what matters first: a Workspace agent is meant to help with repetitive work across the apps people use to get business done. Instead of asking a model for advice and doing every step yourself, you can test whether an agent handles parts of the workflow. The research confirms the direction, but gives no feature list or launch date.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "And Google is adding Anthropic models to the picture. That gives businesses another model option alongside Google’s own AI, rather than forcing every task through one provider. The practical question is not which logo wins. It’s which model and agent combination completes your actual work accurately, with less time and effort.",
+      "visual_query": "wide office team working together",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "Don’t assume the word “agent” means you can hand over a whole department and walk away. Start with one repetitive Workspace task, define what a good result looks like, and check the output before it reaches a customer. The research doesn’t specify agent capabilities, so test the real product before promising clients what it can do.",
+      "visual_query": "closeup hands reviewing laptop screen",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "A good first test is work your team already repeats: gathering information, preparing a draft, or moving through a familiar process. Track how long it takes now, then compare the agent-assisted version. If it saves time without creating extra review work, you’ve found a workflow worth taking seriously.",
+      "visual_query": "employee working laptop in busy office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "Then compare the available models on that same task. Anthropic models joining Google’s Workspace AI lineup gives teams a reason to test alternatives, not just stick with a default. Keep the task, instructions, and quality bar consistent. That’s how you find out whether a different model genuinely improves the result.",
+      "visual_query": "office worker comparing screens",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "For consultants, this could become a service opportunity—but only after you prove the workflow works. Pick a client process that repeats, measure the time saved, and document the checks a human still needs to make. You’re not selling AI hype. You’re selling a reliable improvement to a real business task.",
+      "visual_query": "consultant meeting client at table",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "So the move today is simple: identify one repetitive Workspace job, test the agent on it, and record the results before building an offer around it. The money angle is paid automation built on workflows that reliably save time. Don’t charge for a demo; charge when you can show the work getting done better.",
+      "visual_query": "hands writing workflow notes beside laptop",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models",
+      "chapter_label": "STORY 1",
+      "narration": "Google’s bet is that AI belongs inside everyday work—and that businesses should have more than one model to choose from. Now let’s shift from workplace automation to collaboration: Perplexity is giving AI teammates a multiplayer mode, putting shared research in the spotlight.",
+      "visual_query": "wide team collaborating around laptops",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "Perplexity Gives AI Teammates a Multiplayer Mode. The idea is simple: AI research stops being a solo chat and becomes shared work a team can do together. For creators and small businesses, that could change how client research gets done. Here’s the practical question: can a shared AI workflow save enough time to become a service you can sell?",
+      "visual_query": "team gathering around laptop",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "Think of a client project where several people need to research the same topic. Instead of passing one person’s AI conversation around, teammates can work from a shared research process. That’s the multiplayer angle: collaboration around AI research, rather than treating the assistant as a private tool. The benefit depends on how well that shared workflow fits the job.",
+      "visual_query": "coworkers reviewing laptop together",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "The research details here are limited, so don’t assume specific features, plan limits, or launch dates that haven’t been confirmed. What we can take from the announcement is the product direction: Perplexity is positioning AI teammates for group work. That matters most when a team needs to research together, not just generate answers separately.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "Start with a real client task, not a polished demo. Pick a research assignment your team already repeats, then compare how you handle it now with a shared AI approach. Track the time, the quality of the findings, and how much cleanup a human still needs to do. Those are the numbers that decide whether it’s useful.",
+      "visual_query": "team working around conference table",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "For example, a small agency might use a recurring client brief as its test case. Have the team research the same kind of question together, then check whether the final work is accurate, consistent, and ready to deliver. Don’t sell the AI output as expertise on its own; sell a dependable research process with human review.",
+      "visual_query": "researcher scrolling laptop at desk",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "That gives you a simple way to judge the tool: does shared research make collaboration faster, or does it add another step? Note where teammates contribute useful context, where the AI falls short, and what needs checking. If the process improves the work and saves time, document it so you can repeat it on the next project.",
+      "visual_query": "team discussing documents at table",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "Here’s the money angle: creators and small teams can try shared AI research on client projects, then turn the strongest repeatable process into a research or strategy service. Start with one assignment you already know how to evaluate. Keep human fact-checking in the loop, and charge for the useful result—not the novelty of using AI.",
+      "visual_query": "consultant presenting laptop to client",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "If the workflow proves itself, package the steps: what the client provides, what your team researches, how you verify the findings, and what the deliverable includes. That creates a clearer offer than simply saying you use AI. Test the process on a small project first, and refine it before promising speed or results you haven’t measured.",
+      "visual_query": "hands organizing papers beside laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Perplexity Gives AI Teammates a Multiplayer Mode",
+      "chapter_label": "STORY 2",
+      "narration": "So the opportunity is not just another AI chat window. It’s whether teammates can turn shared research into a faster, more reliable client service. Try it against work you already do, and let the results decide. Now, from AI working as a team, we’re moving to a very different contest: the race to build better models.",
+      "visual_query": "city traffic timelapse at dusk",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "Meta’s Muse Ember 1.1 targets lower costs and better agent scores. That’s the whole pitch: give developers another model to test when they need AI agents to do useful work without letting costs run away. The practical question isn’t whether it sounds impressive. It’s whether it performs on your workload.",
+      "visual_query": "engineers walking through a computing lab",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "Muse Ember 1.1 is a model from Meta, positioned around agent performance and cost. An agent model has to do more than produce a polished answer; it needs to handle tasks reliably enough to fit into a real workflow. But the research details here don’t include a launch date, benchmark scores, or pricing.",
+      "visual_query": "hands typing on laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "So don’t treat “better agent scores” as proof that it will work better for your business. A benchmark can point you toward a candidate, but your own tasks are the test that matters. And without verified price figures, there’s no honest way to claim it beats the model you already use.",
+      "visual_query": "data center server aisle lights",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "The opportunity is still worth watching: lower-cost models can make automation viable for more tasks, if quality holds up. Think customer support drafts, internal research, or other repeatable work your team already handles. First, though, check that the model can complete the job accurately—not just quickly.",
+      "visual_query": "office worker reviewing documents laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "Here’s the move for developers: pick a specific workload and compare Muse Ember 1.1 with your current model. Run both on the same examples, then review the results for accuracy and usefulness. Track what each option costs using the pricing available to you; don’t assume a lower bill until you’ve measured it.",
+      "visual_query": "developer testing software at workstation",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "If Ember handles that job well at a lower cost, switch that workload—not your entire model stack. Keep the old setup for tasks where quality slips, and expand only when the test results justify it. That’s how you turn a model release into a real cost-saving decision instead of a risky migration.",
+      "visual_query": "closeup hands comparing laptop screens",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "For a small team, even one reliable, cheaper workflow can free up time and budget for higher-value work. The key is to define success before you test: what counts as accurate, what errors are unacceptable, and what cost makes the change worthwhile? Those answers make your comparison useful, not hype.",
+      "visual_query": "small team collaborating around laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "Bottom line: developers can compare its price and performance with their current models, then switch specific workloads if it lowers costs without compromising quality. Start with one real task, measure the output, and keep the change only if the evidence is there. Next, we’re looking at Google’s bigger push in the model race.",
+      "visual_query": "city traffic timelapse at dusk",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores",
+      "chapter_label": "STORY 3",
+      "narration": "Because the model race isn’t just about who claims the highest score. It’s about which system gives you the quality your customers need at a cost your business can sustain. Meta’s Ember is one more candidate to put through that test—and Google’s return to the frontier is the next story.",
+      "visual_query": "engineers walking past server racks",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "Google’s Gemini push is bringing it back into the frontier race. That’s the signal: Google wants builders to take Gemini seriously again when they choose the model behind their products. The practical question isn’t who wins the headlines. It’s which model handles your actual work at a price your business can sustain.",
+      "visual_query": "engineers walking through technology campus",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "Here’s what we can say from the verified details: Google is making a broader push around Gemini, but the research available here doesn’t name a specific model, release date, benchmark, or price. So don’t treat a headline as proof that Gemini is now best. Treat it as a reason to run your own comparison.",
+      "visual_query": "hands comparing laptops at desk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "That matters because model rankings don’t automatically predict performance on your customer tasks. A model can look impressive in a general comparison and still miss the tone, accuracy, or workflow your product needs. Your own prompts and real outputs are the useful evidence—not a leaderboard detached from your business.",
+      "visual_query": "developer reviewing laptop screen closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "The test is straightforward. Take a small set of real tasks your team already handles, and run them through Gemini and the models you currently use. Keep the inputs consistent. Then compare the results for quality, reliability, and cost before you move anything important into production.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "Make the comparison specific: include the annoying edge cases, not just the easy demos. Does the model follow instructions? Does it produce work your team can actually use? Record corrections and retries, too. A cheaper first answer may not save money if staff spend longer fixing it.",
+      "visual_query": "team reviewing work around laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "Start with one contained workflow, not a full platform switch. Pick a repeatable task, decide what acceptable quality looks like, and compare the models on the same examples. That gives you a useful answer for your business without betting a customer experience on a broad claim.",
+      "visual_query": "small team working around table",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "Then look at the economics. Measure the cost of getting a usable result, including human review and rework—not just the model’s headline price. If Gemini meets your quality bar and lowers that total cost, you may have a strong reason to use it for that workload.",
+      "visual_query": "business analyst reviewing charts laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "So the move today is simple: builders, test Gemini against your current model stack using real customer tasks. Choose the model that meets your quality requirements at a sustainable cost, and keep the decision tied to measured results. That’s how a model race becomes a business advantage.",
+      "visual_query": "developer testing software at workstation",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "chapter_title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race",
+      "chapter_label": "STORY 4",
+      "narration": "That’s the takeaway from this final story: don’t buy the hype, and don’t ignore the competition. Run the comparison, find where Gemini earns its place, and let the numbers guide the rollout. Now let’s bring today’s AI news together and focus on the moves you can make next.",
+      "visual_query": "host speaking camera studio",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 41,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Google is bringing agents and Anthropic models into Workspace, opening new ways to automate routine business tasks. Perplexity is making AI research collaborative, so teams can work with an AI teammate together. Meta’s Muse Ember 1.1 is targeting lower costs and stronger agent scores—worth testing against your current models. And Google’s Gemini push is putting it back in the frontier race, giving builders another model to benchmark on real customer work.",
+      "visual_query": "engineers walking through modern technology lab",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 42,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Subscribe for the next AI news digest, arriving every 12 hours. Which would you test first: Google’s Workspace agents, Perplexity’s shared AI research, or a lower-cost model like Muse Ember 1.1? Tell me what matters most for your work: saving time, better collaboration, or cutting model costs.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Google Brings Gemini Agents Into Workspace—and Adds Anthropic Models"
+    },
+    {
+      "num": 2,
+      "title": "Perplexity Gives AI Teammates a Multiplayer Mode"
+    },
+    {
+      "num": 3,
+      "title": "Meta’s Muse Ember 1.1 Targets Lower Costs and Better Agent Scores"
+    },
+    {
+      "num": 4,
+      "title": "Google’s Gemini Push Is Bringing It Back Into the Frontier Race"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}
