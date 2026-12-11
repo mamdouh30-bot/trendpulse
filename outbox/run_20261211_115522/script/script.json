@@ -1,0 +1,493 @@
+{
+  "title": "AI Tools: Perplexity’s Team Agents, Fujitsu’s 10x Claim, and New AI Opportunities",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Four AI stories today, and the real question is simple: which ones can save you time, cut costs, or bring in customers? We’re separating practical moves from claims that still need proof.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "First, imagine your whole team working with several AI agents in one shared project—not passing prompts and research files around in separate chats. Perplexity says it’s bringing that collaborative setup to Teammates.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "That could change how small teams deliver research-heavy client work. But the big question is whether shared agents make projects faster in practice—or just give everyone more AI to manage.",
+      "visual_query": "colleagues collaborating around laptop",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Perplexity made AI Teammates a shared workspace on December 9. That means colleagues can work with multiple AI agents on shared files and projects, not just use an assistant on their own. The shift is from solo AI research toward a team workflow.",
+      "visual_query": "team collaborating around laptop",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Here’s what that looks like: a team can work with several AI agents around the same project materials. Perplexity describes shared files and projects as the collaboration layer. The practical change is that research can become a group process, rather than a chain of separate chats and handoffs.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "That matters when a client project needs information gathered, checked, and organized by more than one person. Instead of everyone starting from scratch, a shared workspace can give colleagues one place to work with agents and project files. Perplexity’s announcement points toward team-based AI research and task workflows.",
+      "visual_query": "coworkers reviewing documents together",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "But don’t confuse collaboration with guaranteed accuracy or automatic time savings. The research here establishes that colleagues can work with multiple agents on shared files and projects; it doesn’t provide measured productivity results. Your team still needs to review the work and decide whether the process actually helps.",
+      "visual_query": "team examining laptop screen",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "The opportunity is straightforward for creators and small teams: test one real client research task in a shared AI workflow. Use it to gather and organize information, then compare the handoff and review process with how you normally work. Measure whether it saves time before making it part of your standard offer.",
+      "visual_query": "freelancer working laptop desk",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Start with a project where scattered research is already costing you time. Have teammates work from shared project files with the agents, and check whether the result is easier to review and use. Don’t promise clients faster delivery until you’ve tested that claim on your own workflow.",
+      "visual_query": "small team planning around table",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "The money angle isn’t that an agent magically replaces a researcher. It’s that a small team may spend less effort collecting and sorting material, leaving more time for judgment and client work. If you already handle research-heavy projects, this is a workflow worth putting through a practical trial.",
+      "visual_query": "consultant organizing papers laptop",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "Pick one upcoming client project, keep the task narrow, and note how much time your current research process takes. Then try the shared-agent approach and compare the effort needed to gather, organize, and review the information. That gives you evidence about whether the workflow can improve your margins.",
+      "visual_query": "person comparing notes laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Perplexity Makes AI Teammates a Shared Workspace",
+      "chapter_label": "STORY 1",
+      "narration": "So, Perplexity’s December 9 update gives teams a shared place to work with multiple AI agents, but the business case still needs your own test. Creators and small teams can use that test to cut research friction on client projects. And next, we’re looking at a very different claim: Fujitsu says its PHOTON architecture can make LLM processing up to 10 times faster.",
+      "visual_query": "data center server aisle lights",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "Fujitsu says its Kozuchi PHOTON architecture can deliver up to 10 times faster LLM processing. That’s a striking claim—but it’s Fujitsu’s claim, not a result you should treat as guaranteed. The real question is what happens on your models, your hardware, and your workload.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "PHOTON is an architecture for processing large language model workloads. Reports describe throughput gains on long-context inputs, where models have to handle a lot of information at once. Fujitsu also says the approach could let some workloads run on one server, rather than requiring a larger setup.",
+      "visual_query": "engineers walking through data center",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "Why should you care? Faster processing can matter when you’re serving AI to customers, because waiting time and infrastructure demands both affect the cost of delivering a useful response. But “up to 10x” doesn’t tell you the cost per task, or whether your specific model sees anything close to that gain.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "The important qualifier is the workload. Performance can change with the model, the hardware, and the job you give it. Long-context throughput results may sound impressive, but they don’t automatically predict speed for every prompt, every customer, or every production deployment.",
+      "visual_query": "computer monitor data center closeup",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "So don’t make an infrastructure decision from a headline. Ask for benchmarks that match the models and input lengths you actually run, and check whether the comparison uses equivalent hardware and workloads. Without that, a dramatic multiplier is interesting—but not a business case.",
+      "visual_query": "technician checking server rack",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "Then test the numbers against your own serving costs. Measure throughput and latency on your workload, and calculate what it costs to handle the same volume today. If PHOTON’s claimed speed translates into lower costs or more capacity for your use case, that’s when the claim starts to matter.",
+      "visual_query": "engineer testing computer equipment",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "For AI builders, the move today is to watch for verified benchmarks and pricing, then compare the claimed speedup with your own model-serving costs before committing to infrastructure. Treat the “up to 10x” figure as a reason to investigate, not a promise of savings.",
+      "visual_query": "hands reviewing charts on laptop",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "If your team serves long-context workloads, put the claim on your evaluation list and define the test before you spend: same model, comparable workload, and a cost measure that matters to your business. That turns a vendor headline into a decision you can actually defend.",
+      "visual_query": "team discussing laptop in office",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON",
+      "chapter_label": "STORY 2",
+      "narration": "PHOTON is a potentially important performance claim, but the payoff depends on evidence you can reproduce. And while Fujitsu is pitching faster processing, our next story looks at a different route to AI opportunity: how AWS is opening more ways for partners to sell services.",
+      "visual_query": "cloud computing server room wide shot",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "AWS Re:Invent announced ten partner launches spanning AI, field engineering, Marketplace, Partner Central, and partner programs. That’s not just AWS adding tools; it’s AWS widening the routes partners can use to deliver and sell services across its cloud. For consultants and software builders, the business opportunity may be in how those routes work.",
+      "visual_query": "conference crowd walking into keynote",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "The announcements cover several parts of the partner ecosystem, including AWS Marketplace and Partner Central. Together, those areas can help partners connect their services with cloud customers. The research doesn’t detail every launch, so the useful signal here is the breadth: AWS is supporting partners across delivery, discovery, and sales.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "There are ten partner launches in total, spanning AI, field engineering, Marketplace, Partner Central, and partner programs. That combination matters because selling an AI service is more than building a model. You also need a way to reach customers, deliver the work, and fit into the cloud tools they already use.",
+      "visual_query": "engineers walking through office",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "AWS says these announcements are aimed at helping partners deliver and sell services across AWS. The specific launch details aren’t included in the available research, so don’t assume every program is open to every business or that Marketplace guarantees sales. Treat this as a set of possible routes to investigate, not a promise of revenue.",
+      "visual_query": "wide modern office team collaborating",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "For a consultant, the practical first move is to review the AWS Marketplace and partner-program changes, then see whether your existing AI service could be packaged for cloud customers. For a software builder, ask the same question about your product: can a customer buy and deploy it through a route AWS supports?",
+      "visual_query": "business owner reviewing laptop screen",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "Keep the offer concrete. Package a defined AI service around a customer problem you already solve, and map what delivery would involve before spending time on a listing or partnership. The announcements point to potential sales routes; they don’t establish pricing, eligibility, or how quickly a partner can earn revenue.",
+      "visual_query": "consultant presenting laptop to team",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "Your action today: look at AWS Marketplace and the partner-program updates, then compare them with your current offer and target customers. Identify one service you could package, and write down what you still need to verify before committing. That turns a broad partner announcement into a focused business test.",
+      "visual_query": "hands writing notes beside laptop",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "Consultants and software builders can examine AWS Marketplace and partner-program changes for potential routes to package and sell AI services to cloud customers. The announcement names ten launches across several areas, but the opportunity is yours to validate against your service, customer demand, and the actual program requirements.",
+      "visual_query": "city business district traffic timelapse",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services",
+      "chapter_label": "STORY 3",
+      "narration": "So the takeaway: AWS is expanding ways partners can deliver and sell services, but you’ll need to check the details before betting on a channel. And while cloud businesses look for new ways to sell AI, our next story shifts to a different problem: proving the voice on a call is really who it claims to be.",
+      "visual_query": "person answering phone in busy office",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "Hashgraph Group is pitching caller verification as a defense against AI-generated voice impersonation. That’s the core promise: help a business check who is on the phone before acting on a request. But the available details establish the intended use—not how the product works or whether its security claims hold up.",
+      "visual_query": "office worker answering ringing phone",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "The risk is easy to understand. A caller’s voice can sound familiar, while the request involves money or sensitive customer information. A verification step could add a checkpoint before someone takes action. The key question is whether it reliably proves identity, rather than simply making a call feel more trustworthy.",
+      "visual_query": "closeup hand answering smartphone call",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "Here’s what we can say about the announcement: Hashgraph Group announced a caller-verification product positioned to guard against voice deepfakes. The research available here doesn’t explain its verification method, name technical safeguards, or provide independent security evidence. So treat this as a product pitch, not a proven fraud-prevention result.",
+      "visual_query": "security team reviewing call records",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "That distinction matters if you run a business. A verification tool is only useful if staff can use it during real calls, and if attackers can’t easily bypass it. Without details on how this product works, you can’t responsibly judge its effectiveness from the announcement alone. Don’t confuse the problem being real with one solution being validated.",
+      "visual_query": "employee checking customer account laptop",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "Start with your own highest-risk calls: payment changes, urgent transfers, and requests for sensitive customer details. Set a rule that staff verify those requests through a separate trusted channel before taking action. That’s a practical control you can establish today, without waiting for any particular product to prove itself.",
+      "visual_query": "finance team reviewing payment paperwork",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "If you’re evaluating caller verification, ask how identity is checked, what happens when verification fails, and what independent testing supports the security claims. Ask how the process fits your team’s workflow, too. The research doesn’t answer those questions for Hashgraph Group’s product, so they belong on your evaluation list.",
+      "visual_query": "staff discussing security procedures",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "The business case is straightforward: reduce the chance that a convincing voice leads to a costly mistake. But don’t buy based on the deepfake label alone. Compare the product’s evidence with your current call procedures, then test whether staff can follow the verification steps under pressure.",
+      "visual_query": "business owner reviewing security checklist",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "For businesses handling payments or sensitive customer requests, caller-verification tools may be worth evaluating as one part of fraud prevention. Check the independent security evidence before you rely on a vendor’s claims. And put a separate-channel confirmation rule in place now, so a familiar voice isn’t your only check.",
+      "visual_query": "worker verifying details during phone call",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "chapter_title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes",
+      "chapter_label": "STORY 4",
+      "narration": "That’s the practical takeaway: investigate the tool, demand proof, and tighten your call procedures today. AI can make impersonation more convincing, but your response doesn’t have to be complicated: pause, verify through a trusted channel, then act. And that brings us to the wrap-up.",
+      "visual_query": "office team walking through workplace",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 41,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Perplexity now lets teams work with multiple AI agents on shared projects. Fujitsu says PHOTON can process LLM workloads up to 10 times faster, but you’ll want independent benchmarks. AWS opened more routes for partners to package and sell AI services. And Hashgraph Group is pitching caller verification against voice deepfakes—though its security claims still need evidence.",
+      "visual_query": "engineers walking through a data center",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 42,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "That’s today’s AI tools digest. Subscribe for the next update in 12 hours. Which opportunity would you test first: shared AI agents, faster model serving, selling through AWS, or voice verification? Tell me what could make the biggest difference for your work—and why.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Perplexity Makes AI Teammates a Shared Workspace"
+    },
+    {
+      "num": 2,
+      "title": "Fujitsu Claims Up to 10x Faster LLM Processing With PHOTON"
+    },
+    {
+      "num": 3,
+      "title": "AWS Re:Invent Expands Routes for Partners to Sell AI Services"
+    },
+    {
+      "num": 4,
+      "title": "Hashgraph Group Pitches Caller Verification Against Voice Deepfakes"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}

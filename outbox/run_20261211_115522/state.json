@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI Tools: Perplexity’s Team Agents, Fujitsu’s 10x Claim, and New AI Opportunities",
+    "digest_label": "AI TOOLS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Perplexity Gives Its AI Teammates Multiplayer Collaboration",
+        "hook": "Perplexity is turning AI teammates into a shared workspace for entire groups.",
+        "angle": "Perplexity launched multiplayer collaboration for Teammates on December 9, allowing colleagues to work with multiple AI teammates together. The shift makes shared AI-assisted research and task work a more concrete team product.",
+        "money_angle": "Creators and small teams can test shared AI research workflows to reduce time spent gathering and organizing information for client projects.",
+        "visual_world": "A collaborative Perplexity workspace, teammates chatting around a shared task, and research results appearing side by side.",
+        "search_queries": [
+          "Perplexity multiplayer Teammates December 9 2026 news",
+          "Perplexity AI Teammates multiplayer collaboration details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Fujitsu Says PHOTON Can Speed Up LLM Processing 10x",
+        "hook": "Fujitsu says its new AI foundation could make LLM processing dramatically faster.",
+        "angle": "Fujitsu announced Kozuchi PHOTON, with a reported claim of up to 10x faster LLM processing. The item also says one server can handle the work, making efficiency and infrastructure costs central questions for businesses evaluating AI workloads.",
+        "money_angle": "AI builders can watch for verified benchmarks and pricing, then compare the claimed speedup against their own model-serving costs before committing to infrastructure.",
+        "visual_world": "Fujitsu’s technology branding, server racks, animated LLM request flows, and a side-by-side processing-speed comparison.",
+        "search_queries": [
+          "Fujitsu Kozuchi PHOTON 10x LLM processing news",
+          "Fujitsu PHOTON one server LLM processing details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AWS Re:Invent’s Partner Push Targets AI Growth and Profitability",
+        "hook": "AWS is reshaping its partner playbook around AI growth—and making profitability part of the pitch.",
+        "angle": "AWS announced ten partner launches at re:Invent 2026 spanning AI, field engineering, Marketplace, Partner Central, and partner programs. The breadth suggests AWS is building more routes for partners to sell and deliver AI services, not just expanding its own tools.",
+        "money_angle": "Consultants and software builders can examine AWS Marketplace and partner-program changes for potential routes to package and sell AI services to cloud customers.",
+        "visual_world": "Re:Invent stage footage, AWS Marketplace screens, partner dashboards, and cloud architecture diagrams.",
+        "search_queries": [
+          "AWS re:Invent 2026 ten partner launches AI news",
+          "AWS re:Invent 2026 Partner Central Marketplace details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Hashgraph Group Unveils Deepfake-Proof Caller Verification",
+        "hook": "As AI voice fakes spread, one company is pitching a way to verify who is really calling.",
+        "angle": "The Hashgraph Group announced a caller-verification product positioned as protection against AI-generated voice impersonation. The item establishes the product’s goal, but provides few implementation details, so its real-world security claims need independent verification.",
+        "money_angle": "Businesses handling payments or sensitive customer requests can evaluate caller-verification tools as part of fraud prevention, while checking the product’s independent security evidence first.",
+        "visual_world": "A phone call interface, an identity-verification prompt, synthetic voice waveform visuals, and a fraud-prevention workflow.",
+        "search_queries": [
+          "The Hashgraph Group deepfake-proof caller verification news",
+          "Hashgraph Group AI voice caller verification details"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "G7e7zTo-mLA",
+    "url": "https://youtube.com/watch?v=G7e7zTo-mLA",
+    "privacy": "public"
+  }
+}
