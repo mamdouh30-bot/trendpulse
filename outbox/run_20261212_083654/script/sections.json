@@ -1,0 +1,256 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "Four AI stories today, and I’m cutting through the noise to find the ones that could change how you build, work, and make money. One company says its latest model gets cheaper while its agent scores climb. That’s a combination worth watching.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the bigger question: can AI agents become useful enough—and affordable enough—to take real work off your plate? Meta’s new release points in that direction, but we need to look past the headline and see what builders can actually do with it.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "And this isn’t just about model benchmarks. Google is bringing an agent toward Workspace, while Perplexity is adding collaboration to AI teammates. If these tools save measurable hours, small businesses and freelancers could turn that time into lower costs—or more work delivered.",
+      "visual_query": "small team collaborating around laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 1: Meta’s Muse Ember 1.1 Cuts Prices While Raising Agent Scores\nStory hook to open with: Meta says its latest AI model costs less to use while scoring better on agent tasks.\nMoney angle to land at the end: Builders can investigate whether the lower pricing makes it viable to prototype agent features or automate repetitive tasks in their own products.|9": [
+    {
+      "narration": "Meta says its latest AI model costs less to use while scoring better on agent tasks. That combination matters because agents can make repeated model calls while handling a job. Lower costs could make those workflows more practical to test.",
+      "visual_query": "data center server aisle lights",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The model is called Muse Ember 1.1. The research available for this story does not include its price, benchmark scores, release date, or a detailed list of capabilities. So don’t treat the headline as proof that it beats every rival or that every agent task will be cheaper.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the useful distinction: agent scores speak to performance on agent tasks, while price affects what it costs to run those tasks. Better scores and lower prices could be a compelling pairing, but you still need to check what was tested and how pricing applies to your workload.",
+      "visual_query": "engineers testing computers in lab",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a builder, an agent might handle a repetitive step inside a product, or help automate work that currently takes a person’s time. Muse Ember 1.1 is worth investigating for those uses, but the research here does not establish integrations, access terms, or a specific cost per task.",
+      "visual_query": "worker processing documents at desk",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So make the comparison with your own task, not a vague promise. Pick one repetitive workflow, define what a good result looks like, and compare output quality and total cost against the way you handle it now. That gives you a business answer, not just a benchmark headline.",
+      "visual_query": "closeup hands comparing laptop screens",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Start small: list the steps you repeat, estimate the time they consume, and identify where an agent could help. If you can access Muse Ember 1.1, test one narrow use case before building it into a product. Don’t commit until the result is reliable enough for real work.",
+      "visual_query": "small team working around laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then measure two things: whether it completes the task well, and whether the economics work after you include retries and human review. A cheaper model is only a win if it reduces the real cost of getting a dependable result. Keep the test limited, and track the numbers.",
+      "visual_query": "analyst reviewing charts on screen",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The opportunity is straightforward: builders can investigate whether the lower pricing makes it viable to prototype agent features or automate repetitive tasks in their own products. That’s the move to make now—test a contained workflow, measure quality and cost, and expand only if it pays off.",
+      "visual_query": "developer building software at workstation",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Meta’s pitch is lower cost with stronger agent-task scores, but your workflow has to prove the value. And while builders weigh up agents inside their products, Google is bringing its own assistant into the tools many businesses already use: Workspace.",
+      "visual_query": "office workers collaborating around laptop",
+      "mood": "hype",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Google’s Gemini Agent Is Coming to Workspace\nStory hook to open with: Google’s Workspace agent can route routine subtasks automatically—and it can work with Anthropic models.\nMoney angle to land at the end: Small businesses can look for repetitive Workspace tasks to delegate, then measure whether an agent reduces the time or cost of handling them.|9": [
+    {
+      "narration": "Google’s Workspace agent can route routine subtasks automatically—and it can work with Anthropic models. That’s the striking part: this isn’t just an AI assistant waiting for a prompt. It’s an agent designed to help move everyday work along, including tasks inside the tools businesses already use.",
+      "visual_query": "office workers moving between desks",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s what that means in plain English. A Workspace agent is an AI system intended to handle routine steps in a work process, rather than only answer a question. The research points to automatic routing of subtasks, so work can move to the next step with less manual handoff.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "And Google’s agent can work with Anthropic models. That makes this more than a simple one-model assistant story: the announced direction is an agent experience in Workspace that can use models from Anthropic. The research doesn’t specify which models or exactly how that cooperation will work.",
+      "visual_query": "engineers walking through office",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters because the useful question isn’t which AI has the flashiest demo. It’s whether an agent can reliably take a task your team repeats, route its subtasks, and save people time without creating extra checking and cleanup. Those details will determine whether it earns a place in real workflows.",
+      "visual_query": "employee reviewing documents at desk",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a small business, the first move is simple: list the repetitive work that already happens in Workspace. Think about recurring handoffs, routine document preparation, or other steps your team has to pass along. Don’t assume the agent can do them; use that list to identify what you’d want to test.",
+      "visual_query": "small business team collaborating",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then measure the current process before you delegate anything. Track how long the task takes, how often it comes up, and how much human review it needs. If an agent becomes available for your workflow, compare those numbers afterward. Saved minutes only count when the output is still accurate and usable.",
+      "visual_query": "worker timing tasks on laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That gives you a practical business case instead of an AI experiment with no finish line. Start with one narrow, repetitive task, keep a person responsible for checking the result, and compare time and cost against the old process. If it saves enough to matter, expand carefully; if not, you’ve learned cheaply.",
+      "visual_query": "team reviewing work around table",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So keep an eye on the actual Workspace agent capabilities and the Anthropic model support as details become clear. The research here doesn’t give a launch date, pricing, or a list of supported tasks, so don’t build a budget around promises that haven’t been confirmed. Build your test plan now instead.",
+      "visual_query": "business owner planning at laptop",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The play today: find one recurring Workspace task, record the time and cost, then use those numbers to judge whether an agent genuinely improves it. That’s how a small team turns automation into a measurable advantage. Next, we’re looking at AI teammates getting a more collaborative twist.",
+      "visual_query": "team walking through modern office",
+      "mood": "bold",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 3: Perplexity Brings Multiplayer Collaboration to AI Teammates\nStory hook to open with: Perplexity’s AI teammates can now be shared with colleagues instead of staying in one person’s workflow.\nMoney angle to land at the end: Freelancers and small teams can test shared AI workflows for research or project coordination and offer the resulting service more efficiently if it saves time.|9": [
+    {
+      "narration": "Perplexity’s AI teammates can now be shared with colleagues instead of staying in one person’s workflow. That’s the key shift: AI collaboration can happen across a team, not just inside one person’s chat. For freelancers and small businesses, the question is whether a shared AI workflow can take real hours out of the work.",
+      "visual_query": "colleagues gathering around laptop",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Think of an AI teammate as support for research or project coordination. Sharing it lets colleagues work from a common AI workflow, rather than keeping the process isolated with one user. The research provided doesn’t confirm specific features, pricing, or a launch date, so don’t assume more than that shared-collaboration change.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters because team handoffs can eat time. If people repeat the same research or chase project updates in separate workflows, a shared teammate may give them a place to coordinate. But the value is not the label “AI teammate.” It’s whether the team actually completes useful work faster.",
+      "visual_query": "busy office team walking together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Start with one recurring task, not a wholesale workflow rebuild. Pick a research brief or a project-coordination task your team already handles. Try sharing the AI workflow with the colleagues involved, then compare the time and effort against your normal process. That gives you evidence instead of AI hype.",
+      "visual_query": "freelancer researching on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Keep the test simple: note how long the task takes today, who needs to contribute, and where handoffs slow things down. Then see whether a shared AI teammate helps. The research doesn’t name a tool plan or a guaranteed result, so verify current availability and costs before building your process around it.",
+      "visual_query": "closeup hands writing project notes",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "If the workflow saves time without making the work harder to check, you have a potential service advantage. A freelancer could use the saved capacity to handle more research or project work; a small team could spend less effort coordinating. Measure the result first, and only promise clients what you can reliably deliver.",
+      "visual_query": "small team reviewing laptop together",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the practical play: run a small shared-workflow test, track the hours, and decide whether the improvement is worth repeating. If it is, use that efficiency to serve clients better—not to sell an unproven AI shortcut. Perplexity’s collaboration update is a prompt to test, not a guaranteed business model.",
+      "visual_query": "consultant presenting project on screen",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "And there’s a bigger question behind these AI teammates: what happens when AI moves beyond software and into a device people use every day? The research says Nothing is planning its first AI-native device for December. It does not confirm what the device can do, so the details are still the story to watch.",
+      "visual_query": "person using smartphone while walking",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For now, creators and app builders should track that December launch for confirmed capabilities, then judge whether it opens a real platform for content or services. Don’t build on speculation. First find out what the device actually supports—and that’s our next story.",
+      "visual_query": "crowd watching technology product launch",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 4: Nothing Says Its First AI-Native Device Is Coming in December\nStory hook to open with: Nothing is preparing an AI-native device, but the key question is what it can do beyond a phone.\nMoney angle to land at the end: Creators and app builders can track the launch for confirmed capabilities and evaluate whether it creates a new platform for services or content.|9": [
+    {
+      "narration": "Nothing is preparing an AI-native device, but the key question is what it can do beyond a phone. The company says the device is coming in December. That is the confirmed headline; what it will actually do, and how it will differ from a smartphone, remains to be seen.",
+      "visual_query": "person using smartphone closeup",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "For now, the announcement gives us a date, not a product spec sheet. There are no confirmed capabilities in the research here, so claims about a new interface, special AI features, or what apps it might run would be guesswork. The useful question is what Nothing reveals next.",
+      "visual_query": "engineers walking through device lab",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The phrase “AI-native” can mean a device designed around AI rather than adding an assistant to an existing phone. But that is a general possibility, not a confirmed description of this product. Until Nothing shares more, treat the label as a promise to investigate—not a feature list.",
+      "visual_query": "hands examining small electronic device",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters if you build software or make content. A genuinely new way to interact with a device could create room for new services, but a name alone does not prove there is a new platform. First, creators need to see what the device can do and who can build for it.",
+      "visual_query": "developer typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Nothing’s stated timing gives you a practical checkpoint: December. Before then, don’t spend money or promise clients access to features that have not been confirmed. Make a short list of useful jobs an AI device might handle, then compare that list against the real product details when they arrive.",
+      "visual_query": "calendar pages turning closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For app builders, the opportunity is conditional. If Nothing confirms developer access or a distinct way for apps to reach users, test one focused idea rather than building a whole business around a teaser. If those capabilities are absent, you have avoided investing in a platform that is not there.",
+      "visual_query": "developer sketching app interface",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Creators can take the same low-risk approach. Track the confirmed capabilities, then ask whether the device enables a useful format for content or a service people would actually pay for. No confirmed feature means no sound basis yet for forecasting demand, pricing, or an audience.",
+      "visual_query": "creator filming product closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So the move today is simple: keep your product ideas ready, but wait for specifics before you commit budget. When details are confirmed, evaluate what users can do, what builders can access, and whether that saves time or unlocks a service worth charging for.",
+      "visual_query": "team reviewing device together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Nothing says its first AI-native device is coming in December; the rest still needs to be demonstrated. Creators and app builders, track the confirmed capabilities and judge whether they create a real platform for services or content. That’s the opportunity—and the sensible way to wrap today’s AI news.",
+      "visual_query": "city street people using devices",
+      "mood": "bold",
+      "is_key_scene": true
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Meta’s Muse Ember 1.1 Cuts Prices While Raising Agent Scores; story 2: Google’s Gemini Agent Is Coming to Workspace; story 3: Perplexity Brings Multiplayer Collaboration to AI Teammates; story 4: Nothing Says Its First AI-Native Device Is Coming in December|2": [
+    {
+      "narration": "Meta’s Muse Ember 1.1 pairs lower prices with higher agent scores, so builders have a cheaper reason to test automation. Google is bringing Gemini agents to Workspace, putting repetitive business tasks in the delegation zone. Perplexity is adding multiplayer collaboration to AI teammates, giving teams a shared way to work with AI. And Nothing says its first AI-native device is coming in December—watch for confirmed features before betting on the platform.",
+      "visual_query": "hands typing laptop closeup"
+    },
+    {
+      "narration": "Those are four ways AI is moving into products, teams, and devices—but the payoff depends on what actually saves time or money. Subscribe for the next AI digest, arriving every 12 hours. Which would you test first: cheaper agents, Workspace automation, shared AI teammates, or Nothing’s new device?",
+      "visual_query": "city traffic timelapse night"
+    }
+  ]
+}

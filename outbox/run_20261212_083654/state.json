@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Meta’s Cheaper Agents, Google’s Workspace Assistant, and the New AI Opportunity",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Meta’s Muse Ember 1.1 Cuts Prices While Raising Agent Scores",
+        "hook": "Meta says its latest AI model costs less to use while scoring better on agent tasks.",
+        "angle": "Meta AI Research released Muse Ember 1.1 on December 8, with lower token prices and higher agent scores, according to the report. That combination could make capable AI agents more affordable for developers building products and workflows.",
+        "money_angle": "Builders can investigate whether the lower pricing makes it viable to prototype agent features or automate repetitive tasks in their own products.",
+        "visual_world": "Meta AI Research branding, model benchmark charts, token-cost comparisons, and a developer testing an AI agent.",
+        "search_queries": [
+          "Meta Muse Ember 1.1 news December 8 2026 lower token prices agent scores",
+          "Meta Muse Ember 1.1 model details pricing benchmarks"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini Agent Is Coming to Workspace",
+        "hook": "Google’s Workspace agent can route routine subtasks automatically—and it can work with Anthropic models.",
+        "angle": "VentureBeat reports that Google launched a Gemini agent for Workspace, with dynamic routing that sends routine, high-volume subtasks to suitable models. The reported Anthropic support points to a more flexible approach to AI assistance inside workplace software.",
+        "money_angle": "Small businesses can look for repetitive Workspace tasks to delegate, then measure whether an agent reduces the time or cost of handling them.",
+        "visual_world": "A Workspace inbox and documents, an agent assigning subtasks, and a routing diagram connecting models to office workflows.",
+        "search_queries": [
+          "Google Gemini Agent for Workspace news Anthropic dynamic routing",
+          "Google Gemini agent Workspace launch details model routing"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Perplexity Brings Multiplayer Collaboration to AI Teammates",
+        "hook": "Perplexity’s AI teammates can now be shared with colleagues instead of staying in one person’s workflow.",
+        "angle": "Perplexity launched multiplayer Teammates on December 9, enabling colleagues to collaborate with multiple AI teammates, according to Unite.AI. Shared access could make AI-assisted research and task work easier to coordinate across a team.",
+        "money_angle": "Freelancers and small teams can test shared AI workflows for research or project coordination and offer the resulting service more efficiently if it saves time.",
+        "visual_world": "A collaborative workspace with several teammates, human users sharing tasks, and AI agents contributing to a joint project.",
+        "search_queries": [
+          "Perplexity multiplayer Teammates news December 9 2026",
+          "Perplexity Teammates multiplayer collaboration details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Nothing Says Its First AI-Native Device Is Coming in December",
+        "hook": "Nothing is preparing an AI-native device, but the key question is what it can do beyond a phone.",
+        "angle": "Nothing CEO Carl Pei confirmed a December launch for the company’s first AI-native device, TechRepublic reports. The available item offers no confirmed feature list, so the launch is a watch point rather than proof of a new device category.",
+        "money_angle": "Creators and app builders can track the launch for confirmed capabilities and evaluate whether it creates a new platform for services or content.",
+        "visual_world": "Nothing’s distinctive hardware design language, a device reveal stage, close-ups of the product, and an interface mockup clearly labeled as illustrative.",
+        "search_queries": [
+          "Nothing first AI-native device news December 2026 Carl Pei",
+          "Nothing AI device launch details design features availability December"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "nNLgjfNL2gc",
+    "url": "https://youtube.com/watch?v=nNLgjfNL2gc",
+    "privacy": "public"
+  }
+}
