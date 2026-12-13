@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: A New Safety Alliance, a Health AI Study, and the Money Behind the Boom",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI, Google, and Anthropic Reportedly Plan an AI Safety Standards Body",
+        "hook": "AI’s biggest rivals may be preparing to agree on how powerful models should be tested.",
+        "angle": "Google, OpenAI, and Anthropic reportedly plan to establish an AI safety standards body, while separate reports describe their researchers identifying cryptography weaknesses. Together, these developments put model testing, security, and public trust in focus—but the available reports leave key details unconfirmed.",
+        "money_angle": "Businesses building AI products can start documenting model evaluations and security controls now, helping them prepare for tougher buyer scrutiny.",
+        "visual_world": "AI lab logos, researchers at testing stations, cryptographic code, and a standards document being drafted.",
+        "search_queries": [
+          "Google OpenAI Anthropic AI safety standards body news",
+          "OpenAI Anthropic cryptography risk news"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Apple Launches a Study on How People Use AI for Health",
+        "hook": "Apple is studying how people actually turn to AI when health questions come up.",
+        "angle": "Apple has launched an app-based study to understand how people use AI for health, as OpenAI and Anthropic have also pursued health-focused chatbot features. The study highlights a growing contest over health information, where user behavior and trust matter as much as the technology.",
+        "money_angle": "Health creators and service providers can use this shift to build clear, carefully sourced educational content, without presenting AI output as medical advice.",
+        "visual_world": "A phone displaying a health-study app, people asking questions on devices, and a visual comparison of health chatbot interfaces.",
+        "search_queries": [
+          "Apple AI health study app news",
+          "Apple study how people use AI for health details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Inherent Says Its Small AI Teammate Outperformed Larger Rivals",
+        "hook": "A young AI lab says its compact agent beat much larger models from OpenAI and Anthropic.",
+        "angle": "Inherent, a London startup founded by DeepMind alumni, says its AI agent outperformed larger models from Anthropic and OpenAI while using a fraction of the size. The claim could point to a route toward cheaper, more efficient AI agents, but it is a company claim that needs independent verification.",
+        "money_angle": "Builders can watch for independently verified benchmarks and test smaller agents on narrow business workflows, where lower operating costs could matter.",
+        "visual_world": "A London AI startup office, an agent interface completing tasks, and benchmark charts comparing model sizes and results.",
+        "search_queries": [
+          "Inherent AI teammate DeepMind alumni news",
+          "Inherent AI agent benchmark Anthropic OpenAI details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Trade Turmoil Puts Chip Stocks Under Pressure",
+        "hook": "A sharp market selloff is testing investors’ confidence in the AI trade.",
+        "angle": "A December 10 market report said the Dow fell 1,600 points as the S&P 500 and Nasdaq plunged, with AI trade concerns among the factors investors were digesting. Separate coverage points to Broadcom’s AI chip business and Nvidia’s stock outlook, underscoring how enthusiasm for AI infrastructure is also an investment risk.",
+        "money_angle": "Creators and builders can use the volatility as a reminder to avoid treating AI-stock headlines as guaranteed returns and to compare company claims with actual business results.",
+        "visual_world": "Red market charts, semiconductor wafers, data-center racks, and Broadcom and Nvidia stock tickers.",
+        "search_queries": [
+          "December 10 2026 AI trade Dow drops 1600 points news",
+          "Broadcom AI chip business Nvidia stock outlook news"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "UCjt5obfYJM",
+    "url": "https://youtube.com/watch?v=UCjt5obfYJM",
+    "privacy": "public"
+  }
+}
