@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Comeback, Meta’s Cheaper Model, and the New Agent Security Race",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s New Gemini Models Are Winning Back Business",
+        "hook": "Google may be turning its AI comeback into a serious challenge to OpenAI and Anthropic.",
+        "angle": "The Information reports that businesses are beginning to embrace Google’s new crop of Gemini models, strengthening the company’s position against leading AI rivals. The item does not identify specific adopters or model capabilities, so the key story is the reported shift in business interest rather than a confirmed change in market share.",
+        "money_angle": "Builders can evaluate Gemini alongside competing models for their workflows and choose the best fit on capability, price, and availability.",
+        "visual_world": "Gemini model interfaces, Google AI branding, enterprise dashboards, and a visual comparison of major AI providers.",
+        "search_queries": [
+          "Google new Gemini models business adoption news The Information",
+          "Google Gemini business model details news"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Meta Releases Muse Ember 1.1 With Lower Prices",
+        "hook": "Meta says its latest Muse Ember model costs less while scoring better on agent evaluations.",
+        "angle": "Meta AI Research released Muse Ember 1.1 on December 8, with the source describing lower token prices and higher agent scores. That combination could matter to developers building agent-based products, though the supplied item does not provide exact prices, benchmarks, or model access details.",
+        "money_angle": "Developers can test the model on agent tasks and compare its real costs and results before choosing a model for a paid product.",
+        "visual_world": "Model cards, agent task demonstrations, benchmark charts, and a token-cost comparison screen.",
+        "search_queries": [
+          "Meta Muse Ember 1.1 news lower prices agent scores",
+          "Meta AI Research Muse Ember 1.1 details news"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Zscaler and Legion Bring Agentic Security Tools to Market",
+        "hook": "As companies deploy AI agents, security vendors are racing to monitor them—and shut down threats.",
+        "angle": "Zscaler introduced tools to investigate enterprise AI agents, reconstruct incidents, and stop malicious activity. Separately, Legion Security announced general availability of its Agentic Security Workforce, showing that protecting agent deployments is becoming a product category of its own.",
+        "money_angle": "IT and security teams can assess whether these tools address a real gap in their agent deployments, while builders can explore services helping companies govern and secure agents.",
+        "visual_world": "Enterprise security dashboards, agent activity timelines, incident investigations, and controls that block suspicious actions.",
+        "search_queries": [
+          "Zscaler investigate control enterprise AI agents news details",
+          "Legion Security Agentic Security Workforce general availability news"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Microsoft Teams Adds AI Meeting Recaps Without Saved Transcripts",
+        "hook": "Teams says it can deliver AI meeting recaps even when transcripts aren’t saved.",
+        "angle": "A December 2026 Teams update adds AI meeting recaps without saved transcripts, along with voice agents, message reminders, deepfake detection, and security improvements. The mix brings AI assistance and security features into a workplace tool many organizations already use, although the supplied item does not specify rollout or availability details.",
+        "money_angle": "Teams users can look for ways to reduce meeting follow-up work, while consultants can help organizations evaluate the new AI and security features in their workflows.",
+        "visual_world": "Teams meeting screens, recap panels, voice-agent interactions, message reminders, and a deepfake-detection interface.",
+        "search_queries": [
+          "Microsoft Teams December 2026 update AI meeting recaps news",
+          "Microsoft Teams voice agents deepfake detection update details news"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "Fmi7TVnj9Gk",
+    "url": "https://youtube.com/watch?v=Fmi7TVnj9Gk",
+    "privacy": "public"
+  }
+}
