@@ -1,0 +1,156 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Gemini Agent, MedGemma 2, and the AI Money Moves to Watch",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s Workspace Gemini Agent Can Delegate Work—and Route Tasks to Anthropic",
+        "hook": "Google’s new Workspace agent can hand routine tasks to other models, including Anthropic’s.",
+        "angle": "Google launched a Gemini agent for Workspace with dynamic routing that sends routine, high-volume subtasks to other models. It points to a future where workplace AI is less about one chatbot and more about agents coordinating work across systems.",
+        "money_angle": "Businesses can test it on repetitive Workspace tasks and measure whether delegation saves staff time before expanding deployment.",
+        "visual_world": "Workspace screens, an agent assigning tasks across a flowchart, and model-routing interfaces.",
+        "search_queries": [
+          "Google Gemini Agent for Workspace Anthropic news",
+          "Google Workspace Gemini agent dynamic routing details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Releases MedGemma 2 for Medical AI",
+        "hook": "Google’s latest medical AI model puts healthcare-focused AI back in the spotlight.",
+        "angle": "A supplied news roundup reports that Google released MedGemma 2, a model aimed at medical AI. The source provides few technical details, so the key verification questions are what capabilities it supports and how developers can access it.",
+        "money_angle": "Healthcare software builders can investigate whether the model fits a compliant clinical workflow, while verifying its intended use and access terms first.",
+        "visual_world": "Medical imaging, a clinician reviewing AI-assisted analysis, and model documentation on a developer screen.",
+        "search_queries": [
+          "Google MedGemma 2 news",
+          "Google MedGemma 2 model details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "HP Launches Wolf for AI to Control Rogue Agents",
+        "hook": "As AI agents spread inside companies, HP is selling tools to keep them visible and under control.",
+        "angle": "HP expanded its Wolf Security portfolio with HP Wolf for AI, positioning it as a way for businesses to gain visibility and control over AI agents. That makes agent security a growing enterprise need as organizations try to prevent unmanaged tools from creating risk.",
+        "money_angle": "IT consultants and security teams can offer AI-agent inventories and governance reviews as companies adopt more workplace automation.",
+        "visual_world": "Security dashboards, a network map of workplace agents, and an IT team monitoring AI activity.",
+        "search_queries": [
+          "HP Wolf for AI launch news",
+          "HP Wolf for AI details rogue agents"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope",
+        "hook": "Investors are asking whether the huge AI infrastructure bills can produce returns fast enough.",
+        "angle": "A supplied market report says the AI sell-off is drawing scrutiny to hyperscalers’ heavy infrastructure spending, highlighting Meta’s lack of cloud customers as a point of comparison. The underlying business question is whether AI investment will pay off through cloud sales, products, or other revenue streams.",
+        "money_angle": "Creators and builders can use the scrutiny to focus on AI products with clear customer demand and measurable costs rather than betting on hype alone.",
+        "visual_world": "Hyperscale data centers, GPU racks, cloud-business graphics, and a market chart comparing investment with revenue.",
+        "search_queries": [
+          "Meta AI infrastructure spending sell-off news",
+          "hyperscaler AI spending cloud customers details"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s Gemini Agent Can Delegate Work—and Route Tasks to Other AI Models",
+        "angle": "Google is pushing Gemini beyond a single chatbot: its enterprise agent can handle multi-step work across workplace apps, and Google is allowing it to tap outside models, including Anthropic’s. That hints at a future where businesses assign work to agents that choose the right model for each task.",
+        "money_angle": "Businesses can pilot the agent on repetitive Workspace tasks, then compare time saved and costs before expanding. Builders may also find opportunities creating integrations and workflows for teams using several AI models.",
+        "evidence": "Search results report Google’s enterprise agent can tap OpenAI and Anthropic models, and describe it as handling tasks across workplace apps.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/google-s-new-gemini-minis-ai-agents-get-their-own-work-email-addresses-and-live-inside-workspace-apps/ar-AA2jd59u?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/technology/artificial-intelligence/google-takes-on-muse-and-dots-with-gemini-minis-little-ai-coworkers-for-your-team/ar-AA2jr81R?ocid=BingNewsVerp"
+          },
+          {
+            "host": "theverge.com",
+            "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Releases MedGemma 2 for Medical AI—But Check the Details Before Building",
+        "angle": "Google has released MedGemma 2, a model aimed at medical AI. Search results describe clinical tool use and edge-device support, but the supplied coverage offers limited detail; developers should verify the model’s capabilities, intended use, and access terms directly before relying on it.",
+        "money_angle": "Healthcare software teams can investigate whether it fits a specific compliant workflow, but should validate performance and requirements before turning it into a product or clinical tool.",
+        "evidence": "Search results identify a December 2026 release and report clinical tool-use capabilities and edge-device support.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/google-releases-medgemma-2-ai-model-with-medical-tool-calling-for-healthcare-developers/ar-AA2iPNBV?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/google-releases-medgemma-2-medical-ai-for-phones-publishing-no-accuracy-scores-for-offline-build/ar-AA2iPUUl?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/google-releases-medgemma-2-to-run-medical-ai-on-local-hardware/ar-AA2iOggf?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "HP’s AI-Agent Security Push Signals a New Enterprise Need",
+        "angle": "HP has expanded its Wolf Security portfolio with HP Wolf for AI, positioning the product around visibility and control over workplace AI agents. As companies adopt more automation, keeping track of agents and limiting unmanaged risk could become part of standard IT security.",
+        "money_angle": "IT consultants and security teams can offer agent inventories and governance reviews to businesses adopting workplace automation.",
+        "evidence": "The supplied story reports HP launched HP Wolf for AI to give businesses visibility and control over AI agents.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/technology/ai/articles/hp-launches-hp-wolf-ai-184500741.html"
+          },
+          {
+            "host": "helpnetsecurity.com",
+            "url": "https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-in/news/other/hp-launches-wolf-for-ai-to-trap-rogue-ai-agents-and-stop-employees-shadow-ai/ar-AA2jhUc3?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope",
+        "angle": "A supplied market report says the AI sell-off is drawing scrutiny to hyperscalers’ infrastructure spending, with Meta’s limited cloud customer base raised as a comparison. The key business question is how AI investment will produce revenue—through cloud services, products, or other channels.",
+        "money_angle": "For creators and builders, the practical takeaway is to prioritize AI products with identifiable customers and measurable costs instead of relying on hype alone.",
+        "evidence": "The supplied story reports that market scrutiny is focusing on hyperscaler spending and whether AI investments can generate returns.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/money/top-stocks/not-micron-not-broadcom-this-artificial-intelligence-ai-stock-will-skyrocket-in-december-after-the-latest-sell-off/ar-AA2hHfpf?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/ai-stocks-just-suffered-a-brutal-sell-off-these-4-etfs-could-be-big-winners-by-2030/ar-AA2iv49V?ocid=BingNewsVerp"
+          },
+          {
+            "host": "247wallst.com",
+            "url": "https://247wallst.com/investing/2026/11/06/jim-cramer-says-the-ai-sell-off-is-not-like-2000-heres-his-case/"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}

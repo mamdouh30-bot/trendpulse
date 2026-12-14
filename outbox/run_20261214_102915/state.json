@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Google’s Gemini Agent, MedGemma 2, and the AI Money Moves to Watch",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google’s Workspace Gemini Agent Can Delegate Work—and Route Tasks to Anthropic",
+        "hook": "Google’s new Workspace agent can hand routine tasks to other models, including Anthropic’s.",
+        "angle": "Google launched a Gemini agent for Workspace with dynamic routing that sends routine, high-volume subtasks to other models. It points to a future where workplace AI is less about one chatbot and more about agents coordinating work across systems.",
+        "money_angle": "Businesses can test it on repetitive Workspace tasks and measure whether delegation saves staff time before expanding deployment.",
+        "visual_world": "Workspace screens, an agent assigning tasks across a flowchart, and model-routing interfaces.",
+        "search_queries": [
+          "Google Gemini Agent for Workspace Anthropic news",
+          "Google Workspace Gemini agent dynamic routing details"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Releases MedGemma 2 for Medical AI",
+        "hook": "Google’s latest medical AI model puts healthcare-focused AI back in the spotlight.",
+        "angle": "A supplied news roundup reports that Google released MedGemma 2, a model aimed at medical AI. The source provides few technical details, so the key verification questions are what capabilities it supports and how developers can access it.",
+        "money_angle": "Healthcare software builders can investigate whether the model fits a compliant clinical workflow, while verifying its intended use and access terms first.",
+        "visual_world": "Medical imaging, a clinician reviewing AI-assisted analysis, and model documentation on a developer screen.",
+        "search_queries": [
+          "Google MedGemma 2 news",
+          "Google MedGemma 2 model details"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "HP Launches Wolf for AI to Control Rogue Agents",
+        "hook": "As AI agents spread inside companies, HP is selling tools to keep them visible and under control.",
+        "angle": "HP expanded its Wolf Security portfolio with HP Wolf for AI, positioning it as a way for businesses to gain visibility and control over AI agents. That makes agent security a growing enterprise need as organizations try to prevent unmanaged tools from creating risk.",
+        "money_angle": "IT consultants and security teams can offer AI-agent inventories and governance reviews as companies adopt more workplace automation.",
+        "visual_world": "Security dashboards, a network map of workplace agents, and an IT team monitoring AI activity.",
+        "search_queries": [
+          "HP Wolf for AI launch news",
+          "HP Wolf for AI details rogue agents"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope",
+        "hook": "Investors are asking whether the huge AI infrastructure bills can produce returns fast enough.",
+        "angle": "A supplied market report says the AI sell-off is drawing scrutiny to hyperscalers’ heavy infrastructure spending, highlighting Meta’s lack of cloud customers as a point of comparison. The underlying business question is whether AI investment will pay off through cloud sales, products, or other revenue streams.",
+        "money_angle": "Creators and builders can use the scrutiny to focus on AI products with clear customer demand and measurable costs rather than betting on hype alone.",
+        "visual_world": "Hyperscale data centers, GPU racks, cloud-business graphics, and a market chart comparing investment with revenue.",
+        "search_queries": [
+          "Meta AI infrastructure spending sell-off news",
+          "hyperscaler AI spending cloud customers details"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "P219EFVJ1ko",
+    "url": "https://youtube.com/watch?v=P219EFVJ1ko",
+    "privacy": "public"
+  }
+}

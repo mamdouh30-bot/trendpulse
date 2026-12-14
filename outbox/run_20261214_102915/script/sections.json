@@ -1,0 +1,260 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "Four AI stories are competing for your attention today. I’m cutting through the noise to find the moves that matter: new workplace agents, medical AI, security—and what the market’s telling builders.",
+      "visual_query": "trading screens with live charts moving",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The biggest shift could be happening inside your everyday office tools. Google’s Gemini Agent can delegate work—and route tasks to other AI models. That raises a practical question: who controls the workflow when the agent hands work off?",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "For businesses, the promise is less repetitive work. But adopting agents also creates a new security and governance problem—and a chance for consultants to help. We’ll look at where the opportunity is, and what to measure before you spend.",
+      "visual_query": "IT team walking through office",
+      "mood": "practical",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 1: Google’s Gemini Agent Can Delegate Work—and Route Tasks to Other AI Models\nStory hook to open with: Google’s Gemini Agent Can Delegate Work—and Route Tasks to Other AI Models\nMoney angle to land at the end: Businesses can pilot the agent on repetitive Workspace tasks, then compare time saved and costs before expanding. Builders may also find opportunities creating integrations and workflows for teams using several AI models.|9": [
+    {
+      "narration": "Google’s Gemini Agent can delegate work—and route tasks to other AI models. That’s the big idea: instead of making you manage every step, an AI agent can take on a task and pass work along. For businesses, that raises a practical question: which repetitive jobs could it actually take off your plate?",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The research available for this story doesn’t specify which models Gemini Agent can route to, or exactly how that routing works. So don’t treat this as proof that every app or model plugs in automatically. Think of it as a potential way to coordinate AI work—and verify the capabilities before you build around them.",
+      "visual_query": "engineers walking through modern office",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The clearest place to start is Google Workspace, where businesses already handle recurring administrative work. Picture a team testing an agent on a repetitive task, then checking whether the work was completed accurately and how much human time it saved. The goal isn’t automation for its own sake; it’s a measurable improvement.",
+      "visual_query": "office workers collaborating around laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "There’s an important limit here: the research doesn’t name specific Workspace apps, supported tasks, pricing, or availability dates. Don’t assume the agent can safely take action in every workflow. Before relying on it, confirm what it can access, what needs human approval, and what happens when it gets a task wrong.",
+      "visual_query": "closeup hands reviewing laptop screen",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That caution matters because handing work to an agent changes more than the interface. A business needs to know what information the agent can use, which steps it can perform, and where a person should review the result. Start with low-risk, repeatable work rather than handing over decisions that could hurt a customer or the business.",
+      "visual_query": "business team reviewing documents together",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For builders, the bigger opportunity may be making different AI tools work together. Teams using several models can need integrations and workflows that route the right task to the right system. But the research doesn’t confirm specific integrations, so validate what’s supported before promising a client a seamless setup.",
+      "visual_query": "developer working on code laptop",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s the move you can make today: pick one repetitive Workspace task and record how long it takes now. If you can access Gemini Agent, pilot it on that task, review every result, and compare time saved against the cost. If you can’t access it yet, document the workflow and its baseline first.",
+      "visual_query": "worker timing task beside laptop",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Only expand the pilot if the numbers hold up: the task gets done reliably, people spend less time on it, and the costs make sense. Builders can use that same evidence to shape an integration or workflow offer for teams working across AI models. The sell is a result you can measure—not the word agent.",
+      "visual_query": "small business team analyzing charts",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That’s the practical test for Gemini Agent: measurable time saved, acceptable costs, and a human in the loop where it matters. Next, we’re moving from office automation to healthcare, where Google’s MedGemma 2 brings a different promise—and a much higher bar for checking the details.",
+      "visual_query": "medical staff walking through hospital",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Google Releases MedGemma 2 for Medical AI—But Check the Details Before Building\nStory hook to open with: Google Releases MedGemma 2 for Medical AI—But Check the Details Before Building\nMoney angle to land at the end: Healthcare software teams can investigate whether it fits a specific compliant workflow, but should validate performance and requirements before turning it into a product or clinical tool.|9": [
+    {
+      "narration": "Google Releases MedGemma 2 for Medical AI—but check the details before building. That’s the right headline, because a medical AI model is not automatically a safe or compliant clinical product. The research available here does not verify its capabilities, release details, or performance numbers, so don’t treat those as settled.",
+      "visual_query": "medical researchers walking through laboratory",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "First, what is MedGemma 2? It’s presented as Google’s medical AI release, aimed at healthcare applications. But the facts provided don’t spell out its supported tasks, technical specifications, or evaluation results. That means the smart move is to verify the official documentation before you choose a workflow or start writing product claims.",
+      "visual_query": "doctor reviewing scans on computer",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters in healthcare. A model that looks promising in a demo may still need careful testing on the exact data and task you plan to use. And when the workflow touches clinical decisions, privacy, safety, and regulatory requirements are part of the product—not cleanup you do after launch.",
+      "visual_query": "medical team discussing patient charts",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "So don’t start with, “How do we put this into a product?” Start with one narrow problem: a compliant workflow where the team can define what success means and check the output. The research doesn’t confirm MedGemma 2’s performance for any particular use, so validation has to come before promises.",
+      "visual_query": "hands typing medical software laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a healthcare software team, that means reviewing the model’s official requirements and testing it against representative examples for your specific workflow. Measure errors, check how staff handle failures, and establish human review where needed. Don’t assume a general medical model is ready to act as a clinical tool.",
+      "visual_query": "clinician checking digital patient records",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The business opportunity is real, but it’s in solving a validated problem—not putting a medical label on a model. If your team can show a workflow is useful, compliant, and reliably monitored, you have a credible product direction. If you can’t demonstrate that yet, keep it in evaluation.",
+      "visual_query": "healthcare software team meeting",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s the practical move today: pick one healthcare workflow, write down its compliance and performance requirements, then investigate whether MedGemma 2 fits. Verify the details directly before building around it. The official information is the place to start; don’t substitute assumptions for documentation.",
+      "visual_query": "hands reviewing medical research papers",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then run a controlled test before any real-world deployment. Compare the model’s results with the current process, record where it fails, and confirm the right people review its output. The research gives no verified benchmark or clinical approval claim, so your decision should depend on evidence for your use case.",
+      "visual_query": "researcher examining medical images",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Bottom line: healthcare teams can investigate MedGemma 2 for a specific compliant workflow, but validate performance and requirements before turning it into a product or clinical tool. That’s how you protect patients and build something buyers can trust. Next, we’re looking at why AI-agent security is becoming a business opportunity.",
+      "visual_query": "hospital corridor staff walking",
+      "mood": "bold",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 3: HP’s AI-Agent Security Push Signals a New Enterprise Need\nStory hook to open with: HP’s AI-Agent Security Push Signals a New Enterprise Need\nMoney angle to land at the end: IT consultants and security teams can offer agent inventories and governance reviews to businesses adopting workplace automation.|9": [
+    {
+      "narration": "HP’s AI-Agent Security Push Signals a New Enterprise Need: as businesses adopt workplace automation, they need to know which AI agents are operating and how those agents are governed. That creates a security problem companies can’t afford to leave invisible. The opportunity is to help them get a handle on it.",
+      "visual_query": "office workers moving through workspace",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Here’s the basic shift: AI agents can take on tasks inside a workplace, so businesses may soon have more automated activity to oversee. HP’s push puts security around those agents in focus. The research available here doesn’t provide product specifications, dates, or performance figures, so don’t mistake the headline for a detailed security checklist.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That distinction matters. A company can’t govern what it hasn’t identified, and workplace automation can involve tools spread across different teams. Before anyone promises a silver-bullet security product, the first practical question is simpler: which agents are already being used, what work are they doing, and who is responsible for them?",
+      "visual_query": "employees working across open office",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For IT leaders, this is a chance to get ahead of the rollout rather than wait for confusion. Start by asking teams where they use AI automation and what business tasks those tools touch. Keep the review grounded in actual use; the verified information here doesn’t establish specific HP features or technical controls.",
+      "visual_query": "IT professional reviewing laptop screen",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Then turn that first pass into an agent inventory: list the tools teams report, the workflows they support, and the people accountable for each one. Flag gaps for follow-up instead of claiming an informal list proves a system is secure. That gives a business a concrete starting point for governance, without pretending the details are already settled.",
+      "visual_query": "team reviewing documents around table",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money move is a focused governance review. IT consultants and security teams can offer businesses an agent inventory and a review of how workplace automation is governed. Scope the work around discovery, ownership, and follow-up questions. It’s a practical service opportunity built around a real enterprise need—not a promise of protection the facts don’t support.",
+      "visual_query": "consultant discussing laptop with client",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "If you’re offering that service, begin with a short discovery engagement. Ask a client’s teams what agents they use, what repetitive work they automate, and who oversees those workflows. Document what’s known, mark what remains unanswered, and propose next steps. That makes the review useful even when the business is still figuring out its tools.",
+      "visual_query": "consultant taking notes in meeting",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For a business adopting automation, the same approach reduces guesswork: get visibility first, then decide where governance needs attention. HP’s security push is a signal to take agent oversight seriously, but the research doesn’t name a specific tool to try or a particular control to deploy. Sell clarity, not invented product claims.",
+      "visual_query": "business team walking office corridor",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That’s the takeaway: agent adoption can create demand for inventories and governance reviews, and IT consultants can package that work now. Keep the offer specific, document the gaps, and don’t overstate what’s verified. Next, we’re turning to the market—and why investors are scrutinizing the cost behind AI’s infrastructure boom.",
+      "visual_query": "stock market screens showing live charts",
+      "mood": "bold",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope\nStory hook to open with: AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope\nMoney angle to land at the end: For creators and builders, the practical takeaway is to prioritize AI products with identifiable customers and measurable costs instead of relying on hype alone.|9": [
+    {
+      "narration": "AI sell-off puts Big Tech’s infrastructure spending under the microscope. The market is questioning whether enormous investment in AI infrastructure can deliver returns. That’s a sharper test than simply asking which company has the flashiest model. For anyone building with AI, the shift is from excitement to economics.",
+      "visual_query": "trading screens showing falling charts",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The research here doesn’t identify a specific sell-off date, market move, or spending figure, so I’m not going to invent one. The verified point is that investors are scrutinizing Big Tech’s infrastructure spending. In plain English, the question is whether the costly foundations behind AI can support businesses that actually pay.",
+      "visual_query": "data center server aisle blinking lights",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That infrastructure matters because AI products depend on real computing resources, not just clever demos. When spending gets questioned, the businesses using those systems have to show why the expense is worthwhile. A useful product needs more than impressive output: it needs customers who keep paying and costs the builder can track.",
+      "visual_query": "engineers walking through server room",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "This is a business-model test as much as a technology story. Can an AI tool solve a specific problem well enough that a customer will pay for it? And can the company deliver that result without costs outrunning revenue? Those are the questions that separate a working business from a compelling pitch.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For creators and builders, that changes what’s worth chasing. Don’t start with a vague promise that AI will transform everything. Start with a customer you can name, a task they already spend time or money on, and a result you can measure. Then test whether AI improves that result economically.",
+      "visual_query": "small business owner using laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Here’s a move you can make today: write down one identifiable customer, one repetitive problem, and one measurable outcome your AI product could improve. Track what the workflow costs before and after using AI. If you can’t show a clear customer benefit and a cost you understand, don’t scale it yet.",
+      "visual_query": "person comparing figures on laptop",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That discipline also protects you from building around hype alone. A promising demo isn’t proof of demand, and infrastructure spending by itself doesn’t prove a product is profitable. Look for evidence from the people who would buy your tool: do they need the solution, and does the value justify the expense?",
+      "visual_query": "startup team reviewing laptop together",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical takeaway is simple: prioritize AI products with identifiable customers and measurable costs. Build a small test, measure the result, and expand only when the numbers support it. That’s a better bet than spending months on a flashy idea without knowing who pays or what it costs to deliver.",
+      "visual_query": "entrepreneur working at desk closeup",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "So watch the infrastructure debate, but bring the focus back to your own business: real customer, real problem, real numbers. That’s the AI money move to take from this story—and it brings us to the wrap-up.",
+      "visual_query": "city skyline timelapse at dusk",
+      "mood": "practical",
+      "is_key_scene": false
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Google’s Gemini Agent Can Delegate Work—and Route Tasks to Other AI Models; story 2: Google Releases MedGemma 2 for Medical AI—But Check the Details Before Building; story 3: HP’s AI-Agent Security Push Signals a New Enterprise Need; story 4: AI Sell-Off Puts Big Tech’s Infrastructure Spending Under the Microscope|2": [
+    {
+      "narration": "Google’s Gemini Agent can delegate work across AI models, giving businesses a way to test automation on repetitive tasks. MedGemma 2 brings medical AI into focus, but healthcare teams need to verify performance and compliance before building around it. HP’s security push points to a growing need for agent inventories and governance reviews. And the AI sell-off puts Big Tech’s infrastructure spending under scrutiny: prioritize products with real customers and measurable costs.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Subscribe for the next AI news digest, arriving every 12 hours, to stay ahead of the moves that matter. Which opportunity would you investigate first: multi-model agents, medical AI, agent security, or lower-cost products with proven customers? Tell me in the comments.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ]
+}
