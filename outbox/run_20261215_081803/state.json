@@ -1,1 +1,71 @@
-{}
+{
+  "topic": {
+    "title": "AI News: 4 Stories Shaking the Industry Today",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI's $40 Trillion Debt Solution Sparks Viral Firestorm",
+        "hook": "Claim that OpenAI solved U.S. debt with Bitcoin sends markets into a frenzy",
+        "angle": "A viral post claimed OpenAI's top model erased $40 trillion U.S. debt using Bitcoin, but OpenAI issued a flat denial with zero evidence, fueling skepticism about AI hype vs reality. The incident highlights the wild gap between AI-generated rumors and market-moving claims.",
+        "money_angle": "Viewers should ignore AI debt claims but watch OpenAI's actual roadmap, as model releases still trigger sharp moves in AI-linked stocks and crypto markets.",
+        "visual_world": "AI research lab interfaces, Bitcoin price ticker, OpenAI headquarters press room, viral social media screenshot animations.",
+        "search_queries": [
+          "OpenAI denied $40 trillion debt Bitcoin claim",
+          "OpenAI model release market reaction December 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+        "hook": "Google launches ultra-low-cost Gemini Helium model at $1.50 per million tokens",
+        "angle": "Google unveiled Gemini Helium, a faster, more capable low-end AI model priced at just $1.50/$7.50 per million tokens, designed to run on edge devices. In a jaw-dropping demo, Helium powered a swarm of 25 parallel instances to playtest a live 3D WebGL2 game, signaling a new era of affordable, on-device intelligence.",
+        "money_angle": "Developers and indie game studios can now prototype AI-driven experiences for under $10 a month in API costs, lowering the barrier to entry for AI-powered products.",
+        "visual_world": "Google AI blog post graphic, Gemini Helium pricing dashboard, 3D game demo with swarming bots, low-end Android phone running AI models.",
+        "search_queries": [
+          "Google Gemini Helium launch price details",
+          "Gemini Helium 3D game demo playtest"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+        "hook": "Zscaler arms enterprises with AI agent security built on OpenAI and Nvidia",
+        "angle": "Zscaler launched AI agent security tools, including Agent Time Machine and enhanced AI Guard protections, leveraging OpenAI and Nvidia models to detect and stop malicious agent behavior. The move comes as AI agents become central to business operations and regulators crack down on rogue systems.",
+        "money_angle": "Enterprises rushing to adopt AI agents can now budget for built-in security, avoiding costly breaches; investors should watch Zscaler's integration partners Nvidia and OpenAI for growth.",
+        "visual_world": "Zscaler dashboard UI, AI agent threat visualization, OpenAI/Nvidia logos, corporate network security setup.",
+        "search_queries": [
+          "Zscaler AI agent security tools OpenAI Nvidia launch",
+          "Agent Time Machine features and pricing"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "State Attorneys General Sue to Halt Frontier AI Training",
+        "hook": "Four states sue to stop dangerous AI model training in federal court",
+        "angle": "Four state attorneys general filed a federal lawsuit in Rhode Island seeking to halt frontier AI model training, citing safety risks and lack of oversight. The lawsuit marks the first major legal challenge to the unregulated race toward super-intelligent systems, potentially forcing labs to pause or modify development.",
+        "money_angle": "AI investors should monitor regulatory risk; companies with strong safety frameworks may gain a competitive edge, while those pushing unchecked advancement face potential shutdowns.",
+        "visual_world": "Courtroom sketch, legal document filings, AI model training graphics, protest signs outside tech campuses.",
+        "search_queries": [
+          "Four state attorneys general lawsuit frontier AI training Rhode Island",
+          "AI model training lawsuit 2026 status"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "sNcTy4Vpi54",
+    "url": "https://youtube.com/watch?v=sNcTy4Vpi54",
+    "privacy": "public"
+  }
+}

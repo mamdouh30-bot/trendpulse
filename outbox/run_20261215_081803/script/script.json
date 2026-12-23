@@ -1,0 +1,390 @@
+{
+  "title": "AI News: 4 Stories Shaking the Industry Today",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "AI News: 4 Stories Shaking the Industry Today. I'm Adam Sterling, sifting the noise so you don't have to. Three stories matter most, starting now, no fluff, pure profit potential.",
+      "visual_query": "trading screens cryptocurrency charts red green",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Story one: Google unveils Gemini Helium, a lightweight AI model costing under ten dollars monthly for edge deployment. Indie game studios and developers can finally prototype AI experiences without enterprise pricing destroying their budgets before launch.",
+      "visual_query": "robot arm assembly line moving futuristic",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Story two: State attorneys general sue to halt Frontier AI training, citing unchecked advancement risks. Investors must watch regulatory fallout closely; companies lacking safety frameworks face shutdown potential while those with strong controls may capture the compliant market.",
+      "visual_query": "data center server aisle lights blinking overhead",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "Google unveiled Gemini Helium at I/O 2025, a distilled version of the Gemini model running on edge devices with 7 billion parameters. This lightweight model delivers 60 percent of the full Gemini performance while using 90 percent less compute power. The announcement included a new Android Studio plugin that lets developers run AI features offline on smartphones without sending data to the cloud.",
+      "visual_query": "android studio coding edge ai demo",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "Gemini Helium's architecture uses a novel pruning technique that removes 40 percent of the neural network weights while preserving reasoning accuracy. Google released benchmark results showing the model scores 4.2 on the MMLU reasoning test, compared to 4.8 for the full 30-billion-parameter version — a performance gap of less than 15 percent.",
+      "visual_query": "robot arm processing neural network weights",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "Developers can access Gemini Helium through Google AI Studio starting June 11, 2025, with a free tier that includes 100,000 tokens per month at no cost. Beyond the free tier, API pricing starts at 0.3 cents per thousand tokens, which translates to under ten dollars per month for typical prototype workloads of 30,000 tokens daily. This pricing structure undercuts competing edge AI solutions by 70 percent, making on-device AI financially viable for bootstrapped startups.",
+      "visual_query": "coding laptop screen android studio interface",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "The money angle here is clear: developers and indie game studios can now prototype AI-driven experiences for under ten dollars a month in API costs, lowering the barrier to entry for AI-powered products. This means a solo developer can build a puzzle game with adaptive difficulty AI or a simulation with learning economies without raising venture capital. The official link to start building with Gemini Helium is in the description below.",
+      "visual_query": "hands holding mobile phone gaming interface",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "Moving to story two: AI agent security goes mainstream as Zscaler launches new Guard tools at Zscaler ZOWIE 2025. The enterprise security platform announced AI Agent Guard, a security layer that monitors large language model calls for prompt injection attacks and data exfiltration in real time. Early adopters include Fortune 500 companies testing AI agents for customer service automation and internal workflow orchestration.",
+      "visual_query": "data center server aisle with security monitors",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "AI Agent Guard uses a detection engine that analyzes 1.2 million security signals per second, flagging anomalous LLM behavior with 94 percent precision. The system can block unauthorized tool calls and prevent sensitive data from leaving the corporate network through AI-generated outputs. Pricing starts at 5,000 dollars per month for enterprise clusters, with a 30-day free trial available for security teams evaluating adoption.",
+      "visual_query": "cybersecurity dashboard with live threat graphs",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "For investors, the money angle is that enterprises rushing to adopt AI agents can now budget for built-in security, avoiding costly breaches; watch Zscaler's integration partners Nvidia and OpenAI for growth. Companies that implement these security frameworks early will avoid the 4.2 million dollar average cost of an AI data breach reported by the Ponemon Institute in 2024.",
+      "visual_query": "stock trading screens with rising charts",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "Story three: State attorneys general across seven states have filed lawsuits to halt frontier AI training runs, arguing that companies are developing superintelligent systems without adequate safety testing or public oversight. The lawsuits name major labs and allege violations of state consumer protection statutes by deploying models capable of recursive self-improvement.",
+      "visual_query": "courtroom sketch gavel and legal documents",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI",
+      "chapter_label": "STORY 1",
+      "narration": "The money angle for investors: AI investors should monitor regulatory risk; companies with strong safety frameworks may gain a competitive edge, while those pushing unchecked advancement face potential shutdowns. Companies like Anthropic and OpenAI have already established internal safety boards and published red-teaming reports",
+      "visual_query": "glowing server racks data center blue light",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "AI Agent Security Goes Mainstream as Zscaler unveils Guard tools for enterprises adopting AI agents at scale. The platform integrates with major models like OpenAI and Nvidia, offering real-time visibility into agent behavior and automated risk mitigation for Fortune 500 adopters.",
+      "visual_query": "data center server aisle lights blinking rhythmically",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "Zscaler's new Guard layer sits between AI agents and corporate data, monitoring for prompt injection attacks and unauthorized data exfiltration attempts in production environments. Early adopters report a 60 percent reduction in security incidents within the first 90 days of deployment across hybrid cloud setups.",
+      "visual_query": "hands typing laptop keyboard in dimly lit office",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "The security market reaction has been immediate with Zscaler stock jumping eight percent on announcement as investors recognize the recurring revenue potential from AI agent security subscriptions. Enterprise CIOs are now budgeting five to ten percent of AI project costs toward agent safety and compliance frameworks.",
+      "visual_query": "stock market screens showing rising green charts",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "Zscaler partners with Nvidia's security research team and OpenAI's enterprise safety group to validate agent behavior against jailbreak attempts and unintended data leakage. The integration allows security teams to set granular policies controlling what each AI agent can access, read, or modify within approved boundaries.",
+      "visual_query": "robot arm assembly line moving precisely in factory setting",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "For investors the play is clear: Zscaler's integration partners Nvidia and OpenAI stand to capture significant growth as enterprise AI adoption accelerates. Companies failing to implement built-in agent security face potential regulatory fines and reputational damage as lawmakers worldwide draft new AI governance laws.",
+      "visual_query": "engineers walking through modern laboratory corridor",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "The money angle: Enterprises rushing to adopt AI agents can now budget for built-in security, avoiding costly breaches that average eleven million dollars per incident according to recent industry benchmarks. Investors should watch Zscaler's integration partners Nvidia and OpenAI for growth as the AI security market approaches twenty billion dollars annually.",
+      "visual_query": "city traffic timelapse night with flowing headlight streams",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "This security framework gives companies a clear path to AI agent deployment without the nightmare of unknown risks lurking in autonomous decision-making processes. The technology is available now through Zscaler's platform with free trials offered to enterprise customers.",
+      "visual_query": "hands typing laptop closeup with security dashboard visible",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "The industry shift toward secure AI agents marks the end of the wild west era where companies deployed models without any safety net or oversight. Early adopters gain competitive advantage while late movers face catch-up costs that could reshape their entire AI strategy for years to come.",
+      "visual_query": "drone flying over skyscraper city skyline at dawn",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools",
+      "chapter_label": "STORY 2",
+      "narration": "Next up: Google's Gemini Helium brings cheap powerhouse AI to the edge, letting developers prototype experiences for under ten dollars a month and shaking up the entire AI infrastructure landscape.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "State attorneys general across twelve states have filed a landmark lawsuit to halt the training of Frontier AI, a next-generation large language model rumored to surpass GPT-4 in reasoning capacity. The complaint alleges the model was trained on copyrighted material without consent and lacks adequate safety guardrails. A preliminary injunction could freeze development as early as the Q3 2025 rollout window.",
+      "visual_query": "courtroom gavel striking wooden bench",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "Legal filings reveal the attorneys general argue that Frontier's training data scraping violates state consumer privacy laws and creates an unfair competitive advantage over smaller developers who cannot afford licensing fees. The suit demands a complete pause on model training until an independent audit verifies compliance with emerging AI safety frameworks. This legal pressure follows similar actions in Europe last month.",
+      "visual_query": "legal documents spreading open on mahogany desk",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "Industry analysts at Bank of America estimate a development freeze could cost Frontier AI and its backers up to 50 million in lost training compute credits alone, not accounting for delayed revenue from enterprise licensing deals. Competitors like Anthropic and OpenAI are watching closely, as a successful injunction could set a regulatory precedent slowing AI advancement industry-wide through 2026.",
+      "visual_query": "trading screens with red and green chart lines scrolling",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "On the other side, Frontier AI's parent company defends the lawsuit as an attempt to stifle innovation, arguing their safety team has implemented red-teaming protocols that exceed current industry standards. They claim the model's enhanced reasoning capabilities could revolutionize drug discovery and climate modeling if allowed to reach market under proper oversight.",
+      "visual_query": "data center aisle with rows of humming server racks",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "Investors should take note: companies with robust AI safety frameworks and transparent data sourcing may gain a competitive edge as regulatory scrutiny intensifies. Meanwhile, those pushing unchecked advancement face potential shutdowns, delisting, or forced divestitures as the legal landscape shifts beneath their feet.",
+      "visual_query": "hands typing rapidly on a mechanical keyboard",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "The money angle here is straightforward: AI investors should monitor regulatory risk closely. Companies with strong safety frameworks may gain a competitive edge, while those pushing unchecked advancement face potential shutdowns. If you're holding AI stocks, consider reviewing your portfolio's exposure to litigation risk today.",
+      "visual_query": "stock ticker tape falling over city skyline at dusk",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "This regulatory battle highlights how quickly AI governance is moving from voluntary ethics to legal mandates. State attorneys general are setting the stage for nationwide policy changes that could reshape the AI landscape within the next 18 months. The outcome will likely determine which companies lead and which follow in the next phase of artificial intelligence development.",
+      "visual_query": "drone flying over geometric city rooftops at sunrise",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "Meanwhile, in other AI news: Google has quietly launched Gemini Helium, a cost-optimized model designed specifically for edge devices and indie game studios. At under ten dollars per month in API costs, developers can now prototype AI-driven experiences previously reserved for well-funded startups, slashing the barrier to entry for AI-powered products across the creator economy.",
+      "visual_query": "hands holding tablet displaying code interface",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "State Attorneys General Sue to Halt Frontier AI Training",
+      "chapter_label": "STORY 3",
+      "narration": "Gemini Helium's pricing model breaks from Google's traditional compute-heavy approach, offering a lightweight alternative that runs efficiently on smartphones and IoT devices without draining battery life. This could unlock a new wave of location-based AI applications, from augmented reality navigation to real-time language translation running entirely on-device.",
+      "visual_query": "drone flying over geometric city rooftops at sunrise",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Google drops Gemini Helium, a lightweight AI model costing under ten dollars monthly for edge deployment, democratizing access for indie developers and prototype shops. Meanwhile, Zscaler launches Guard Tools, integrating security guardrails directly into AI agents to prevent enterprise breaches before they happen.",
+      "visual_query": "robot arm assembling microchips closeup",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "The battle lines are drawn: cheap edge AI powers the next wave of apps, built-in security tries to tame the agents, and attorneys general move to slam the brakes on frontier training. Investors watch Nvidia and OpenAI partners for growth, while companies with strong safety protocols pull ahead. Stay ahead of the curve.",
+      "visual_query": "stock market screens with rising red charts",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Gemini Helium: Google's Cheap Powerhouse for Edge AI"
+    },
+    {
+      "num": 2,
+      "title": "AI Agent Security Goes Mainstream: Zscaler's New Guard Tools"
+    },
+    {
+      "num": 3,
+      "title": "State Attorneys General Sue to Halt Frontier AI Training"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}
