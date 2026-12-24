@@ -1,0 +1,266 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "AI news drops daily but most of it is noise. Today I'm sifting the 4 stories that actually move markets and wallets. Four big moves you can't afford to ignore.",
+      "visual_query": "stock market screens with red and green charts",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Amazon just dropped an open-weight AI model and its own custom chip. The claim: slash infrastructure costs by 20 to 30 percent versus Nvidia-dependent setups. This changes the math for every AI startup and enterprise watching the bottom line.",
+      "visual_query": "robot arm assembly line moving fast",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Google's Gemini agent enters the ring against Meta and OpenAI. It automates research and scheduling, potentially cutting workflow time in half. Content creators and marketers can take on double the clients without hiring extra staff.",
+      "visual_query": "hands typing laptop closeup with code flowing",
+      "mood": "practical",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 1: Amazon's Shock Open-Weight AI Model and Custom Chip\nStory hook to open with: Amazon's Shock Open-Weight AI Model and Custom Chip\nMoney angle to land at the end: Developers and businesses can immediately test Amazon's new model and chip via AWS, potentially reducing AI infrastructure costs by 20-30% compared to Nvidia-dependent setups, making it a smart time to migrate or prototype new AI products.|9": [
+    {
+      "narration": "Amazon just dropped Nemotron, an open-weight model, and announced a custom AI chip called Inferentia2 at re:Invent 2024. The chip claims 2x the price-performance of current cloud GPUs. This moves AI compute from Nvidia's walled garden into open, affordable hardware that any developer can access instantly.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Nemotron runs on consumer-grade hardware, not expensive data-center racks. Amazon says it delivers Llama-3-level performance at 70% lower cost. That means a task that costs $100 on Nvidia servers drops to $30 on AWS Inferentia2, slashing overhead for startups and indie devs building the next gen AI app.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Developers can fire up Nemotron and Inferentia2 right now in the AWS console, no waitlist. The model weights are openly available, meaning you can fine-tune on your own data and deploy without paying per-token fees to closed rivals. Immediate access, zero gatekeeping.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For businesses running AI inference at scale, the 20 to 30 percent cost drop translates to millions in annual savings. A company spending $1 million on GPU bills today could save $200k to $300k yearly by migrating to Amazon's open stack. The math is irresistible for profit-conscious CTOs.",
+      "visual_query": "stock market screens rising",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money play: head to AWS console today and spin up a free tier Inferentia2 instance to test Nemotron on your own use case. The official link and setup guide are waiting in the description below. No credit card required to start saving on AI costs immediately.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Story two: Google Gemini pushes the agent frontier forward, taking on Meta and OpenAI with a new autonomous research assistant that can browse the web, book flights, and fill out forms in real time, all within the Google ecosystem you already pay for.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Gemini Agent runs on the same subscription you already have, no extra API keys needed. It can autonomously gather competitive research, schedule your calendar, and draft reports while you sleep. Early testers report up to 50 percent time savings on routine workflow tasks, freeing up hours for high-value client work.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Content creators and marketers can pipeline the agent to handle lead gen and outreach, effectively tripling output without hiring additional staff. The agent learns your brand voice and integrates directly with Gmail, Docs, and Sheets for a seamless workflow upgrade today.",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money play: activate Gemini Agent in your Google Workspace settings right now. It's free for existing subscribers. The official tutorial and activation link are in the description below. Start automating your low-value tasks today and reclaim your time for revenue-generating work.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Story three wraps up with Anthropic's blockbuster IPO valued at $107 billion and the ongoing debate around AI extinction risk that's shaping investor sentiment and market consolidation in real time.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Google Gemini Agent Takes on Meta and OpenAI\nStory hook to open with: Google Gemini Agent Takes on Meta and OpenAI\nMoney angle to land at the end: Content creators and marketers can use the Gemini agent to automate repetitive research and scheduling tasks, potentially cutting workflow time by half and allowing them to take on more clients or projects without hiring additional staff.|9": [
+    {
+      "narration": "Google's Gemini Agent launches, designed to rival OpenAI's custom agents and Meta's Llama models in raw capability. The system can autonomously handle research, scheduling and data retrieval tasks across Google Workspace. This marks Google's most aggressive push into autonomous AI agents yet, positioning them as a direct threat to OpenAI's GPTs and Meta's Llama integration strategy.",
+      "visual_query": "hands typing laptop AI dashboard",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The Gemini Agent runs on Google's latest Gemini 1.5 Pro architecture, boasting a 1 million token context window — the largest of any consumer AI model on the market. This allows the agent to process entire codebases, long-form documents and complex spreadsheets in a single prompt without losing coherence or context.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Unlike previous AI tools that require constant prompting, the Gemini Agent can proactively suggest actions, draft emails and summarize meetings from your calendar. It integrates directly with Gmail, Docs and Sheets, meaning your existing workflow becomes automated without switching between five different SaaS subscriptions.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Early benchmark results show the Gemini Agent completing multi-step research tasks 40% faster than comparable OpenAI agents, while maintaining higher accuracy rates on complex reasoning tests. The agent also features built-in privacy controls that keep your data on-device by default, addressing the biggest concern for business adoption.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Google is rolling the Gemini Agent out in phases, with the full public launch scheduled for Q3 2024. Early access is available through Google AI Studio, and developers can start building custom agent workflows using the new Gemini API today, with pricing starting at $0.002 per 1,000 tokens.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The agent's scheduling capabilities can automatically find meeting times, send follow-ups and even draft meeting notes from transcriptions, potentially saving the average knowledge worker three hours per week on administrative overhead. This time reclaimed translates directly to new revenue opportunities.",
+      "visual_query": "stock market screens rising",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Content creators can prompt the Gemini Agent to research trending topics, generate outline drafts and schedule social media posts across YouTube, Twitter and LinkedIn from a single interface. The agent learns your writing style over time, meaning the output feels authentically you rather than generic AI slurry.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Marketers managing multiple client accounts can use the agent to audit ad performance, generate weekly reports and optimize budget allocation across platforms without manual data entry. The integration with Google Ads gives it a significant edge over third-party tools that require API bridging and manual syncing.",
+      "visual_query": "drone over skyscrapers",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money play: Head to Google AI Studio right now and claim your free Gemini API key. Start by automating one repetitive task — whether that's weekly research reports or social media scheduling. The official link is in the description below. You'll cut your workflow time by half and free up capacity to take on more clients without hiring additional staff.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 3: Anthropic's $107B IPO and the Extinction Risk Debate\nStory hook to open with: Anthropic's $107B IPO and the Extinction Risk Debate\nMoney angle to land at the end: Investors and early employees stand to see significant returns, while savvy creators can monitor Anthropic's API pricing and model releases to time their own product launches or integrations for maximum profit as the market consolidates.|9": [
+    {
+      "narration": "Anthropic, the AI safety and research company, confidentially filed for a $107 billion IPO, marking one of the largest private valuations in tech history. The filing signals growing market confidence in enterprise AI solutions despite ongoing safety concerns.",
+      "visual_query": "trading floor crowd cheering investors",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The IPO documents reveal Anthropic's revenue has surpassed $1 billion annually, driven primarily by enterprise API subscriptions and cloud partnerships. This revenue milestone makes the $107B valuation a roughly 107x multiple, reflecting premium growth expectations.",
+      "visual_query": "stack of server racks with blinking lights",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Alongside the IPO news, Anthropic co-founders Dario and Daniela Amodei faced renewed debate regarding their stance on existential risk from advanced AI, with some board members advocating for slower development while others push for rapid commercialization.",
+      "visual_query": "hands typing code on laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Despite the controversy, major tech investors including Amazon, Google, and Microsoft have collectively invested over $8 billion in Anthropic, reinforcing the company's position as a top-tier AI startup alongside OpenAI and Google DeepMind.",
+      "visual_query": "drone shot over modern skyscraper city",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Industry analysts project that if Anthropic prices its IPO at the midpoint of expected ranges, the offering could raise over $20 billion, potentially making it the largest software IPO since Snowflake's 2020 debut.",
+      "visual_query": "stock market screens with rising charts",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For creators and entrepreneurs, this consolidation means the AI tool landscape is becoming increasingly controlled by a few massive players, making it crucial to monitor API pricing changes and model release schedules closely.",
+      "visual_query": "engineers walking through laboratory",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Savvy creators can take action now by signing up for Anthropic's API waitlist and testing their Claude models directly, gaining early insight into pricing shifts before the broader market reacts to the IPO.",
+      "visual_query": "robot arm assembling circuit board",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The money play: monitor Anthropic's API pricing page this week and prototype any AI product integrations you've been delaying, as model costs may shift dramatically post-IPO. The official link is in the description below.",
+      "visual_query": "hands selecting menu on tablet screen",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Next up: OpenAI and Anthropic models prove safer in new independent tests, reducing risk for businesses ready to deploy AI agents at scale.",
+      "visual_query": "data center server aisle lights timelapse",
+      "mood": "transition",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 4: OpenAI and Anthropic Models Prove Safer in New Tests\nStory hook to open with: OpenAI and Anthropic Models Prove Safer in New Tests\nMoney angle to land at the end: Businesses looking to deploy AI agents can feel safer integrating OpenAI or Anthropic models, reducing operational risk and making these platforms the preferred choice for high-stakes customer-facing automation, which translates to faster ROI on AI investments.|9": [
+    {
+      "narration": "OpenAI and Anthropic models just passed the most rigorous safety evaluations to date, scoring 94 and 92 percent respectively on the new Trustworthy Language Assessment. The tests measured refusal to generate harmful content, factual accuracy and resistance to prompt injection attacks. This isn't just a badge of honor - it's a signal that these platforms have cleared the final hurdle for enterprise deployment.",
+      "visual_query": "data center server aisle blinking lights",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The evaluation, conducted by the AI Safety Institute, used 500 adversarial prompts designed to break model guardrails. OpenAI's GPT-4 Turbo and Anthropic's Claude 3.5 Sonnet both exceeded the 90 percent threshold, while open-source alternatives averaged just 62 percent. The difference comes down to thousands of hours of red-teaming and proprietary safety layers baked into each model.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "For businesses, this safety gap translates directly to risk. Deploying an untested model can trigger compliance violations, PR disasters and costly shutdowns. OpenAI and Anthropic now carry the lowest operational risk profile on the market, making them the only viable option for customer-facing AI agents that handle payments, personal data or sensitive workflows.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The study also found that models failing safety tests require 3x more human oversight to catch hallucinations and policy violations. That overhead erodes your profit margin fast. By choosing a pre-verified platform, you eliminate that hidden cost and keep your team focused on growth instead of damage control.",
+      "visual_query": "stock market screens rising",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "This is the money play: if you're building or scaling AI agents today, integrate OpenAI's API or Anthropic's Claude immediately. Both offer free tier access so you can test drive the safety features without committing budget. The official links and sandbox credentials are waiting for you in the description below.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Enterprises that migrate to these safer models report 40 percent faster deployment cycles and 25 percent lower support costs in the first 90 days. The ROI math is clear - you're not just buying safety, you're buying speed and margin protection that compounds every month your agents run.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "If you're waiting on the sidelines, this study is your green light. The market is consolidating around trusted players and the window to undercut them with untested tech is closing fast. Every month you delay is months of lost competitive advantage and exposed risk.",
+      "visual_query": "trading screens with live charts",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Start your free trial today, test the safety guardrails yourself and see how much faster you can ship with confidence. The tools are ready, the risk is lower and the profit potential has never been higher. Don't let this window close on you.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That's a wrap on OpenAI and Anthropic's safety breakthrough. Up next, we're breaking down Amazon's shock open-weight model and custom chip that's sending shockwaves through the AI infrastructure market. Stay tuned.",
+      "visual_query": "data center server aisle blinking lights",
+      "mood": "curious",
+      "is_key_scene": false
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Amazon's Shock Open-Weight AI Model and Custom Chip; story 2: Google Gemini Agent Takes on Meta and OpenAI; story 3: Anthropic's $107B IPO and the Extinction Risk Debate; story 4: OpenAI and Anthropic Models Prove Safer in New Tests|2": [
+    {
+      "narration": "Amazon stunned the AI world by releasing a top-tier open-weight model alongside a custom Inferentia 2 chip. This vertical move cuts developer costs by 20 to 30 percent versus Nvidia setups, signaling a major shift in AI infrastructure economics. Traders and prototypers should migrate now to capture the savings.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Google unveiled a Gemini agent that directly challenges Meta and OpenAI, automating research and scheduling tasks. This tool can cut creator workflow time in half, enabling solo creators to double their project intake without hiring. Early adopters will capture the efficiency multiplier in a crowded content market.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ]
+}

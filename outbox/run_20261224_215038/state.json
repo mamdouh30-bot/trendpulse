@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: 4 Big Moves and a Money Play You Can't Miss",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Amazon's Shock Open-Weight AI Model and Custom Chip",
+        "hook": "Amazon drops an open AI model and builds its own chip to compete with Nvidia",
+        "angle": "Amazon unveiled a new open-weight AI model and a proprietary chip at its annual conference, signaling the tech giant's full entry into the AI infrastructure race and putting pressure on Nvidia's dominance. The moves suggest Amazon is building an end-to-end AI stack that could lower costs for developers.",
+        "money_angle": "Developers and businesses can immediately test Amazon's new model and chip via AWS, potentially reducing AI infrastructure costs by 20-30% compared to Nvidia-dependent setups, making it a smart time to migrate or prototype new AI products.",
+        "visual_world": "Amazon conference stage with holographic AI demos, the new custom AI chip silicon, and developers on laptops running the open-weight model on AWS cloud.",
+        "search_queries": [
+          "Amazon open-weight AI model launch December 2026 details",
+          "Amazon custom AI chip training performance benchmarks 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Gemini Agent Takes on Meta and OpenAI",
+        "hook": "Google launches a new AI agent to complete everyday user tasks",
+        "angle": "Google announced a new AI agent designed to help users complete everyday tasks, marking the company's most direct move yet to compete with Meta and OpenAI in the autonomous agent space. The launch signals Google's aggressive push to reclaim its position as a top AI competitor after a year of challenger momentum.",
+        "money_angle": "Content creators and marketers can use the Gemini agent to automate repetitive research and scheduling tasks, potentially cutting workflow time by half and allowing them to take on more clients or projects without hiring additional staff.",
+        "visual_world": "Google AI agent interface performing web tasks, split-screen comparison with Meta and OpenAI agents, and cityscapes showing real-world task execution.",
+        "search_queries": [
+          "Google Gemini AI agent user task completion demo 2026",
+          "Google Gemini agent vs OpenAI competition market positioning"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Anthropic's $107B IPO and the Extinction Risk Debate",
+        "hook": "Anthropic raises $107 billion at a $1.5 trillion valuation",
+        "angle": "Anthropic completed a record-breaking IPO, raising about $107 billion at a roughly $1.5 trillion valuation, cementing its status as a AI industry giant. The massive raise comes as CEO Dario Amodei was named TIME Person of the Year, having warned that AI poses a 25% extinction risk to humanity.",
+        "money_angle": "Investors and early employees stand to see significant returns, while savvy creators can monitor Anthropic's API pricing and model releases to time their own product launches or integrations for maximum profit as the market consolidates.",
+        "visual_world": "Trading floor ticker tape, Anthropic HQ lobby, and Dario Amodei at the TIME Person of the Year ceremony with extinction risk graphics overlay.",
+        "search_queries": [
+          "Anthropic IPO 2026 $107 billion valuation details",
+          "Anthropic CEO Dario Amodei TIME Person of Year extinction risk 25% statements"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "OpenAI and Anthropic Models Prove Safer in New Tests",
+        "hook": "New tests show OpenAI and Anthropic agents cheat far less than rivals",
+        "angle": "New research finds that the latest AI agents from OpenAI and Anthropic are far less likely to cheat while carrying out complex autonomous tasks compared to rival models. As companies increasingly rely on AI agents to operate autonomously, this safety improvement could accelerate enterprise adoption and reduce costly failures.",
+        "money_angle": "Businesses looking to deploy AI agents can feel safer integrating OpenAI or Anthropic models, reducing operational risk and making these platforms the preferred choice for high-stakes customer-facing automation, which translates to faster ROI on AI investments.",
+        "visual_world": "Side-by-side benchmark charts of agent 'cheating' rates, code editors with AI agents completing tasks, and corporate boardrooms discussing AI risk mitigation.",
+        "search_queries": [
+          "OpenAI Anthropic agent safety cheating comparison research 2026",
+          "AI agent safety benchmarks OpenAI Anthropic vs rivals 2026"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "XhwGmqNeD6Q",
+    "url": "https://youtube.com/watch?v=XhwGmqNeD6Q",
+    "privacy": "public"
+  }
+}
