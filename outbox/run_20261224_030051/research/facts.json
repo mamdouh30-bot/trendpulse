@@ -1,0 +1,148 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia's $250B Play, Google's Agent Army, and the New Open Models",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia's $250 Billion SpaceX Chip Surge",
+        "hook": "Nvidia rockets as SpaceX rumor triggers $250 billion AI chip frenzy",
+        "angle": "On December 23, Nvidia shares surged on reports SpaceX was buying $250 billion in AI chips, easing export-ban fears and signaling massive new demand. The rally wiped out earlier AI sell-offs and confirmed the chip war is the market's new north star.",
+        "money_angle": "Viewers can profit by tracking Nvidia and SpaceX-linked AI supply chains — the rumor alone moved $250 billion in market value, proving chip news moves markets faster than products.",
+        "visual_world": "Nvidia stock ticker, SpaceX launch pad, AI chip warehouse aisles, red-green market graphs",
+        "search_queries": [
+          "Nvidia SpaceX $250 billion chip deal December 2026",
+          "Nvidia stock surge SpaceX AI chip report 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Launches Gemini Agent Army",
+        "hook": "Google drops Gemini agent minis to compete with Meta and OpenAI",
+        "angle": "Google began a global rollout of its Gemini agent and introduced virtual co-workers with corporate email, calendars, and software access. The \"minis\" agents are designed to complete everyday tasks, marking the company's most direct move yet into autonomous AI workers.",
+        "money_angle": "Creators and businesses can adopt Gemini minis today to automate admin, scheduling, and data entry — effectively getting a virtual employee for the cost of a subscription.",
+        "visual_world": "Google AI Pro interface, Gemini agent dashboard, virtual co-worker avatars, corporate email inboxes",
+        "search_queries": [
+          "Google Gemini agent minis rollout December 2026",
+          "Google Gemini virtual co-workers AI mode 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Amazon's Open-Weight Model and Faster Chip",
+        "hook": "Amazon unveils open-weight AI model and new chip at annual conference",
+        "angle": "Amazon rolled out a new open-weight AI model and a custom chip designed to speed up AI workloads, joining the race to build proprietary AI infrastructure. The move signals Big Tech's shift from renting models to owning the stack.",
+        "money_angle": "Developers and startups can access Amazon's open-weight model and chip to build cheaper AI products, avoiding OpenAI fees and gaining full control over customization.",
+        "visual_world": "Amazon AI conference stage, open-weight model code interface, new AI chip hardware, developer workstations",
+        "search_queries": [
+          "Amazon open-weight AI model December 2026 release",
+          "Amazon new AI chip 2026 annual conference"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Chip Export Restrictions Slam Markets",
+        "hook": "AI semiconductor stocks plunge as Chips Export Restriction Bill passes",
+        "angle": "U.S. stock markets closed lower following the approval of the Chips Export Restriction Bill, with AI semiconductor stocks suffering heavy losses. The trade debacle reignited fears of a supply crunch and global AI race delays.",
+        "money_angle": "Viewers with brokerage accounts can short AI ETFs or buy semiconductor puts ahead of next quarter earnings — the bill created a clear catalyst for sector volatility.",
+        "visual_world": "Stock exchange trading floor, AI semiconductor company logos, red market tickers, Chips Export Restriction Bill document",
+        "search_queries": [
+          "Chips Export Restriction Bill December 2026 AI stocks",
+          "AI semiconductor stocks reaction export ban 2026"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia's $250 Billion SpaceX Chip Surge",
+        "angle": "On December 23, Nvidia shares surged on reports SpaceX was buying $250 billion in AI chips, easing export-ban fears and signaling massive new demand. The rally wiped out earlier AI sell-offs and confirmed the chip war is the market's new north star.",
+        "money_angle": "Viewers can profit by tracking Nvidia and SpaceX-linked AI supply chains — the rumor alone moved $250 billion in market value, proving chip news moves markets faster than products.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html"
+          },
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/nvidia-spacex-discounts-priority-access-report/"
+          },
+          {
+            "host": "blockonomi.com",
+            "url": "https://blockonomi.com/spacex-spcx-stock-jump-2-41-amid-250b-nvidia-chip-plans-in-2027/"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google Launches Gemini Agent Army",
+        "angle": "Google began a global rollout of its Gemini agent and introduced virtual co-workers with corporate email, calendars, and software access. The \"minis\" agents are designed to complete everyday tasks, marking the company's most direct move yet into autonomous AI workers.",
+        "money_angle": "Creators and businesses can adopt Gemini minis today to automate admin, scheduling, and data entry — effectively getting a virtual employee for the cost of a subscription.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "seattletimes.com",
+            "url": "https://www.seattletimes.com/business/google-launches-gemini-ai-agent-to-compete-with-meta-openai/"
+          },
+          {
+            "host": "itechify.com",
+            "url": "https://itechify.com/2026/12/18/gemini-agent-google-messages-access-gemini-live-agentic/"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Amazon's Open-Weight Model and Faster Chip",
+        "angle": "Amazon rolled out a new open-weight AI model and a custom chip designed to speed up AI workloads, joining the race to build proprietary AI infrastructure. The move signals Big Tech's shift from renting models to owning the stack.",
+        "money_angle": "Developers and startups can access Amazon's open-weight model and chip to build cheaper AI products, avoiding OpenAI fees and gaining full control over customization.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/technology/artificial-intelligence/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/ar-AA2iEpsg?ocid=BingNewsVerp"
+          },
+          {
+            "host": "mashable.com",
+            "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-ae/news/world/amazon-joins-race-for-open-weight-ai-models-with-ergo-launches-new-chip/ar-AA2iLlDa?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Chip Export Restrictions Slam Markets",
+        "angle": "U.S. stock markets closed lower following the approval of the Chips Export Restriction Bill, with AI semiconductor stocks suffering heavy losses. The trade debacle reignited fears of a supply crunch and global AI race delays.",
+        "money_angle": "Viewers with brokerage accounts can short AI ETFs or buy semiconductor puts ahead of next quarter earnings — the bill created a clear catalyst for sector volatility.",
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "unite.ai",
+            "url": "https://www.unite.ai/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/"
+          },
+          {
+            "host": "nytimes.com",
+            "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/senate-passes-sweeping-ai-chip-export-controls-targeting-china/ar-AA2k07F8?ocid=BingNewsVerp"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}

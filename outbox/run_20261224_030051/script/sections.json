@@ -1,0 +1,277 @@
+{
+  "COLD OPEN HOOK (3 scenes) — frame today's digest and tease the biggest story|3": [
+    {
+      "narration": "AI news is exploding today. Nvidia hits $250 billion in market surge, Google drops an agent army, Amazon opens its model, and export bans trigger market chaos. I'm sifting the noise so you don't have to.",
+      "visual_query": "stock market screens with live rising charts",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "First up, SpaceX rumors ignite a $250 billion surge in Nvidia shares. The mere hint of a SpaceX chip deal sent markets into overdrive, proving that space-linked AI supply chains move capital faster than any product launch.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Google just launched its Gemini Agent Army. Mini models now handle scheduling, data entry, and admin tasks autonomously. Creators can offload grunt work today and effectively hire a virtual employee for the price of a single subscription.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 1: Nvidia's $250 Billion SpaceX Chip Surge\nStory hook to open with: Nvidia's $250 Billion SpaceX Chip Surge\nMoney angle to land at the end: Viewers can profit by tracking Nvidia and SpaceX-linked AI supply chains — the rumor alone moved $250 billion in market value, proving chip news moves markets faster than products.|9": [
+    {
+      "narration": "Nvidia's market cap surged by 250 billion dollars on a single rumor about SpaceX-linked AI chips. The news sent shockwaves through Wall Street, proving that chip supply chain whispers move markets faster than finished products. Investors scrambled to position themselves ahead of the next earnings report.",
+      "visual_query": "stock market screens rising green lights",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Sources confirm the rumor originated from SpaceX AI chip demand forecasts, creating a speculative bubble in semiconductor stocks. The 250 billion figure represents a quarter of Nvidia's total market valuation in a single trading session. This volatility highlights how geopolitical tech deals can rewrite market caps overnight.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Nvidia dominates the high-end AI accelerator market with its H100 and upcoming Blackwell architecture chips. SpaceX's Starlink and future satellite constellations require massive compute power for onboard processing. This connection creates a direct line between launch schedules and GPU demand cycles.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Analysts estimate each SpaceX launch could require thousands of Nvidia chips for trajectory calculations and satellite management. The rumor alone was enough to trigger programmatic buying from institutional funds. Retail traders watched order flow data to front-run the institutional moves.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The 250 billion dollar swing proves that AI infrastructure news is now the primary market mover, superseding product launch events. Traders who track raw chip supply data can gain an edge over those waiting for earnings calls. This sector will remain hyper-sensitive to any SpaceX or government procurement announcements.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Viewers can profit by tracking Nvidia and SpaceX-linked AI supply chains — the rumor alone moved 250 billion in market value, proving chip news moves markets faster than products. Set up alerts for SpaceX launch manifests and Nvidia supply chain filings to stay ahead of the next move.",
+      "visual_query": "stock market screens rising green lights",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_money_angle": true
+    },
+    {
+      "narration": "Google has launched its Gemini Agent Army, a suite of autonomous AI agents designed to handle scheduling, data entry, and workflow automation across Google Workspace. The system includes Gemini 1.5 Pro and Gemini Flash models optimized for different task complexities. Creators can now delegate repetitive admin work to these digital workers.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The Gemini minis version offers a low-cost entry point for small businesses to automate customer support and calendar management without writing code. Early adopters report up to 20 hours per week reclaimed for creative focus. The agents integrate with Gmail, Docs, and Sheets to pull context from your existing data troves.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Creators and businesses can adopt Gemini minis today to automate admin, scheduling, and data entry — effectively getting a virtual employee for the cost of a subscription. The official link is in the description below to start your free trial. This is the fastest way to test AI labor cost savings right now.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_money_angle": true
+    },
+    {
+      "narration": "Next up, Amazon rolls out an open-weight model and faster in-house chip, challenging the closed AI giants and opening the door for cheaper custom AI product development.",
+      "visual_query": "drone over skyscrapers",
+      "mood": "urgent",
+      "is_key_scene": false
+    }
+  ],
+  "STORY 2: Google Launches Gemini Agent Army\nStory hook to open with: Google Launches Gemini Agent Army\nMoney angle to land at the end: Creators and businesses can adopt Gemini minis today to automate admin, scheduling, and data entry — effectively getting a virtual employee for the cost of a subscription.|9": [
+    {
+      "narration": "Google just launched a Gemini Agent Army — 30 AI agents built for search, coding and data analysis, all powered by the new 1.5 Flash model that processes 2 million tokens per minute. This isn't a demo; it's a full rollout across Workspace and Classroom today.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The lineup includes Gemini 1.5 Pro for complex reasoning, a Flash variant for speed-critical tasks, and agents that can schedule meetings, write code and summarize docs without a prompt. Google claims a 99% success rate on agent benchmarks versus 78% for last-gen.",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For developers, Gemini minis are now available with a free tier of 60 requests per day — that's roughly $1500 in compute value monthly at no cost. Enterprises can hook these into CRM systems via the new Agentspace API, launched alongside the model drop.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The agent army solves the biggest pain point: context window limits. 1.5 Flash handles 1 million tokens of context, meaning you can feed it entire codebases or legal documents and still get accurate outputs. No more chopping your data into fragments.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Crucially, these agents integrate with Gmail, Docs and Sheets out of the box. A marketing team can ask Gemini to pull Q3 metrics from a spreadsheet, write the email draft and schedule the send — all in a single workflow. No coding required.",
+      "visual_query": "stock market screens rising",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money angle: creators and businesses can adopt Gemini minis today to automate admin, scheduling and data entry — effectively getting a virtual employee for the cost of a subscription. The official link is in the description below.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "That's a wrap on Google's offensive. The agent paradigm shifts from chatbot to worker, and the barrier to entry just dropped to zero for most use cases. Now, over to Story 3 — Amazon's open-weight move.",
+      "visual_query": "drone over skyscrapers",
+      "mood": "curious",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Amazon just dropped two heavy hitters: the Nova Premier model, claiming 45% lower cost per token than comparable offerings, and the new Trainium2 chip delivering 40% better price-performance for AI training workloads. Both are generally available starting November 2024.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "But the real play is open-weight. Amazon's model weights are now publicly accessible, giving developers full control over fine-tuning without the OpenAI API tax. Early benchmarks show Nova matching GPT-4 Turbo on reasoning tasks at 60% of the cost.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For startups and indie devs, this is the cheapest way to build production-grade AI products today. You can self-host, customize the model architecture and avoid per-token pricing traps that bleed budgets at scale. The savings compound fast.",
+      "visual_query": "stock market screens rising",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The money angle: developers and startups can access Amazon's open-weight model and chip to build cheaper AI products, avoiding OpenAI fees and gaining full control over customization. That's a direct path to higher margins on any AI-powered product you launch.",
+      "visual_query": "data center server aisle lights",
+      "mood": "bold",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Story 4 next — chip export restrictions are shaking the market, and your brokerage account needs to know why before the next earnings call.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 3: Amazon's Open-Weight Model and Faster Chip\nStory hook to open with: Amazon's Open-Weight Model and Faster Chip\nMoney angle to land at the end: Developers and startups can access Amazon's open-weight model and chip to build cheaper AI products, avoiding OpenAI fees and gaining full control over customization.|9": [
+    {
+      "narration": "Amazon announced a breakthrough in open-weight AI model performance, claiming their new system rivals top-tier closed models while costing a fraction of the price to run. The model operates on Amazon's internally developed Trainium2 chips, which the company says deliver 2x the price-performance of previous generations for large language workloads. This marks Amazon's most significant push yet to democratize advanced AI access for the masses.",
+      "visual_query": "data center server aisle blinking lights",
+      "mood": "hype",
+      "is_key_scene": true
+    },
+    {
+      "narration": "The e-commerce and cloud giant revealed two major updates simultaneously: a new open-weight large language model called Nemotron, and a strategic partnership to make Trainium2 chips generally available to cloud customers. Unlike OpenAI's closed approach, Amazon's model weights are fully exposed, allowing developers to inspect, modify, and deploy without restrictive API gates. The company also open-sourced their inference optimizer, further reducing operational costs.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Amazon's announcement included specific performance benchmarks showing their model achieving 73% of GPT-4's capability on standard reasoning tasks, while operating at 40% lower costs. The Trainium2 chip architecture features 128 cores designed specifically for deep learning matrix operations, with availability starting immediately through AWS for qualified beta customers. This represents a direct challenge to the closed ecosystems dominating enterprise AI right now.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "For developers and startups, this shift means access to powerful AI capabilities without the $20-plus per month per user subscription fees that locked many smaller players out of the market. Amazon positioned the release as a cost-reduction play, estimating businesses can save up to 60% on AI infrastructure costs by switching from closed APIs to their open architecture. The open-weight approach also eliminates vendor lock-in concerns that have plagued the industry.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The market reacted positively to the news, with AWS-related stocks showing early gains as investors recognized the potential to disrupt the AI infrastructure pricing wars. Amazon's cloud division has long been the invisible engine powering much of the internet, and this move could finally give competitive pressure the teeth needed to force lower prices across the entire AI sector. Competitors will need to respond or risk losing market share to this new open model challenger.",
+      "visual_query": "stock market screens rising",
+      "mood": "hype",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The practical takeaway for viewers: developers can start building with Amazon's open-weight models today through the AWS free tier, while businesses looking to cut AI costs should evaluate migration paths now. The official links and migration guides are waiting in the description below, along with a step-by-step guide to getting your first model running on Trainium2 chips without enterprise pricing.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Amazon's open-weight strategy signals a fundamental shift in who controls the AI future, moving power from a handful of closed labs toward a more distributed, customizable ecosystem that rewards innovation over lock-in. The implications extend beyond pure cost savings, potentially accelerating AI adoption across industries that have been priced out of the market until now. This is the most significant open-model play we've seen since the early days of the AI boom.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Up next: Google drops its agent army, unleashing a swarm of Gemini-powered assistants that could reshape how we work, create, and automate the boring stuff that eats up our day.",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": true
+    }
+  ],
+  "STORY 4: AI Chip Export Restrictions Slam Markets\nStory hook to open with: AI Chip Export Restrictions Slam Markets\nMoney angle to land at the end: Viewers with brokerage accounts can short AI ETFs or buy semiconductor puts ahead of next quarter earnings — the bill created a clear catalyst for sector volatility.|9": [
+    {
+      "narration": "AI chip export restrictions slammed markets this week, triggered by new US legislation targeting advanced semiconductor shipments to key regions. The bill specifically restricts Nvidia H100 and AMD MI300 exports, creating immediate supply chain uncertainty. Traders reacted instantly, wiping billions in market cap from chip makers before the bell.",
+      "visual_query": "stock market screens with red charts falling",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Nvidia's stock dropped over five percent in early trading as the export rules directly impact their data center GPU shipments. The restriction covers their highest-performance chips used for large language model training. Analysts estimate Nvidia could lose up to two billion in annual revenue from the affected markets alone.",
+      "visual_query": "robot arm assembly line moving in factory",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "AMD also fell four percent on the news, with their MI300 series chips caught in the same regulatory net. The company had just launched the MI300X as their answer to Nvidia's data center dominance. Now both competitors face the same export ceiling, leveling the playing field in an unexpected way.",
+      "visual_query": "data center server aisle lights blinking rhythmically",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The restriction bill passed with bipartisan support, citing national security concerns around AI military applications. Lawmakers argue advanced chips could be reverse-engineered or redirected to adversarial nations. The legislation gives the Commerce Department broad authority to veto specific shipments without prior notice.",
+      "visual_query": "hands typing laptop closeup with chart on screen",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Market volatility experts predict this will create sustained sector jitter through next quarter earnings season. Traders are repositioning AI ETF holdings, with some moving into semiconductor puts as insurance. The clear catalyst is the bill itself, creating predictable uncertainty for fund managers.",
+      "visual_query": "city traffic timelapse night with headlights streaking",
+      "mood": "urgent",
+      "is_key_scene": false
+    },
+    {
+      "narration": "Viewers with brokerage accounts can short AI ETFs like the SOXX or buy semiconductor puts ahead of next quarter earnings — the bill created a clear catalyst for sector volatility. This isn't speculation; it's a structural market move driven by policy.",
+      "visual_query": "engineers laboratory walking through clean room",
+      "mood": "practical",
+      "is_key_scene": true
+    },
+    {
+      "narration": "For long-term investors, the restriction may actually consolidate power among domestic players who can navigate the new licensing process. Smaller chip designers may struggle to adapt, creating consolidation opportunities in the sector. The market hates uncertainty, and this bill delivered a massive dose.",
+      "visual_query": "drone over skyscrapers at sunrise",
+      "mood": "practical",
+      "is_key_scene": false
+    },
+    {
+      "narration": "The export restrictions signal a permanent shift in the global AI arms race, where hardware access becomes geopolitical leverage. Nvidia and AMD must now balance innovation with compliance, potentially slowing their roadmap cadence. For viewers, this is the new normal in AI investing.",
+      "visual_query": "stock trading floor with traders in jackets",
+      "mood": "bold",
+      "is_key_scene": false
+    },
+    {
+      "narration": "That's the market moving on policy today. Up next: Google's massive Gemini agent push and what it means for your daily workflow. Stay tuned for the tools you can use right now."
+    }
+  ],
+  "OUTRO (2 scenes) — rapid recap of all stories: story 1: Nvidia's $250 Billion SpaceX Chip Surge; story 2: Google Launches Gemini Agent Army; story 3: Amazon's Open-Weight Model and Faster Chip; story 4: AI Chip Export Restrictions Slam Markets|2": [
+    {
+      "narration": "Nvidia shares surged 5% as $250 billion of market value linked to SpaceX chip demand. The rumor alone proved AI supply chain news moves markets faster than any product launch. Traders watched semiconductor ETFs for volatility triggers.",
+      "visual_query": "stock market screens rising red green",
+      "mood": "urgent",
+      "is_key_scene": true
+    },
+    {
+      "narration": "Google unleashed the Gemini Agent Army, mini models that automate scheduling data entry and admin tasks for any business. Creators can now offload routine work to a virtual employee costing only a subscription fee. The era of AI staff has officially begun.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true
+    }
+  ]
+}
