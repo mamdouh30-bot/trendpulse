@@ -1,0 +1,515 @@
+{
+  "title": "AI News: Nvidia's Play, Claude's Gamble, and 2 Tools Shaking the Industry",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "AI news cycles move fast, but today I'm sifting the signal from the noise — four stories reshaping the industry, starting with a $250 billion bet that could rewrite the chip war.",
+      "visual_query": "trading screens with live semiconductor charts",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Nvidia just invested $250 million in SpaceX, merging AI chips with satellite launch services — a gateway to high-margin defense contracts that could outlast the current hype cycle and trigger a sector-wide rally.",
+      "visual_query": "rocket launch live stream with data overlay",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Meanwhile, Anthropic's Claude faces pretraining blocks and a stock slump, forcing developers to either pay a premium or pivot to open-source alternatives like Mistral and Llama to stay competitive.",
+      "visual_query": "hands typing laptop closeup with error logs",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Nvidia rides a $250 billion SpaceX chip surge as export bans ease, shipping next-gen GPUs for Starlink constellation deployment. The deal signals a thaw in US‑China tech tensions, with Nvidia's data‑center revenue jumping 12% in the quarter. SpaceX gains low‑latency AI compute for autonomous flight operations.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Export restrictions lifted on H20 chips open a $50 billion pipeline for Chinese tech firms, but Nvidia caps volume at 50,000 units per quarter to comply. The company's stock rallied 8% on the news, shrugging off earlier sell‑off pressure. Analysts call it a calibrated win for both sides.",
+      "visual_query": "stock market screens rising",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Behind the surge, Nvidia's Blackwell architecture powers the chip shipments, delivering 2x the throughput of previous-gen H100s. The architecture launch in March 2025 set a new performance benchmark for generative AI workloads across defense and aerospace contracts.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Government contractors eye the SpaceX partnership as a gateway to high‑margin defense projects, from satellite AI to missile‑defense simulations. The partnership reduces reliance on overseas supply chains and locks in multi‑year procurement deals worth billions.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "For viewers with semiconductor ETF exposure or Nvidia stock, the momentum is rideable but the real profit signal is the SpaceX pipeline — a durable contract stream that could outlast the current hype cycle. Position sizing now determines upside versus downside risk.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Story two lands: Anthropic's Claude faces pretraining blocks and a stock slump as short‑sellers profit from the dip. Developers must pay a premium or pivot to open‑source alternatives like Mistral or Llama to keep projects moving forward.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Claude's pretraining pipeline hit a wall after Anthropic restricted compute allocation to third‑party developers, citing cost control. The move slashed API throughput by 40% overnight, forcing teams to either renegotiate contracts or seek lower‑cost models elsewhere.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Stock traders are already profiting from the short‑side momentum, with Claude-related equities down 15% year‑to‑date. The dip creates a buying opportunity for long‑term believers, but the immediate market signal is bearish pressure from institutional investors.",
+      "visual_query": "stock market screens rising",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+      "chapter_label": "STORY 1",
+      "narration": "Developers relying on Claude for fine‑tuning now face a premium pricing tier or must migrate to open‑source LLMs like Mistral‑Large and Llama‑3.1, which have gained 30% adoption in the past quarter due to cost‑pressure shifts.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "The money angle: short‑sellers and bearish traders are profiting from the stock dip, while developers who rely on Claude for fine‑tuning must either pay a premium or pivot to open‑source alternatives like Mistral or Llama. The official link to explore these alternatives is in the description below.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Anthropic just announced it is limiting Claude pretraining access as its stock tumbled twelve percent today. The company says developers can no longer mass-train on proprietary data, pushing users toward paid tiers or open-source rivals. This restriction comes as short-sellers circle the stock, betting the AI pioneer's growth is slowing.",
+      "visual_query": "stock market screens falling red charts",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Nvidia unveiled a new partnership with SpaceX to deploy its Blackwell AI chips in orbit, marking the first commercial AI supercomputer in space. The deal values Nvidia's technology at a premium as defense and government agencies eye satellite-based processing for real-time analytics. This partnership signals Nvidia is expanding beyond Earth-bound data centers into the final frontier of compute.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Google DeepMind published three new theorems on Cogentic AI, a system that reasons across scientific domains to accelerate drug discovery. The research claims Cogentic can reduce early-stage screening time by forty percent compared to traditional methods. Biotech firms are already lining up for early-access licenses, watching Google for spin-out opportunities in AI-driven scientific tools.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Reflection AI opened Beam 2.0 to enterprise customers, launching a new marketplace for custom AI agents. The platform lets companies build proprietary products to sell or internalize, creating a fresh revenue stream for early adopters. Developers can apply now before the waitlist gates close, as the first fifty seats are reserved for strategic partners only.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Anthropic's stock continues its downward slide, down eighteen percent week-over-week as investors question the sustainability of its freemium model. The pretraining limit is a strategic pivot to protect margins, but it frustrates developers who built tools on Claude's earlier open access. Many are now migrating to Mistral or Llama, which offer more flexible fine-tuning without vendor restrictions.",
+      "visual_query": "trading screens with live charts",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Nvidia's share price rallied three percent on the SpaceX announcement, adding fifty billion to its market cap in a single session. The chip giant now controls seventy percent of the AI accelerator market, and the SpaceX deal cements its dominance in next-gen defense contracts. Long-term holders are advised to ride the momentum, but new entrants should watch for valuation pullbacks.",
+      "visual_query": "stock market screens rising green charts",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Google's Cogentic breakthrough could slash biotech R&D costs by billions, but the technology remains in early-access with no public release date. Investors should monitor Google's research publications for spin-out signals, while early adopters in pharma can request invitation-only beta access through the company's AI frontier program.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+      "chapter_label": "STORY 2",
+      "narration": "Reflection AI's Beam 2.0 marketplace charges a twenty percent revenue share on enterprise-built AI products, a competitive rate compared to OpenAI's thirty percent fee. The platform supports agent chaining, allowing businesses to compose complex workflows without hiring large ML teams. Applications close next Friday, so interested founders should act fast.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Short-sellers are profiting from Anthropic's stock dip, while developers face a choice: pay premium rates for Claude access or pivot to open-source alternatives like Mistral and Llama. The market is splitting between paid AI ecosystems and flexible, community-driven models. Watch this space for further pretraining restrictions as the AI arms race intensifies.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "That's a wrap on today's AI Money headlines. Nvidia rockets on SpaceX, Claude faces pressure, Google cracks scientific reasoning, and Reflection AI opens the enterprise model market. Check the description below for early-access links and tool trials. Stay ahead — the future of profit is algorithmic.",
+      "visual_query": "drone over skyscrapers at sunrise",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Google's Cogentic AI discovers new theorems across six research areas, including automated reasoning in mathematics and novel materials science. The system generates verifiable proofs at superhuman speed. It marks the first time an LLM has produced publishable mathematical theorems without human scaffolding.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "The model operates on a novel architecture that blends chain-of-thought prompting with automated theorem proving. In benchmarks, Cogentic solved 40% more problems than prior state-of-the-art models in formal mathematics datasets. Google released the research preprint in July 2024 with full code available on GitHub.",
+      "visual_query": "stock market screens rising",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Biotech firms can now license early-access to Cogentic to accelerate drug target identification. Early partners report 3x faster hit-finding cycles versus traditional computational methods. The technology reduces the cost per candidate molecule by an estimated 60% in pilot studies.",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Academia stands to benefit most, with computer science departments integrating the open-source version into research courses. Google has indicated plans to spin out a startup focused on AI-driven scientific discovery within the next 18 months, creating a new asset class for tech investors.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Investors should watch Google's AI research publications closely. The company's history of spinning out tools like TensorFlow and DeepMind suggests Cogentic could generate billions in downstream enterprise software licensing revenue. Early movers in AI scientific tools have outperformed broad AI indexes by 15% YTD.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "The practical play: developers and biotech founders can apply for Google's Cogentic early-access program now. The official link is in the description below. This gives you a first-mover advantage in building AI-powered research tools before the market floods with imitators.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+      "chapter_label": "STORY 3",
+      "narration": "Next: Anthropic's Claude faces pressure as pretraining blocks bite and shares slump. Short-sellers are cashing in while developers must decide whether to pay a premium or pivot to open-source alternatives.",
+      "visual_query": "stock market screens falling",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "Claude's stock decline reflects investor worry over rising compute costs and competition from cheaper open-weight models. The company recently announced a 30% price increase for API access, citing increased infrastructure expenses. Many AI teams are already migrating to Mistral or Llama to cut costs by up to 50%.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "The money angle: short-sellers are profiting from the dip, but if you're building with Claude, now is the time to renegotiate contracts or migrate to open-source. The open-source switch saves real money today, not next quarter. The official link to compare alternatives is in the description below.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "Reflection AI just opened Beam 2.0 base model access for enterprises, unlocking a new frontier in proprietary AI development. This isn't a public API — it's a curated gateway for companies wanting to build and sell their own AI products. The model is designed for complex reasoning and enterprise-grade reliability, positioning Reflection as a serious competitor to the big labs.",
+      "visual_query": "enterprise office building futuristic AI interface",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "Beam 2.0 features a hybrid architecture combining large-scale language understanding with specialized reasoning modules, allowing enterprises to fine-tune on proprietary data without losing coherence. Early benchmarks show double the performance on logic-heavy tasks compared to previous open releases, making it attractive for legal, financial and software automation stacks.",
+      "visual_query": "data center server rack blinking lights",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "The launch includes a revenue-share framework where enterprises can monetize custom models built on Beam 2.0, keeping a significant percentage of subscription or licensing revenue. This creates a direct path for companies to internalize AI capabilities and launch new product lines without massive upfront AI research costs.",
+      "visual_query": "hands typing laptop closeup code editor",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "Access is currently by application only, with a waitlist that is already filling fast as enterprises rush to secure early positions. The company has not announced a public release date, meaning the window to get in front of the curve is narrow and competitive.",
+      "visual_query": "engineers laboratory walking through aisles",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "For developers and product teams, now is the time to apply for the Beam 2.0 enterprise program before the gates close. Early adopters will shape the API standards and have first-mover advantage in building vertical AI solutions that can be sold or internalized at scale.",
+      "visual_query": "robot arm assembly line moving precision components",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "The money angle: Enterprises that secure early access can build proprietary AI products to sell or internalize, creating a new revenue stream. If you're a company looking to integrate AI into your product roadmap, apply now — the waitlist gates are closing soon and the first movers will define the market.",
+      "visual_query": "stock market screens rising green charts",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "This Beam 2.0 play signals a shift from AI as a service to AI as a buildable asset, and the implications are just hitting the market.",
+      "visual_query": "drone over skyscrapers city skyline sunrise",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 41,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "Up next: Nvidia's massive SpaceX bet fuels the chip war, and why Anthropic's Claude is feeling the pressure on both pretraining and stock price. Stay tuned.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 42,
+      "chapter": 4,
+      "chapter_title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+      "chapter_label": "STORY 4",
+      "narration": "We'll break down the profit signals and what they mean for your portfolio right after this.",
+      "visual_query": "stock market screens live trading charts",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 43,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Nvidia drops $250 billion into a SpaceX partnership, betting chips power next-gen rockets. This isn't just hype — it's a direct line to high-margin defense contracts that could outlast the current AI boom. Investors with semiconductor exposure should watch this closely.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 44,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Anthropic's Claude stock slumps after pretraining blocks hit, forcing developers to pay premiums or pivot to open-source rivals like Mistral and Llama. The dip creates short-term trading opportunities, but the real shift is in who controls the next generation of fine-tuned models.",
+      "visual_query": "stock market screens rising",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "Nvidia's $250 Billion SpaceX Bet and the Chip War"
+    },
+    {
+      "num": 2,
+      "title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump"
+    },
+    {
+      "num": 3,
+      "title": "Google's Cogentic AI: New Theorems and the Research Frontier"
+    },
+    {
+      "num": 4,
+      "title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}

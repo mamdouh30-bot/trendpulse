@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: Nvidia's Play, Claude's Gamble, and 2 Tools Shaking the Industry",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Nvidia's $250 Billion SpaceX Bet and the Chip War",
+        "hook": "Nvidia rides a $250 billion SpaceX chip surge as export bans ease.",
+        "angle": "On December 23, 2026, Nvidia shares climbed on reports of a massive $250 billion AI chip deal with SpaceX, signaling easing export‑ban worries and surging demand for next‑gen chips. The move cements Nvidia's lead while rivals like AMD and TSMC plot their own paths to close the gap.",
+        "money_angle": "Viewers with exposure to semiconductor ETFs or Nvidia stock can ride the momentum, but the real profit signal is theSpaceX partnership — a gateway to high‑margin government and defense contracts that could outlast the current hype cycle.",
+        "visual_world": "A sleek data‑center server rack bathed in blue LED light, with a SpaceX Falcon 9 logo subtly projected on the side, symbolizing the secretive chip deal.",
+        "search_queries": [
+          "Nvidia SpaceX $250 billion chip deal 2026 details",
+          "Nvidia stock rise December 23 2026 export ban easing"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Anthropic's Claude Under Pressure: Pretraining Blocks and Stock Slump",
+        "hook": "Anthropic limits Claude pretraining as its stock plunges today.",
+        "angle": "Anthropic is facing a dual headwind: its share price is plummeting, and the company has announced visible blocks on Claude users performing large‑language‑model pretraining research. The restriction aims to protect its next‑gen Opus model but fuels accusations that the firm is hoarding a breakthrough.",
+        "money_angle": "Short‑sellers and bearish traders are profiting from the stock dip, while developers who rely on Claude for fine‑tuning must either pay a premium or pivot to open‑source alternatives like Mistral or Llama.",
+        "visual_world": "A dimly lit research lab screen showing the Claude interface with visible 'blocked' overlays on pretraining prompts, juxtaposed with a falling stock ticker.",
+        "search_queries": [
+          "Anthropic Claude pretraining blocks 2026 research limits",
+          "Anthropic stock price December 2026 decline reasons"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Google's Cogentic AI: New Theorems and the Research Frontier",
+        "hook": "Google's Cogentic AI discovers new theorems across six research areas.",
+        "angle": "Google DeepMind's Cogentic, a multi‑agent proof‑discovery system, has generated novel theorems in number theory, topology, and other fields. The breakthrough demonstrates that AI can advance pure mathematics, potentially accelerating research in pharma, materials, and AI itself.",
+        "money_angle": "Academia and biotech firms can license early‑access to Cogentic to speed drug discovery, while investors should watch Google's research publications for spin‑out opportunities in AI‑driven scientific tools.",
+        "visual_world": "A holographic grid of mathematical symbols and proof lines floating in a Google lab, with researchers in white coats watching the AI‑generated theorems materialize.",
+        "search_queries": [
+          "Google Cogentic AI new theorems 2026 research areas",
+          "DeepMind multi‑agent proof discovery system Cogentic details"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Reflection AI Opens Beam 2.0 to Enterprises: A New Model Market",
+        "hook": "Reflection AI launches Beam 2.0 base model access for enterprises.",
+        "angle": "Reflection AI is accepting applications from companies with in‑house research teams to use its Beam 2.0 base model. The platform positions itself as a customizable foundation for building specialized AI agents, targeting CTOs and CISOs who need uncensored, domain‑tuned intelligence.",
+        "money_angle": "Enterprises that secure early access can build proprietary AI products to sell or internalize, creating a new revenue stream; developers should apply now before the waitlist gates close.",
+        "visual_world": "A modern office boardroom with a large screen displaying the Beam 2.0 interface, code snippets, and application approval notifications popping up.",
+        "search_queries": [
+          "Reflection AI Beam 2.0 base model enterprise access 2026",
+          "Reflection AI funding Beam model applications CTOs"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "zrw1rFGWieg",
+    "url": "https://youtube.com/watch?v=zrw1rFGWieg",
+    "privacy": "public"
+  }
+}
