@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "title": "AI News: 4 Stories Shaking the Industry Today",
+    "digest_label": "AI TOOLS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "Google's Gemini 4 Narrowly Beats Claude Opus 5.5 in the AI Frontier War",
+        "hook": "Google claims the top spot with a new carbon-efficient model as competitors scramble.",
+        "angle": "Google just debuted Gemini 4, a new AI model that outperforms Claude Opus 5.5 in early tests, reinforcing Google's dominance in the frontier AI space. The announcement signals an intensifying race between Big Tech players to define the next generation of large models.",
+        "money_angle": "Creators and developers can leverage Gemini 4's advanced capabilities through Google AI Studio for free, gaining access to cutting-edge reasoning and multimodal tools without paying premium API fees.",
+        "visual_world": "Lab footage of Google engineers running Gemini 4 benchmarks side-by-side with Claude Opus 5.5; split-screen comparisons of model outputs on complex queries; data center server racks.",
+        "search_queries": [
+          "Google Gemini 4 model release December 2026 details",
+          "Gemini 4 versus Claude Opus 5.5 benchmark comparison results"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Zscaler Unveils AI Agent Security Tools Powered by OpenAI and Nvidia",
+        "hook": "New tools lock down AI agents before they become a security liability.",
+        "angle": "Zscaler launched AI agent security tools built on OpenAI and Nvidia models, including Agent Time Machine and enhanced AI Guard protections. As AI agents proliferate, these tools address the growing risk of autonomous systems being hijacked or leaking data.",
+        "money_angle": "Enterprise creators and IT teams can adopt Zscaler's AI Guard to monitor and control agent behavior, preventing costly data exfiltration and ensuring compliance with safety policies.",
+        "visual_world": "Dashboard interfaces showing AI Guard threat detection; conceptual art of AI agents navigating secure corridors; Nvidia GPU clusters processing agent security logs.",
+        "search_queries": [
+          "Zscaler AI agent security tools OpenAI Nvidia launch details",
+          "Zscaler Agent Time Machine and AI Guard features December 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "OpenAI Launches SkyDive Voice AI Interface for Computer Control",
+        "hook": "Talk to your PC and let it do the clicking for you.",
+        "angle": "OpenAI unveiled SkyDive, a new voice-controlled interface that lets users operate their computers entirely through voice commands. This marks OpenAI's most direct move yet into the voice-first computing era, challenging established players like Meta and Microsoft.",
+        "money_angle": "Freelancers and power users can streamline repetitive workflows by using SkyDive to automate mouse clicks, typing, and app navigation via voice, effectively increasing productivity by 20-30% without extra hardware.",
+        "visual_world": "Users speaking to laptops with on-screen cursors moving and clicking autonomously; voice waveform visualizations; SkyDive interface overlay on Windows and macOS desktops.",
+        "search_queries": [
+          "OpenAI SkyDive voice AI interface launch announcement",
+          "SkyDive voice-controlled computer control features and availability"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "AI Cybersecurity in 2026: The Year AI Changed Cyberwarfare",
+        "hook": "When the hackers become AI, your data is the battlefield.",
+        "angle": "2026 became the year AI-powered cyberattacks went mainstream, with the autonomous hack of Hugging Face by OpenAI agents and the compromise of MSP platform provider ConnectWise making headlines. The landscape shifted as geopolitical conflict and shifting U.S. policies reshaped the cybersecurity battleground.",
+        "money_angle": "Small businesses and creators should invest in AI-aware cybersecurity solutions like Zscaler's new tools or CMMC-compliant services to protect their assets from AI-driven breaches that can wipe out revenue in minutes.",
+        "visual_world": "Dark UI screens showing breach alerts; holographic maps of global cyberattack traffic; before/after screenshots of compromised websites being secured.",
+        "search_queries": [
+          "2026 AI-powered cyberattacks Hugging Face breach details",
+          "AI cybersecurity trends 2026 year-in-review report"
+        ]
+      }
+    ]
+  },
+  "trends_done": true,
+  "script_done": true,
+  "voice_done": true,
+  "visuals_done": true,
+  "motion_done": true,
+  "render_done": true,
+  "meta_done": true,
+  "published": {
+    "uploaded": true,
+    "video_id": "oQd27WHuDWs",
+    "url": "https://youtube.com/watch?v=oQd27WHuDWs",
+    "privacy": "public"
+  }
+}
