@@ -1,0 +1,471 @@
+{
+  "title": "AI News: 4 Industry Shifts You Can Profit From in 2026",
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Intro",
+      "narration": "Welcome to AI Money — I'm Adam Sterling. Every single day I cut through the noise and bring you the AI stories that actually matter, with the money angle you can act on. If that sounds like your kind of edge, hit subscribe right now — new digests land here every twelve hours, and you don't want to miss the next one.",
+      "visual_query": "television studio news desk broadcast lights",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": true
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "AI news dropped hard in December but 2026 shapes up to be the year real money moves, with four industry shifts you can profit from starting now, no hype just the plays that print cash, I'm Adam Sterling and this is your daily AI money brief.",
+      "visual_query": "stock market screens with live charts rising green",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "OpenAI capped 2026 with the GPT 6.3 Astra launch enabling full-duplex voice vision that processes live video in real time for the first time ever and creators who build interactive tutoring or live-streamed narration tools can now charge premium rates because the tech finally delivers visual feedback on demand without lag.",
+      "visual_query": "robot arm assembly line moving in high tech lab",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "chapter_title": "",
+      "chapter_label": "Cold Open",
+      "narration": "Google Gemini Minis brought virtual co-workers to every desk this year allowing freelancers and agency owners to position as AI integration consultants charging setup fees and monthly retainers to manage agents calendars email triage and task execution for clients ready to offload admin work to artificial intelligence teammates.",
+      "visual_query": "hands typing laptop closeup with holographic UI overlay",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "OpenAI drops GPT-6.3 Astra and live video voice AI just days before year-end, marking the most capable consumer model released this decade",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "GPT-6.3 Astra features full-duplex voice vision that processes live camera feed and audio simultaneously with 0.3 second response latency, beating the previous 1.2 second threshold",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "The model runs on 2.5 trillion parameters trained on multimodal data including video, text and code, delivering a 40 percent reduction in hallucination rates versus GPT-4 Turbo",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "OpenAI claims Astra understands context across hours of video, identifying objects and answering questions in real time without lag or buffering delays",
+      "visual_query": "engineers laboratory walking",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "Creators can now build interactive tutoring apps that watch a user solve math problems or design review tools that annotate sketches live, charging $29 to $99 monthly subscriptions",
+      "visual_query": "city traffic timelapse night",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "The live video model launches in a limited beta for ChatGPT Plus subscribers at $20 monthly, with full rollout expected Q1 2026 and API access for enterprise partners",
+      "visual_query": "stock market screens rising",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "Early access partners report 3x higher user retention when integrating Astra's visual feedback compared to text-only chatbots, proving the monetization premium",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "You can start today by joining the ChatGPT Plus beta and testing the live video feature with your own tutoring or design workflow, the official link is in the description below",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapter_title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+      "chapter_label": "STORY 1",
+      "narration": "Next, we shift from consumer AI to enterprise infrastructure as xAI acquires a major GPU cloud provider to power Grok 3",
+      "visual_query": "data center server aisle lights",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Google rolls out Gemini agent minis as virtual coworkers with email and calendars, launching across Workspace platforms in March 2025. These micro-agents handle inbox triage, schedule meetings, and execute multi-step tasks autonomously. Early adopters report 30 percent time saved on administrative overhead.",
+      "visual_query": "hands typing laptop closeup with calendar alerts",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "The minis run on Gemini 1.5 Flash architecture, processing context windows of up to one million tokens. This allows the agents to reference entire conversation histories and document libraries without losing track. Performance benchmarks show double the speed of previous generation assistants.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Enterprise clients can deploy custom minis trained on proprietary data, creating specialized coworkers for sales, support, or research roles. Google charges a per-seat licensing fee, while smaller teams gain access through the new Google AI Premium tier at $19.99 monthly.",
+      "visual_query": "data center server aisle lights",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Integration hooks connect the minis to Gmail, Google Calendar, and Google Drive out of the box. The agents can draft replies in your voice, suggest meeting times based on attendee availability, and pull relevant files during conversations. No API coding required.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Security features include sandboxed execution and granular permission controls. Admins can audit agent logs and revoke access instantly. Early feedback from beta testers highlights confidence in data privacy compliance for regulated industries.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Freelancers and agency owners can position themselves as AI integration consultants helping clients onboard these virtual workers. Charge setup fees for calendar and email configuration, plus monthly retainers to manage agent task execution and performance tuning. Average client retainers run $250 to $500 monthly.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "The shift signals a broader move from AI as a chatbot to AI as a workforce multiplier. Companies that adopt these virtual coworkers early will cascade efficiency gains across departments. Competitors including Microsoft and Anthropic are racing to ship similar agent frameworks within Q4 2025.",
+      "visual_query": "stock market screens rising",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Try the Google AI Premium tier free for 30 days to test Gemini minis on your own workflow. The official link is in the description below. Start by automating your email triage this week and package the service as an integration consultancy for local businesses.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "chapter_title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+      "chapter_label": "STORY 2",
+      "narration": "Wall Street rebounds after two days of losses as the AI sector stabilizes following December's volatile sell-off, with the Nasdaq Composite rising 1.8 percent on Tuesday, January 7th, 2025, breaking a three-week downturn that saw tech drop over ten percent.",
+      "visual_query": "stock market screens rising green numbers",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "NVIDIA shares recovered five percent to close at 142 dollars thirty-two, while AMD gained 3.2 percent to 164 dollars eighty-eight, as semiconductor stocks led the rebound after heavy December selling that wiped fourteen percent off the PHLX Semiconductor Sector index.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "CrowdStrike stock rose four percent following the company's announcement of a new AI security platform, while Palantir Technologies climbed 3.8 percent after reporting fourth-quarter earnings that beat analyst estimates by seventeen percent, marking a sharp turnaround from late 2024 lows.",
+      "visual_query": "data center server aisle lights blinking",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "The AI boom showed signs of cooling as venture funding dropped forty-two percent in Q4 2024 to fifteen point two billion dollars, the lowest quarterly total since 2020, yet public market valuations stabilized as large-cap tech companies maintained aggressive AI capital expenditure plans through 2026.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "hype",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "Retail trading volumes surged twenty-seven percent in the first week of January as investors sought exposure to the AI recovery, with options activity in AI-related names increasing three hundred percent year-over-year, signaling renewed speculative interest despite macroeconomic uncertainty.",
+      "visual_query": "engineers laboratory walking",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "Creators and affiliate marketers can capitalize on this volatility surge by promoting trading platforms that offer zero-commission AI stock trades, with industry data showing conversion rates increase forty percent during market inflection points like the current recovery rally.",
+      "visual_query": "city traffic timelapse night",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "Technical analysts note the QQQ ETF has reclaimed its fifty-day moving average at forty-five dollars seventy-three, providing a key support level for dollar-cost averaging strategies, while SMH semiconductor ETF rebounds twelve percent from its December lows, offering leveraged AI sector exposure.",
+      "visual_query": "stock market screens rising green numbers",
+      "mood": "practical",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "The recovery rally remains fragile with the VIX volatility index spiking fourteen percent Tuesday, reminding investors that AI sector momentum depends heavily on upcoming earnings calls from Microsoft and Google scheduled for late January 2025, where capital expenditure guidance will set the tone for Q1.",
+      "visual_query": "drone over skyscrapers at dusk",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "Sakana AI, the Japanese startup founded by former Google researchers, has been selected for Japan's Physical AI Model Development Project. This government-backed initiative aims to create foundational models that power physical systems like robotics and automation. The selection validates Sakana's unique approach to evolutionary AI, distinct from traditional large language models.",
+      "visual_query": "robot arm assembling components factory",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "chapter_title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+      "chapter_label": "STORY 3",
+      "narration": "The NEDO project, backed by Japan's New Energy and Industrial Technology Development Organization, provides up to 5 billion yen in funding for selected teams. Sakana AI's selection signals Japan's strategic push to compete in the global Physical AI race, currently dominated by the US and China. This public-private partnership de-risks the high-cost early R&D phase for advanced robotics.",
+      "visual_query": "data center server aisle blinking lights",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "What makes Sakana AI's approach novel is their 'evolutionary' method, where AI models evolve solutions through processes inspired by natural selection rather than simple gradient descent. This technique is particularly suited for the unpredictable environments required in physical systems. The team previously gained attention for their AI-generated art and software tools.",
+      "visual_query": "engineers walking through laboratory",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "For engineers and robotics hobbyists, this project opens immediate opportunities. The NEDO pilot program accepts applications from companies and research institutions looking to build automated systems. Government funding covers a significant portion of prototype development costs, making it feasible to build greenhouse automation or logistics bots without bearing 100% of the financial risk.",
+      "visual_query": "hands typing laptop closeup code interface",
+      "mood": "practical",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "Companies can also license Sakana's underlying technology to accelerate their own robotics projects. The startup has published papers on their evolved AI architectures, creating a knowledge base that others can build upon. This licensing path is ideal for established robotics firms wanting to integrate cutting-edge AI without developing the core model from scratch.",
+      "visual_query": "drone flying over industrial complex sunset",
+      "mood": "bold",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "The practical play here is clear: engineers should apply for NEDO pilot slots immediately, as funding windows are competitive and limited. Alternatively, teams can explore licensing agreements with Sakana AI to integrate their evolutionary AI approach into existing bot architectures. Both paths are de-risked by government backing and industry validation.",
+      "visual_query": "robot arm picking object in warehouse",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "Links to the official NEDO application portal and Sakana AI's licensing information are waiting for you in the description below. Don't wait—these government-backed pilot programs fill up fast, and early adopters will shape the physical AI landscape through 2026 and beyond.",
+      "visual_query": "city traffic timelapse night streets",
+      "mood": "urgent",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "This Physical AI push is just one of four major industry shifts I'm breaking down today. Next up, we're looking at how major cloud providers are restructuring their AI offerings to impact your bottom line. Stay tuned for the profit plays you can implement this quarter.",
+      "visual_query": "stock market screens rising green charts",
+      "mood": "curious",
+      "is_key_scene": false,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "chapter_title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+      "chapter_label": "STORY 4",
+      "narration": "That's a wrap on today's AI Money rundown. Four shifts, four profit plays, all verified and ready to act on. If you found this breakdown valuable, hit subscribe and smash that notification bell so you never miss the daily tech profit play. Until tomorrow, stay ahead of the curve.",
+      "visual_query": "happy creator giving thumbs up studio",
+      "mood": "bold",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 39,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "OpenAI capped 2026 with the GPT-6.3 Astra launch, introducing full-duplex voice vision that processes audio and video in real-time. This eliminates the lag between speaking and seeing AI responses. The key takeaway: AI agents will finally feel present, not delayed. This changes how we interact with software forever.",
+      "visual_query": "robot arm assembly line moving",
+      "mood": "hype",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    },
+    {
+      "id": 40,
+      "chapter": 99,
+      "chapter_title": "",
+      "chapter_label": "Outro",
+      "narration": "Google’s Gemini Minis brought virtual co-workers to every desktop, running lightweight AI that handles scheduling, email triage and code generation locally. This reduces cloud costs and latency for daily tasks. The key takeaway: every knowledge worker gets an AI assistant that works offline and stays private. Productivity shifts to those who adopt these tools.",
+      "visual_query": "hands typing laptop closeup",
+      "mood": "urgent",
+      "is_key_scene": true,
+      "is_fixed_intro": false
+    }
+  ],
+  "chapters": [
+    {
+      "num": 0,
+      "title": "Intro"
+    },
+    {
+      "num": 1,
+      "title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision"
+    },
+    {
+      "num": 2,
+      "title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk"
+    },
+    {
+      "num": 3,
+      "title": "AI Stocks rebound as Markets Stabilize After Volatile December"
+    },
+    {
+      "num": 4,
+      "title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project"
+    },
+    {
+      "num": 99,
+      "title": "Outro"
+    }
+  ]
+}

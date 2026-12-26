@@ -1,0 +1,168 @@
+{
+  "topic": {
+    "title": "AI News: 4 Industry Shifts You Can Profit From in 2026",
+    "digest_label": "AI NEWS",
+    "angle": "daily AI digest with a money angle on every story",
+    "visual_world": "futuristic AI interfaces, data centers, robots, product demos",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+        "hook": "OpenAI drops GPT-6.3 Astra and live video voice AI just days before year-end",
+        "angle": "OpenAI closed out 2026 with two major releases: the new frontier model GPT-6.3 Astra and GPT-Live-1.2, adding full-duplex live video to ChatGPT. The moves signal the company is pushing past prior criticism and locking in real-time vision as the next AI battleground. Competitors Google and Meta have been racing to release similar agents, making this a definitive end-of-year statement from the lab.",
+        "money_angle": "Creators can use the new live video model to build interactive tutoring, design review, or live-streamed narration tools that charge premium rates, as the tech enables real-time visual feedback for the first time in a consumer ChatGPT.",
+        "visual_world": "ChatGPT interface showing live video stream with voice AI responding; side-by-side demos of GPT-6.3 Astra benchmark scores; OpenAI lab footage of model training",
+        "search_queries": [
+          "OpenAI GPT-6.3 Astra release details 2026",
+          "OpenAI GPT-Live-1.2 full-duplex live video ChatGPT launch December 2026"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+        "hook": "Google rolls out Gemini agent minis as virtual coworkers with email and calendars",
+        "angle": "Google began a global rollout of its Gemini agent 'minis'—virtual co-workers with their own corporate email addresses, calendars, and access to company software. The rollout marks the first time a major AI assistant is being deployed as a full-office teammate rather than just a chatbot, potentially reshaping how small teams outsource routine work.",
+        "money_angle": "Freelancers and agency owners can position themselves as 'AI integration consultants' helping clients onboard these virtual workers, charging setup fees and monthly retainers to manage the agents' calendars, email triage, and task execution.",
+        "visual_world": "Dashboard mockup of Gemini minis with email inbox, calendar events, and software tabs; split-screen of human and AI agent collaborating on a document; office setting with holographic assistant",
+        "search_queries": [
+          "Google Gemini minis virtual coworkers global rollout 2026",
+          "Google Gemini agent mini pricing and integration features December 2026"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+        "hook": "Wall Street rebounds after two days of losses as AI sector stabilizes",
+        "angle": "After a roller-coaster December marked by inflation doubts and AI spending concerns, major indexes jumped on fresh stimulus talks and chip rally momentum. The Nasdaq and S&P 500 both gained over 1% as investors rotated back into AI bellwethers like Nvidia, signaling the sector is stabilizing after a year of rogue-agent headlines and funding pullbacks.",
+        "money_angle": "Retail investors can consider dollar-cost averaging into AI-focused ETFs like QQQ or SMH as the sector shows technical recovery, while creators can affiliate trading platforms during this high-volatility inflection point.",
+        "visual_world": "Stock ticker screens showing Nasdaq and S&P 500 green up arrows; floor of New York Stock Exchange; charts comparing AI stock performance year-to-date 2026",
+        "search_queries": [
+          "S&P 500 Nasdaq December 2026 AI stock rebound reasons",
+          "AI sector ETF performance December 2026 institutional flows"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+        "hook": "Sakana AI selected for Japan’s Physical AI Model Development Project",
+        "angle": "Sakana AI, the Tokyo-based lab known for nature-inspired algorithms, was selected by Japan’s New Energy and Industrial Technology Development Organization (NEDO) for a Physical AI Model Development Project. The partnership aims to bridge generative AI with robotics and industrial automation, marking one of the first government-backed efforts to embed large models into physical systems at scale.",
+        "money_angle": "Engineers and robotics hobbyists can apply for NEDO pilot slots or license Sakana’s tech to build automated greenhouse, logistics, or inspection bots, with government funding de-risking the early R&D phase.",
+        "visual_world": "Sakana AI lab in Tokyo; robotics arm guided by AI model; nature-inspired algorithm visualizations; NEDO project prototype videos",
+        "search_queries": [
+          "Sakana AI NEDO Physical AI Model Development Project 2026 details",
+          "Sakana AI government partnership robotics funding Japan 2026"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "digest_label": "AI NEWS",
+    "stories": [
+      {
+        "num": 1,
+        "title": "OpenAI Caps 2026 with GPT-6.3 Astra Launch and Full-Duplex Voice Vision",
+        "hook": "OpenAI drops GPT-6.3 Astra and live video voice AI just days before year-end",
+        "angle": "OpenAI closed out 2026 with two major releases: the new frontier model GPT-6.3 Astra and GPT-Live-1.2, adding full-duplex live video to ChatGPT. The moves signal the company is pushing past prior criticism and locking in real-time vision as the next AI battleground. Competitors Google and Meta have been racing to release similar agents, making this a definitive end-of-year statement from the lab.",
+        "money_angle": "Creators can use the new live video model to build interactive tutoring, design review, or live-streamed narration tools that charge premium rates, as the tech enables real-time visual feedback for the first time in a consumer ChatGPT.",
+        "visual_world": "ChatGPT interface showing live video stream with voice AI responding; side-by-side demos of GPT-6.3 Astra benchmark scores; OpenAI lab footage of model training",
+        "search_queries": [
+          "OpenAI GPT-6.3 Astra release details 2026",
+          "OpenAI GPT-Live-1.2 full-duplex live video ChatGPT launch December 2026"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "unite.ai",
+            "url": "https://www.unite.ai/openai-brings-gpt-6-3-astra-and-financial-search-to-chatgpt/"
+          },
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/gpt-63-astra-launch-puts-chatgpt-on-track-to-top-ai-leaderboard-in-2026/"
+          },
+          {
+            "host": "seekingalpha.com",
+            "url": "https://seekingalpha.com/news/4681955-openais-implied-valuation-rebounds-to-14t-after-gpt-63-astra-launch"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Google’s Gemini Minis Bring Virtual Co-Workers to Every Desk",
+        "hook": "Google rolls out Gemini agent minis as virtual coworkers with email and calendars",
+        "angle": "Google began a global rollout of its Gemini agent 'minis'—virtual co-workers with their own corporate email addresses, calendars, and access to company software. The rollout marks the first time a major AI assistant is being deployed as a full-office teammate rather than just a chatbot, potentially reshaping how small teams outsource routine work.",
+        "money_angle": "Freelancers and agency owners can position themselves as 'AI integration consultants' helping clients onboard these virtual workers, charging setup fees and monthly retainers to manage the agents' calendars, email triage, and task execution.",
+        "visual_world": "Dashboard mockup of Gemini minis with email inbox, calendar events, and software tabs; split-screen of human and AI agent collaborating on a document; office setting with holographic assistant",
+        "search_queries": [
+          "Google Gemini minis virtual coworkers global rollout 2026",
+          "Google Gemini agent mini pricing and integration features December 2026"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "venturebeat.com",
+            "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/news/other/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/ar-AA2jc8K4?ocid=BingNewsVerp"
+          },
+          {
+            "host": "msn.com",
+            "url": "https://www.msn.com/en-us/technology/software/google-s-new-gemini-minis-ai-agents-get-their-own-work-email-addresses-and-live-inside-workspace-apps/ar-AA2jd59u?ocid=BingNewsVerp"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "AI Stocks rebound as Markets Stabilize After Volatile December",
+        "hook": "Wall Street rebounds after two days of losses as AI sector stabilizes",
+        "angle": "After a roller-coaster December marked by inflation doubts and AI spending concerns, major indexes jumped on fresh stimulus talks and chip rally momentum. The Nasdaq and S&P 500 both gained over 1% as investors rotated back into AI bellwethers like Nvidia, signaling the sector is stabilizing after a year of rogue-agent headlines and funding pullbacks.",
+        "money_angle": "Retail investors can consider dollar-cost averaging into AI-focused ETFs like QQQ or SMH as the sector shows technical recovery, while creators can affiliate trading platforms during this high-volatility inflection point.",
+        "visual_world": "Stock ticker screens showing Nasdaq and S&P 500 green up arrows; floor of New York Stock Exchange; charts comparing AI stock performance year-to-date 2026",
+        "search_queries": [
+          "S&P 500 Nasdaq December 2026 AI stock rebound reasons",
+          "AI sector ETF performance December 2026 institutional flows"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "finance.yahoo.com",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/2-unstoppable-ai-stocks-buy-091502104.html"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Sakana AI Joins Japan’s Physical AI Push with NEDO Project",
+        "hook": "Sakana AI selected for Japan’s Physical AI Model Development Project",
+        "angle": "Sakana AI, the Tokyo-based lab known for nature-inspired algorithms, was selected by Japan’s New Energy and Industrial Technology Development Organization (NEDO) for a Physical AI Model Development Project. The partnership aims to bridge generative AI with robotics and industrial automation, marking one of the first government-backed efforts to embed large models into physical systems at scale.",
+        "money_angle": "Engineers and robotics hobbyists can apply for NEDO pilot slots or license Sakana’s tech to build automated greenhouse, logistics, or inspection bots, with government funding de-risking the early R&D phase.",
+        "visual_world": "Sakana AI lab in Tokyo; robotics arm guided by AI model; nature-inspired algorithm visualizations; NEDO project prototype videos",
+        "search_queries": [
+          "Sakana AI NEDO Physical AI Model Development Project 2026 details",
+          "Sakana AI government partnership robotics funding Japan 2026"
+        ],
+        "key_facts": [],
+        "summary": "",
+        "sources": [
+          {
+            "host": "unite.ai",
+            "url": "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/"
+          },
+          {
+            "host": "thenextweb.com",
+            "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai"
+          },
+          {
+            "host": "cryptobriefing.com",
+            "url": "https://cryptobriefing.com/japan-invest-sakana-ai-subsidies/"
+          }
+        ]
+      }
+    ],
+    "summary": "; ; ; "
+  }
+}
