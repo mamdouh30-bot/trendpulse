@@ -60,5 +60,6 @@
   "voice_done": true,
   "visuals_done": true,
   "motion_done": true,
-  "render_done": true
+  "render_done": true,
+  "meta_done": true
 }
